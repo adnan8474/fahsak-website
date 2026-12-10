@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!-- Source of the 20-second Sihtak film on the home page. Not a page of the
+     site: render_film.py drives it frame by frame (window.render(t)) and the
+     deploy strips this folder. Design space is 540x960, captured at 2x. -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Sihtak film source</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;800&display=block" rel="stylesheet">
+<link rel="stylesheet" href="film.css">
+</head>
+<body>
+<div id="stage">
+
+  <!-- 1. Hook: one line of a real-looking lab sheet -->
+  <section class="sc paper" id="s1">
+    <div class="ghost" lang="en" dir="ltr" aria-hidden="true">
+      <p>Glucose, fasting <b>94</b> mg/dL 70 - 99</p>
+      <p>HbA1c <b>5.8</b> % 4.0 - 5.6</p>
+      <p>Haemoglobin <b>13.4</b> g/dL 12.0 - 16.0</p>
+      <p>TSH <b>2.1</b> mIU/L 0.4 - 4.0</p>
+      <p>Vitamin D, 25-OH <b>18</b> ng/mL 30 - 100</p>
+      <p>Triglycerides <b>141</b> mg/dL &lt; 150</p>
+      <p>ALT <b>22</b> U/L 7 - 56</p>
+      <p>Creatinine <b>0.8</b> mg/dL 0.6 - 1.1</p>
+    </div>
+    <div class="hook" lang="en" dir="ltr">
+      <span class="hk-name">LDL Cholesterol</span>
+      <div class="hk-val"><b>162</b><span>mg/dL</span><i class="hk-flag">H</i></div>
+      <span class="hk-ref">Reference &lt; 130</span>
+    </div>
+    <h2 class="cap cap--big" id="q" data-k="q"></h2>
+  </section>
+
+  <!-- 2. Reveal -->
+  <section class="sc ink" id="s2">
+    <div class="halo"></div>
+    <img class="icon" src="/icon-512.png" alt="">
+    <h1 class="name" data-k="name"></h1>
+    <p class="sub" data-k="sub"></p>
+  </section>
+
+  <!-- 3. The sheet is read: same markup and styles as #scan on the home page -->
+  <section class="sc ink" id="s3">
+    <h2 class="cap" data-k="c3"></h2>
+    <div class="scan-shot">
+      <div class="frame"><i></i><i></i><i></i><i></i></div>
+      <figure class="sheet" lang="en" dir="ltr">
+        <div class="sheet-head">
+          <div><b>Clinical Laboratory</b><span>Biochemistry, Haematology, Endocrinology</span></div>
+          <dl><dt>Patient</dt><dd><i class="redact"></i></dd><dt>Sex / Age</dt><dd>F / 34</dd><dt>Collected</dt><dd>12-11-2026 08:10</dd></dl>
+        </div>
+        <div class="sheet-cols"><span>Test</span><span>Result</span><span>Unit</span><span>Reference</span></div>
+        <ol class="rows">
+          <li class="row" data-s="ok"><div class="r-line"><span>Glucose, fasting</span><b>94</b><span>mg/dL</span><span>70 - 99</span></div><p class="ann"><span data-k="a1"></span><em data-k="ok"></em></p></li>
+          <li class="row" data-s="near"><div class="r-line"><span>HbA1c</span><b>5.8</b><span>%</span><span>4.0 - 5.6</span></div><p class="ann"><span data-k="a2"></span><em data-k="near"></em></p></li>
+          <li class="row" data-s="out"><div class="r-line"><span>LDL Cholesterol</span><b>162</b><span>mg/dL</span><span>&lt; 130</span></div><p class="ann"><span data-k="a3"></span><em data-k="out"></em></p></li>
+          <li class="row" data-s="ok"><div class="r-line"><span>Haemoglobin</span><b>13.4</b><span>g/dL</span><span>12.0 - 16.0</span></div><p class="ann"><span data-k="a4"></span><em data-k="ok"></em></p></li>
+          <li class="row" data-s="ok"><div class="r-line"><span>TSH</span><b>2.1</b><span>mIU/L</span><span>0.4 - 4.0</span></div><p class="ann"><span data-k="a5"></span><em data-k="ok"></em></p></li>
+          <li class="row" data-s="out"><div class="r-line"><span>Vitamin D, 25-OH</span><b>18</b><span>ng/mL</span><span>30 - 100</span></div><p class="ann"><span data-k="a6"></span><em data-k="out"></em></p></li>
+        </ol>
+        <div class="sheet-foot"><span>Results relate only to the sample tested.</span><span>Page 1 of 1</span></div>
+        <div class="beam"></div>
+      </figure>
+      <p class="illus" data-k="illus"></p>
+    </div>
+  </section>
+
+  <!-- 4. A dose, on time -->
+  <section class="sc paper" id="s4">
+    <h2 class="cap cap--dark" data-k="c4"></h2>
+    <div class="phone" id="p4"><img data-src="home" alt=""></div>
+    <div class="note" id="n4">
+      <div class="note-top"><img src="/images/app-icon-112.webp" alt=""><span data-k="appname"></span><span class="now" data-k="now"></span></div>
+      <div class="note-a"><b data-k="n4t"></b><span data-k="n4s"></span><button data-k="took"></button></div>
+      <div class="note-b"><i class="tick"></i><div><b data-k="taken"></b><span data-k="n4s"></span></div></div>
+      <i class="ripple"></i>
+    </div>
+    <p class="pill" id="streak" data-k="streak"></p>
+  </section>
+
+  <!-- 5. The family -->
+  <section class="sc ink" id="s5">
+    <h2 class="cap" data-k="c5"></h2>
+    <div class="phone" id="p5b"><img data-src="chat" alt=""></div>
+    <div class="phone" id="p5a"><img data-src="family" alt=""></div>
+    <div class="bubble" id="b5"><img src="/images/app-icon-112.webp" alt=""><div><b data-k="mum"></b><span data-k="mumt"></span></div></div>
+  </section>
+
+  <!-- 6. Outro -->
+  <section class="sc paper" id="s6">
+    <img class="icon" src="/icon-512.png" alt="">
+    <h1 class="name name--dark" data-k="name"></h1>
+    <p class="sub sub--dark" data-k="free"></p>
+    <div class="stores"><span class="store">Google Play</span><span class="store store--line">App Store</span></div>
+    <p class="url">sihtak.com</p>
+  </section>
+
+</div>
+<script src="film.js"></script>
+</body>
+</html>

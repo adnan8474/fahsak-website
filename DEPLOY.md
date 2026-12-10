@@ -51,6 +51,8 @@ Strip these:
   `add-analytics.py`, `verify-analytics.js`, `seo_audit.py`
 - `email-signature.html`, `email-signature-ar.html` (email templates, not pages)
 - `DEPLOY.md`
+- `film/` (the source of the home-page film; only its renders under
+  `images/home/film/` ship)
 
 **Keep `screenshots/`.** It looks like a dev folder and is not: `index.html`
 serves `/screenshots/ai-chat.png`, `/screenshots/dashboard.png` and
@@ -74,3 +76,21 @@ swa deploy ./site --env production --deployment-token "$TOK" --no-use-keychain
 Never trust the deploy log. Fetch the live page and grep the served bytes for
 something only the new build contains, and check the response size so an error
 page cannot pass as a success.
+
+## The home-page film
+
+`#film` on the home page plays a 20-second film of the app, one cut per
+language: `images/home/film/sihtak-ar.mp4` and `sihtak-en.mp4`, with posters.
+They are rendered, not edited: `film/film.html` draws every frame as a pure
+function of time from the site's own lab-sheet markup and the real app screens
+in `images/home/screens/`, `film/score.py` writes the soundtrack, and
+
+```
+python film/render_film.py stills ar     # check stills first
+python film/render_film.py render ar
+python film/render_film.py render en
+```
+
+renders the frames in Chromium and encodes them. The 1080x1920 masters for
+Reels land in `film/out/` (gitignored). When the app screens change,
+re-render and commit the new MP4s; `/images/home/*` is cached for 7 days.

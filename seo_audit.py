@@ -22,7 +22,8 @@ from collections import defaultdict
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://www.sihtak.com"
-SKIP_DIRS = {".git", "content", "deck", "node_modules", "__pycache__", "screenshots"}
+# film/ is the source of the home-page film (a render harness, not a page; the deploy strips it)
+SKIP_DIRS = {".git", "content", "deck", "film", "node_modules", "__pycache__", "screenshots"}
 
 # Google truncates around these; they are guidance, not hard limits.
 TITLE_MIN, TITLE_MAX = 15, 65

@@ -678,6 +678,40 @@
       .scan.live .scan-lead{display:none;}
       .scan.live .row{padding:5px 0 4px;}
     }
+    /* Twenty-second film (24 Nov 2026): the whole app in one short loop, made
+       from the real screens by film/render_film.py. Chapters follow the video. */
+    .film{position:relative;padding:clamp(80px,10vw,140px) 0;overflow-x:clip;}
+    .film-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(40px,6vw,96px);align-items:center;}
+    .film .h2{max-width:15ch;}
+    .chapters{list-style:none;margin:36px 0 0;padding:0;max-width:460px;border-top:1px solid var(--hair);}
+    .chapters button{all:unset;box-sizing:border-box;position:relative;display:grid;grid-template-columns:48px 1fr;align-items:baseline;gap:6px;width:100%;padding:16px 4px 17px;border-bottom:1px solid var(--hair);cursor:pointer;color:var(--dim);transition:color .3s ease;}
+    .chapters button:hover{color:var(--mut);}
+    .chapters button:focus-visible{outline:2px solid var(--sand);outline-offset:2px;border-radius:6px;}
+    .chapters time{font-family:Poppins,sans-serif;font-size:13px;font-weight:500;font-variant-numeric:tabular-nums;color:inherit;}
+    .chapters b{font-size:clamp(17px,1.6vw,20px);font-weight:700;line-height:1.4;}
+    .chapters button::after{content:"";position:absolute;inset-inline:0;bottom:-1px;height:2px;background:linear-gradient(90deg,var(--teal),var(--sand));transform:scaleX(var(--cp,0));transform-origin:0 50%;}
+    html[dir="rtl"] .chapters button::after{transform-origin:100% 50%;background:linear-gradient(270deg,var(--teal),var(--sand));}
+    .chapters button[aria-current="true"]{color:var(--w);}
+    .reel{position:relative;width:min(340px,78vw);}
+    .reel .frame{inset:-16px;}
+    .reel-v{position:relative;display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:30px;background:#0a2420;box-shadow:0 0 0 1px var(--hair),0 50px 100px -40px rgba(0,0,0,.9),0 0 140px -50px rgba(20,184,166,.7);cursor:pointer;object-fit:cover;}
+    .reel-ctl{position:absolute;bottom:14px;inset-inline:14px;display:flex;justify-content:space-between;pointer-events:none;}
+    .reel-ctl button{pointer-events:auto;display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(4,21,19,.62);color:var(--w);font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);}
+    .reel-ctl button:focus-visible{outline:2px solid var(--sand);outline-offset:2px;}
+    .reel-ctl svg{width:16px;height:16px;fill:currentColor;flex:none;}
+    .reel-ctl .play-i,.reel-ctl [aria-pressed="true"] .pause-i,.reel-ctl .snd-on{display:none;}
+    .reel-ctl [aria-pressed="true"] .play-i,.reel-ctl [aria-pressed="true"] .snd-on{display:block;}
+    .reel-ctl [aria-pressed="true"] .snd-off{display:none;}
+    .reel-ctl .reel-p{width:38px;padding:0;justify-content:center;}
+    /* Phones: heading, then the film, then the chapters under it */
+    @media(max-width:900px){
+      .film-grid{grid-template-columns:1fr;gap:0;}
+      .film-grid>div:first-child{display:contents;}
+      .film-grid>div:first-child>*{justify-self:stretch;}
+      .film .kick{justify-self:start;}
+      .film .reel{order:1;justify-self:center;margin-top:52px;}
+      .film .chapters{order:2;max-width:none;margin-top:44px;}
+    }
   </style>
 </meta></head>
 <body>
@@ -748,6 +782,33 @@
 <li><span>WHOOP</span> <small data-ar="قريباً" data-en="Coming soon">Coming soon</small></li>
 <li><span>Oura</span> <small data-ar="قريباً" data-en="Coming soon">Coming soon</small></li>
 </ul>
+</div>
+</section>
+<!-- Twenty-second film: the app in one loop, chapters follow the video -->
+<section class="sec film" id="film" aria-labelledby="film-title">
+<div class="glow glow--sand" style="width:620px;height:520px;top:12%;inset-inline-end:-180px" aria-hidden="true"></div>
+<div class="wrap film-grid">
+<div>
+<p class="kick" data-ar="صحتك في عشرين ثانية" data-en="Sihtak in twenty seconds">Sihtak in twenty seconds</p>
+<h2 class="h2 bi" id="film-title" data-ar="شاهد ما يفعله صحتك قبل أن تنزّله." data-en="See what Sihtak does before you download it.">See what Sihtak does before you download it.</h2>
+<p class="lead" data-ar="فيلم قصير من شاشات التطبيق الحقيقية: ورقة تحاليل تُقرأ سطراً سطراً، وتذكير بالجرعة في موعدها، وحلقة العائلة." data-en="A short film made from the app's real screens: a lab sheet read line by line, a dose reminder on time, and the family circle.">A short film made from the app's real screens: a lab sheet read line by line, a dose reminder on time, and the family circle.</p>
+<ol class="chapters" aria-label="Chapters" data-en-aria-label="Chapters">
+<li><button type="button" data-from="0" data-to="5.625"><time datetime="PT0S">0:00</time><b data-ar="رقم على ورقة التحاليل، وما يعنيه" data-en="A number on a lab sheet, and what it means">A number on a lab sheet, and what it means</b></button></li>
+<li><button type="button" data-from="5.625" data-to="9.375"><time datetime="PT6S">0:06</time><b data-ar="كل نتيجة مكتوبة بالعربية بجانبها" data-en="Every result explained beside it">Every result explained beside it</b></button></li>
+<li><button type="button" data-from="9.375" data-to="13.75"><time datetime="PT9S">0:09</time><b data-ar="جرعة المساء في وقتها" data-en="The evening dose, on time">The evening dose, on time</b></button></li>
+<li><button type="button" data-from="13.75" data-to="20"><time datetime="PT14S">0:14</time><b data-ar="العائلة في مكان واحد" data-en="The family, in one place">The family, in one place</b></button></li>
+</ol>
+</div>
+<div class="reel">
+<div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<video class="reel-v" muted="" playsinline="" loop="" preload="none" width="720" height="1280" poster="/images/home/film/sihtak-en.webp" data-en-poster="/images/home/film/sihtak-en.webp" aria-label="A twenty-second film about the Sihtak app" data-en-aria-label="A twenty-second film about the Sihtak app">
+<source src="/images/home/film/sihtak-en.mp4" data-en-src="/images/home/film/sihtak-en.mp4" type="video/mp4">
+</video>
+<div class="reel-ctl">
+<button type="button" class="reel-s" aria-pressed="false"><svg class="snd-off" viewbox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.6 3 2.7-2.7-1.4-1.4-2.7 2.7-2.7-2.7-1.4 1.4 2.7 2.7-2.7 2.7 1.4 1.4 2.7-2.7 2.7 2.7 1.4-1.4-2.7-2.7z"></path></svg><svg class="snd-on" viewbox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm11.5 3A4.5 4.5 0 0 0 12 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1A9 9 0 0 0 14 3.2z"></path></svg><span data-ar="الصوت" data-en="Sound">Sound</span></button>
+<button type="button" class="reel-p" aria-pressed="false" aria-label="Pause" data-en-aria-label="Pause"><svg class="pause-i" viewbox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"></rect><rect x="14" y="5" width="4" height="14" rx="1"></rect></svg><svg class="play-i" viewbox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.9l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5z"></path></svg></button>
+</div>
+</div>
 </div>
 </section>
 <!-- Many readings in, one thing out -->
@@ -1290,6 +1351,59 @@
       });
     }, { threshold: 0.35 }).observe(box);
     show(0, false);
+  })();
+  </script>
+<script>
+  // Twenty-second film: plays muted while on screen, pauses when it leaves,
+  // never starts by itself under reduced motion. Chapters seek and follow.
+  (function () {
+    var box = document.getElementById('film');
+    if (!box) return;
+    var v = box.querySelector('video'), sBtn = box.querySelector('.reel-s'), pBtn = box.querySelector('.reel-p');
+    var chs = Array.prototype.slice.call(box.querySelectorAll('.chapters button'));
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var held = reduce, seen = false, raf = 0;
+    function play() { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    function sync() {
+      if (held || !seen) v.pause(); else play();
+      pBtn.setAttribute('aria-pressed', held);
+    }
+    function draw() {
+      var t = v.currentTime;
+      chs.forEach(function (c) {
+        var a = +c.dataset.from, b = +c.dataset.to, on = t >= a && t < b;
+        c.setAttribute('aria-current', on);
+        c.style.setProperty('--cp', on ? ((t - a) / (b - a)).toFixed(3) : 0);
+      });
+      raf = v.paused ? 0 : requestAnimationFrame(draw);
+    }
+    v.addEventListener('play', function () { if (!raf) raf = requestAnimationFrame(draw); });
+    v.addEventListener('pause', draw);
+    v.addEventListener('seeked', draw);
+    function toggle() { held = !held; if (!held) seen = true; sync(); }
+    pBtn.addEventListener('click', toggle);
+    v.addEventListener('click', toggle);
+    sBtn.addEventListener('click', function () {
+      v.muted = !v.muted;
+      sBtn.setAttribute('aria-pressed', !v.muted);
+      if (!v.muted) { held = false; seen = true; sync(); }
+    });
+    chs.forEach(function (c) {
+      c.addEventListener('click', function () {
+        v.preload = 'auto';
+        v.currentTime = +c.dataset.from + 0.01;
+        held = false; seen = true; sync(); draw();
+      });
+    });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        seen = es[0].isIntersecting;
+        if (seen) v.preload = 'auto';
+        sync();
+      }, { threshold: 0.45 }).observe(v);
+    }
+    draw();
+    pBtn.setAttribute('aria-pressed', held);
   })();
   </script>
 </body>
