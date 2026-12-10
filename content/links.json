@@ -1680,12 +1680,14 @@
  },
  "hba1c-test-explained": {
   "ar": [
-   "HbA1c",
    "السكر التراكمي",
-   "الهيموغلوبين السكري"
+   "تحليل السكر التراكمي",
+   "HbA1c"
   ],
   "en": [
-   "HbA1c"
+   "HbA1c",
+   "glycated haemoglobin",
+   "HbA1c test"
   ]
  },
  "vitamin-d-deficiency-signs": {
@@ -1907,6 +1909,267 @@
   "en": [
    "PSA",
    "prostate"
+  ]
+ },
+ "fasting-glucose-ogtt-test": {
+  "ar": [
+   "السكر الصائم",
+   "منحنى السكر",
+   "تحليل تحمل الغلوكوز"
+  ],
+  "en": [
+   "fasting glucose",
+   "glucose tolerance test",
+   "OGTT"
+  ]
+ },
+ "insulin-resistance-homa-ir": {
+  "ar": [
+   "مقاومة الإنسولين",
+   "HOMA-IR"
+  ],
+  "en": [
+   "HOMA-IR"
+  ]
+ },
+ "platelet-count-explained": {
+  "ar": [
+   "الصفائح الدموية",
+   "نقص الصفائح"
+  ],
+  "en": [
+   "platelet count",
+   "low platelets",
+   "platelets"
+  ]
+ },
+ "white-blood-cells-wbc-test": {
+  "ar": [
+   "كريات الدم البيضاء",
+   "خلايا الدم البيضاء"
+  ],
+  "en": [
+   "white blood cells",
+   "white cell count",
+   "WBC"
+  ]
+ },
+ "d-dimer-test": {
+  "ar": [
+   "D-dimer",
+   "دي دايمر"
+  ],
+  "en": [
+   "D-dimer"
+  ]
+ },
+ "electrolytes-sodium-potassium": {
+  "ar": [
+   "البوتاسيوم",
+   "نقص الصوديوم",
+   "الأملاح في الدم",
+   "الشوارد"
+  ],
+  "en": [
+   "potassium",
+   "electrolytes",
+   "low sodium"
+  ]
+ },
+ "calcium-and-pth-test": {
+  "ar": [
+   "الكالسيوم في الدم",
+   "هرمون الغدة جار الدرقية",
+   "PTH"
+  ],
+  "en": [
+   "blood calcium",
+   "parathyroid hormone",
+   "PTH"
+  ]
+ },
+ "aso-titer-test": {
+  "ar": [
+   "تحليل ASO",
+   "الحمى الروماتيزمية"
+  ],
+  "en": [
+   "ASO titre",
+   "rheumatic fever"
+  ]
+ },
+ "tumor-markers-cea-ca125": {
+  "ar": [
+   "دلالات الأورام",
+   "CA-125",
+   "CEA"
+  ],
+  "en": [
+   "tumour markers",
+   "tumor markers",
+   "CA-125",
+   "CEA"
+  ]
+ },
+ "testosterone-test-men": {
+  "ar": [
+   "التستوستيرون",
+   "هرمون الذكورة"
+  ],
+  "en": [
+   "testosterone"
+  ]
+ },
+ "fsh-lh-estradiol-tests": {
+  "ar": [
+   "هرمون FSH",
+   "هرمونات الخصوبة",
+   "هرمون LH"
+  ],
+  "en": [
+   "FSH",
+   "LH and FSH",
+   "estradiol"
+  ]
+ },
+ "progesterone-test": {
+  "ar": [
+   "البروجسترون",
+   "البروجستيرون"
+  ],
+  "en": [
+   "progesterone"
+  ]
+ },
+ "early-pregnancy-symptoms": {
+  "ar": [
+   "أعراض الحمل المبكرة",
+   "علامات الحمل"
+  ],
+  "en": [
+   "early pregnancy symptoms",
+   "signs of pregnancy"
+  ]
+ },
+ "bleeding-early-pregnancy": {
+  "ar": [
+   "النزف في بداية الحمل",
+   "الإجهاض",
+   "الحمل خارج الرحم"
+  ],
+  "en": [
+   "bleeding in early pregnancy",
+   "miscarriage",
+   "ectopic pregnancy"
+  ]
+ },
+ "ovulation-fertile-days": {
+  "ar": [
+   "الإباضة",
+   "التبويض",
+   "أيام الخصوبة"
+  ],
+  "en": [
+   "ovulation",
+   "fertile window",
+   "fertile days"
+  ]
+ },
+ "blood-group-rh-negative-pregnancy": {
+  "ar": [
+   "فصيلة الدم",
+   "عامل الريسوس",
+   "Rh السالب",
+   "حقنة anti-D"
+  ],
+  "en": [
+   "blood group",
+   "Rh negative",
+   "rhesus",
+   "anti-D"
+  ]
+ },
+ "iron-supplements-how-to-take": {
+  "ar": [
+   "حبوب الحديد",
+   "مكملات الحديد",
+   "أقراص الحديد"
+  ],
+  "en": [
+   "iron tablets",
+   "iron supplements"
+  ]
+ },
+ "semaglutide-ozempic-mounjaro": {
+  "ar": [
+   "إبر التنحيف",
+   "سيماغلوتايد",
+   "أوزمبيك"
+  ],
+  "en": [
+   "semaglutide",
+   "weight-loss injections",
+   "tirzepatide"
+  ]
+ },
+ "omeprazole-ppi-guide": {
+  "ar": [
+   "أوميبرازول",
+   "مثبطات مضخة البروتون",
+   "حماية المعدة"
+  ],
+  "en": [
+   "omeprazole",
+   "proton pump inhibitors",
+   "PPIs"
+  ]
+ },
+ "steroids-prednisolone-dexamethasone": {
+  "ar": [
+   "الكورتيزون",
+   "الكورتيكوستيرويدات",
+   "ديكساميثازون",
+   "بريدنيزولون"
+  ],
+  "en": [
+   "corticosteroids",
+   "prednisolone",
+   "dexamethasone",
+   "steroid tablets"
+  ]
+ },
+ "augmentin-amoxicillin-guide": {
+  "ar": [
+   "أموكسيسيلين",
+   "أوجمنتين",
+   "حساسية البنسلين"
+  ],
+  "en": [
+   "amoxicillin",
+   "co-amoxiclav",
+   "Augmentin",
+   "penicillin allergy"
+  ]
+ },
+ "antihistamines-allergy-medicines": {
+  "ar": [
+   "مضادات الهيستامين",
+   "أدوية الحساسية"
+  ],
+  "en": [
+   "antihistamines",
+   "allergy medicines"
+  ]
+ },
+ "children-cough-cold-medicines": {
+  "ar": [
+   "أدوية السعال للأطفال",
+   "أدوية الزكام للأطفال",
+   "شراب الكحة"
+  ],
+  "en": [
+   "cough medicines for children",
+   "children's cold medicines"
   ]
  }
 }

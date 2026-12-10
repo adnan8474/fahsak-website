@@ -1,0 +1,280 @@
+{
+  "slug": "white-blood-cells-wbc-test",
+  "category": "lab-tests",
+  "chip_ar": "فهم التحاليل",
+  "chip_en": "Understanding Lab Tests",
+  "date_iso": "2026-12-02",
+  "sources": [
+    {"label": "MedlinePlus: White Blood Count (WBC), US National Library of Medicine", "url": "https://medlineplus.gov/lab-tests/white-blood-count-wbc/"},
+    {"label": "MedlinePlus: Blood Differential, US National Library of Medicine", "url": "https://medlineplus.gov/lab-tests/blood-differential/"},
+    {"label": "Yassin MA, Soliman AT, Hmissi SM et al: Prevalence of neutropenia among adult Arabs in Qatar: Relation to other hematological parameters and anthropometric data, Medicine, 2022", "url": "https://pubmed.ncbi.nlm.nih.gov/36086749/"},
+    {"label": "Denic S, Narchi H, Al Mekaini LA et al: Prevalence of neutropenia in children by nationality, BMC hematology, 2016", "url": "https://pubmed.ncbi.nlm.nih.gov/27213048/"},
+    {"label": "Hibbs SP, Jones J, Hantel A et al: The Duffy antigen: A narrative review of testing, epidemiology, neutrophil counts and clinical consequences, British journal of haematology, 2025", "url": "https://pubmed.ncbi.nlm.nih.gov/40685916/"},
+    {"label": "Shoenfeld Y, Gurewich Y, Gallant LA et al: Prednisone-induced leukocytosis. Influence of dosage, method and duration of administration on the degree of leukocytosis, The American journal of medicine, 1981", "url": "https://pubmed.ncbi.nlm.nih.gov/7304648/"},
+    {"label": "Lutfi MF, Hassan AA, Adam I et al: Reference Intervals of Hematological Parameters Among Healthy Adults in Northern Sudan: A Community-Based Cross-Sectional Study, Journal of clinical laboratory analysis, 2025", "url": "https://pubmed.ncbi.nlm.nih.gov/40420321/"}
+  ],
+  "content": {
+    "ar": {
+      "title": "كريات الدم البيضاء WBC: المعدل الطبيعي وجدول أنواعها",
+      "desc": "المعدل الطبيعي لكريات الدم البيضاء WBC من 4 إلى 11، مع جدول العدلات والخلايا اللمفاوية وبقية الأنواع، ومعنى الارتفاع والنقص، ومتى يكون الأمر مستعجلا فعلا.",
+      "keywords": "كريات الدم البيضاء, كريات الدم البيض, ارتفاع كريات الدم البيضاء, نقص كريات الدم البيضاء, تحليل WBC, الخلايا اللمفاوية, العدلات, نقص العدلات, ارتفاع الحمضات, خلايا الدم البيضاء الطبيعي",
+      "h1": "تحليل كريات الدم البيضاء (WBC): ما الطبيعي، وماذا يعني الارتفاع والنقص، وكيف تقرأ أنواعها الخمسة؟",
+      "takeaways": [
+        "المعدل الطبيعي لكريات الدم البيضاء عند البالغين من 4 إلى 11 بوحدة 10⁹/L، أي من 4 آلاف إلى 11 ألفا في الميكرولتر.",
+        "أكثر أسباب الارتفاع شيوعا العدوى البكتيرية والالتهاب والتدخين والكورتيزون، لا سرطان الدم.",
+        "نقص العدلات الخفيف شائع عند أصحاء من أصول عربية وإفريقية، ويسمى نقص العدلات الحميد، وكثيرا ما يسبب قلقا لا داعي له.",
+        "ارتفاع الحمضات (Eosinophils) يرتبط غالبا بالحساسية والربو والديدان المعوية.",
+        "حمى مع عدلات أقل من 0.5، أو كريات بيضاء مرتفعة جدا مع نزف أو تعب شديد، تحتاج إلى تقييم في اليوم نفسه."
+      ],
+      "sections": [
+        {
+          "h2": "ما هو المعدل الطبيعي لكريات الدم البيضاء؟",
+          "paras": [
+            "المعدل الطبيعي لكريات الدم البيضاء (White Blood Cells) عند معظم البالغين يقع بين 4 و11 بوحدة 10⁹/L، أي من 4 آلاف إلى 11 ألف خلية في كل ميكرولتر من الدم. ستجد هذا الرقم في ورقة صورة الدم الكاملة CBC بجانب الاختصار WBC، وقد يكتب أحيانا مثل 6.8 أو 6800 بحسب المختبر، والمعنى واحد.",
+            "كريات الدم البيضاء هي جنود جهاز المناعة. يصنعها نخاع العظم، وتجول في الدم والأنسجة لتهاجم البكتيريا والفيروسات والطفيليات، وتنظف الجسم من الخلايا التالفة. وهي ليست نوعا واحدا، بل خمسة أنواع رئيسية، لكل منها وظيفة مختلفة، ولذلك فإن الرقم الكلي وحده لا يخبرك إلا بنصف القصة.",
+            "يتغير الرقم خلال اليوم وبعد الجهد البدني والتوتر والتدخين، ويكون عند الأطفال وحديثي الولادة أعلى من البالغين، ويرتفع قليلا في الحمل. كما تختلف الحدود بين المجتمعات: ففي دراسة نشرت عام 2025 على 253 بالغا سليما في شمال السودان، بدأ المعدل الطبيعي من نحو 2.9 لا من 4، وهذا يوضح أن رقما مثل 3.5 قد يكون طبيعيا تماما عند كثير من الناس في منطقتنا.",
+            "إذا جاء رقمك خارج المعدل بقليل وأنت بصحة جيدة، فالخطوة الأولى غالبا هي النظر في أنواع الكريات البيضاء ثم إعادة التحليل بعد أسابيع، لا الذعر ولا البحث عن أسوأ الاحتمالات."
+          ],
+          "visual": {"type": "range-scale", "title": "أين يقع رقم كرياتك البيضاء", "label": "WBC", "unit": "10⁹/L", "min": 0, "max": 20,
+            "zones": [{"to": 4, "tone": "warn", "label": "منخفض"}, {"to": 11, "tone": "good", "label": "طبيعي"}, {"to": 20, "tone": "warn", "label": "مرتفع"}],
+            "marker": {"value": 3.5, "label": "مثال: نقص خفيف شائع"},
+            "source": "MedlinePlus: White Blood Count", "source_url": "https://medlineplus.gov/lab-tests/white-blood-count-wbc/"}
+        },
+        {
+          "h2": "جدول أنواع كريات الدم البيضاء: العدلات والخلايا اللمفاوية وغيرها",
+          "paras": [
+            "يسمى تحليل أنواع الكريات البيضاء التعداد التفريقي (Differential). وهو يقسم الرقم الكلي إلى خمسة أنواع: العدلات (Neutrophils) وهي خط الدفاع الأول ضد البكتيريا، والخلايا اللمفاوية (Lymphocytes) وتقود المعركة ضد الفيروسات وتصنع الأجسام المضادة، والوحيدات (Monocytes) التي تنظف بقايا الالتهاب، والحمضات (Eosinophils) التي تواجه الطفيليات وتشارك في الحساسية، والقعدات (Basophils) وهي قليلة جدا وتشارك في التفاعلات التحسسية.",
+            "النقطة التي تغيب عن كثير من الناس أن المختبر يكتب كل نوع بطريقتين: نسبة مئوية، ورقم مطلق (Absolute). والمهم هو الرقم المطلق. فإذا كانت الخلايا اللمفاوية 45 بالمئة، فقد يبدو ذلك مرتفعا، لكنه قد يكون مجرد انعكاس لانخفاض العدلات، بينما الرقم المطلق للمفاويات طبيعي تماما. لذلك ابحث في ورقتك عن الأرقام التي بجانبها حرف # أو كلمة ABS.",
+            "الجدول التالي يلخص ما يعنيه ارتفاع كل نوع أو انخفاضه في الغالب. هو دليل لفهم ورقتك وليس تشخيصا، فالطبيب يقرأ الأنواع معا مع الأعراض والفحص."
+          ],
+          "visual": {"type": "table", "title": "أنواع كريات الدم البيضاء وما يعنيه تغيرها",
+            "head": ["النوع", "الارتفاع يعني غالبا", "الانخفاض يعني غالبا"],
+            "rows": [
+              ["العدلات (Neutrophils)", "عدوى بكتيرية، التهاب، كورتيزون، تدخين، جهد أو توتر", "عدوى فيروسية، نقص حميد وراثي، بعض الأدوية، نقص B12"],
+              ["اللمفاويات (Lymphocytes)", "عدوى فيروسية، السعال الديكي، ونادرا سرطان دم مزمن", "كورتيزون، عدوى شديدة، نقص المناعة"],
+              ["الوحيدات (Monocytes)", "مرحلة التعافي من عدوى، السل، التهابات مزمنة", "نادرا ما تكون له أهمية وحده"],
+              ["الحمضات (Eosinophils)", "حساسية، ربو، أكزيما، ديدان وطفيليات، تفاعل دوائي", "الكورتيزون والتوتر الحاد"],
+              ["القعدات (Basophils)", "حساسية، ونادرا أمراض نخاع العظم", "ليس له أهمية عملية غالبا"]
+            ],
+            "source": "MedlinePlus: Blood Differential", "source_url": "https://medlineplus.gov/lab-tests/blood-differential/"}
+        },
+        {
+          "h2": "أسباب ارتفاع كريات الدم البيضاء",
+          "paras": [
+            "ارتفاع كريات الدم البيضاء (Leukocytosis) فوق 11 هو في الغالب استجابة طبيعية من الجسم لا مرض في الدم. أشهر أسبابه العدوى البكتيرية مثل التهاب اللوزتين الصديدي والتهاب الرئة والتهاب المسالك البولية، وفيها ترتفع العدلات تحديدا. ومن الأسباب الشائعة أيضا التدخين، والسمنة، والجهد البدني الشديد قبل التحليل، والتوتر الحاد، والجراحة والكسور.",
+            "ارتفاع العدلات مع ارتفاع CRP وحمى يرجح عدوى بكتيرية، بينما ارتفاع الخلايا اللمفاوية مع حرارة خفيفة يرجح عدوى فيروسية. وفي الأطفال يرتفع الرقم بسهولة مع أي التهاب، وقد يصل إلى أرقام تخيف الأهل ثم يعود إلى الطبيعي بعد الشفاء. أما ارتفاع الحمضات فيدفع الطبيب إلى السؤال عن الحساسية والربو، وإلى طلب تحليل البراز للبحث عن الديدان، خاصة عند الأطفال ومن يعيشون في مناطق ريفية أو مياهها غير مأمونة.",
+            "ما يخيف الناس عادة هو سرطان الدم (Leukaemia). والحقيقة أن ابيضاض الدم سبب نادر للارتفاع مقارنة بالعدوى والالتهاب. ويشك فيه الطبيب عندما يكون الارتفاع كبيرا جدا ومستمرا، أو عندما تظهر في اللطاخة خلايا غير ناضجة تسمى الأرومات (Blasts)، أو عندما يترافق مع فقر دم ونقص صفائح دون تفسير. فالارتفاع المعزول الخفيف مع نزلة برد لا يشبه هذه الصورة.",
+            "ومن المفيد أن تعرف أن الرقم الكلي قد يبقى طبيعيا رغم تغير نوع واحد. فقد تكون الكريات البيضاء 9 مثلا، والحمضات وحدها مرتفعة بسبب ديدان معوية عند طفل يعاني من حكة ليلية وألم بطن متكرر. لذلك لا تكتف بالنظر إلى السطر الأول من الورقة، بل اقرأ الأنواع الخمسة، أو اطلب من الطبيب أن يشرحها لك."
+          ]
+        },
+        {
+          "h2": "نقص العدلات الحميد: لماذا يكون رقمك منخفضا وأنت سليم؟",
+          "paras": [
+            "هذه أهم فقرة في المقال لكثير من القراء في منطقتنا. فعند نسبة كبيرة من الناس من أصول عربية وإفريقية، يكون عدد العدلات أقل من المعدل المأخوذ من مجتمعات أوروبية، دون أي مرض. يسمى ذلك نقص العدلات الحميد (Benign ethnic neutropenia)، ويرتبط بصفة وراثية في فصيلة دم تسمى Duffy-null. هؤلاء لا يصابون بالعدوى أكثر من غيرهم، ولا يحتاجون إلى علاج.",
+            "الأرقام في منطقتنا لافتة. ففي دراسة من قطر نشرت عام 2022 على متبرعين بالدم عرب أصحاء، كانت نسبة نقص العدلات 10.7 بالمئة، وبلغت 32 بالمئة عند النساء و6 بالمئة عند الرجال، ورأى الباحثون أن نقص الحديد قد يسهم في ذلك عند النساء. وفي دراسة من أبوظبي على أكثر من 26 ألف طفل، ظهر نقص العدلات عند 15.4 بالمئة من أطفال شمال إفريقيا العرب، ونحو 10 بالمئة من أطفال بلاد الشام والعراق والجزيرة العربية.",
+            "المشكلة أن كثيرا من هؤلاء يرسلون إلى فحوص متكررة، وأحيانا إلى خزعة نخاع العظم، بسبب رقم طبيعي بالنسبة لهم. ويعرف النقص الحميد بأنه خفيف ومستقر عبر سنوات، دون عدوى متكررة، ومع بقية صورة الدم طبيعية. فإذا كانت عدلاتك بين 1 و1.5 منذ سنوات وأنت بصحة جيدة، فاحمل تحاليلك القديمة معك عند الطبيب، فهي أقوى دليل على أن الأمر حميد."
+          ],
+          "visual": {"type": "bar", "title": "نسبة نقص العدلات عند أطفال أصحاء في أبوظبي حسب الأصل", "unit": "%",
+            "items": [
+              {"label": "عرب شمال إفريقيا", "value": 15.4, "tone": "warn", "highlight": true},
+              {"label": "عرب الجزيرة العربية", "value": 10.9},
+              {"label": "عرب الشام والعراق", "value": 9.8},
+              {"label": "الهند", "value": 10.2},
+              {"label": "إيران", "value": 3.1}
+            ],
+            "source": "Denic وآخرون، BMC Hematology، 2016", "source_url": "https://pubmed.ncbi.nlm.nih.gov/27213048/"}
+        },
+        {
+          "h2": "أسباب نقص كريات الدم البيضاء الأخرى",
+          "paras": [
+            "إلى جانب النقص الحميد، أكثر أسباب نقص كريات الدم البيضاء (Leukopenia) شيوعا العدوى الفيروسية، مثل الإنفلونزا والحصبة والتهاب الكبد الفيروسي وحمى الضنك. ففي الضنك ينخفض الرقم مع الصفائح بشكل متوقع، ثم يعود مع التعافي. وكذلك الحمى المالطية، أو البروسيلا، التي تنتقل بالحليب غير المبستر في بلادنا، قد تخفض الكريات البيضاء.",
+            "بعض الأدوية تخفض الكريات البيضاء أيضا، مثل بعض أدوية الغدة الدرقية كالكاربيمازول، وبعض المضادات الحيوية، وأدوية الصرع، وبعض الأدوية النفسية، إضافة إلى العلاج الكيميائي طبعا. ومن الأسباب الغذائية نقص فيتامين B12 وحمض الفوليك. وأمراض المناعة الذاتية مثل الذئبة قد تسبب نقصا مستمرا.",
+            "إذا كنت تتناول دواء للغدة الدرقية من نوع الكاربيمازول أو ما يشبهه، وأصبت بالتهاب حلق مع حمى، فهذه حالة تستدعي تحليل صورة دم في اليوم نفسه، لأن هذا الدواء قد يسبب نادرا انخفاضا حادا في العدلات. لا توقف الدواء من نفسك، بل اتصل بطبيبك فورا.",
+            "وكيف يميز الطبيب بين هذه الأسباب وبين النقص الحميد؟ يبدأ عادة بأسئلة بسيطة: هل تتكرر عندك الالتهابات أو قرح الفم؟ هل بدأت دواء جديدا مؤخرا؟ هل في العائلة من لديه الرقم المنخفض نفسه؟ ثم يطلب إعادة صورة الدم مع التعداد التفريقي، وقد يضيف تحليل فيتامين B12 والفولات، والفيريتين عند النساء، لأن دراسة قطر ربطت نقص العدلات عند النساء بانخفاض الهيموغلوبين. وإذا بقيت الصورة غامضة بعد ذلك، أو ظهرت عدوى متكررة، يحول المريض إلى طبيب أمراض الدم."
+          ]
+        },
+        {
+          "h2": "هل الكورتيزون يرفع كريات الدم البيضاء؟",
+          "paras": [
+            "نعم، وبوضوح. أدوية الكورتيزون مثل البريدنيزولون والديكساميثازون، سواء أعطيت حبوبا أو حقنا، ترفع كريات الدم البيضاء خلال ساعات. ففي دراسة نشرت في المجلة الأمريكية للطب عام 1981 على 80 مريضا يتناولون البريدنيزون، تجاوز الرقم أحيانا 20 ألفا منذ اليوم الأول للعلاج، وبلغ ذروته غالبا خلال أسبوعين، وكان الارتفاع في معظمه من العدلات.",
+            "وأظهرت الدراسة نفسها أن الكورتيزون يخفض في الوقت نفسه الحمضات وأحيانا الخلايا اللمفاوية، وهذا نمط يعرفه الأطباء. وما يساعد على التفريق بينه وبين العدوى ظهور الخلايا العصوية غير الناضجة بنسبة أعلى من 6 بالمئة أو حبيبات سامة في اللطاخة، وهذه تميل إلى العدوى لا إلى الكورتيزون.",
+            "لذلك إذا أخذت حقنة كورتيزون لنوبة ربو أو حساسية، أو تتناول حبوبه لمرض مزمن، فأخبر الطبيب والمختبر بذلك قبل التحليل. هذه المعلومة وحدها قد تفسر ارتفاعا يبدو مقلقا على الورق، وتجنبك مضادات حيوية لا تحتاج إليها."
+          ],
+          "visual": {"type": "stats", "title": "أثر البريدنيزون على كريات الدم البيضاء",
+            "items": [
+              {"value": "80", "label": "مريضا تابعتهم الدراسة", "tone": "info"},
+              {"value": "20,000+", "label": "قد يتجاوزها الرقم منذ اليوم الأول", "tone": "warn"},
+              {"value": "أسبوعان", "label": "موعد الذروة في معظم الحالات", "tone": "neutral"}
+            ],
+            "source": "Shoenfeld وآخرون، American Journal of Medicine، 1981", "source_url": "https://pubmed.ncbi.nlm.nih.gov/7304648/"}
+        },
+        {
+          "h2": "متى يكون تغير كريات الدم البيضاء مستعجلا؟",
+          "paras": [
+            "معظم التغيرات في كريات الدم البيضاء لا تحتاج إلى طوارئ، لكن هناك حالات قليلة لا تحتمل الانتظار. أهمها الحمى عند شخص عدلاته أقل من 0.5، لأن الجسم في هذه الحالة يفقد خط دفاعه الأول، وقد تنتشر العدوى بسرعة. وهذا مهم خصوصا لمن يتلقون علاجا كيميائيا أو يتناولون أدوية تخفض المناعة.",
+            "ومن الحالات المستعجلة أيضا ارتفاع كبير جدا في الكريات البيضاء مع تعب شديد أو نزف أو كدمات أو ألم في العظام، أو ظهور خلايا غير ناضجة في اللطاخة، أو انخفاض الهيموغلوبين والصفائح معا دون تفسير. هذه الصور تحتاج إلى تقييم في اليوم نفسه، لا إلى انتظار موعد بعد أسابيع.",
+            "أما إذا كان التغير خفيفا وأنت بصحة جيدة، فالأفضل أن تعيد التحليل بعد شفائك من أي نزلة، وأن تقارن بتحاليلك السابقة. القائمة أدناه هي ما يستدعي التحرك الفوري."
+          ],
+          "visual": {"type": "callout", "tone": "bad", "title": "اطلب رعاية طبية في اليوم نفسه إذا",
+            "items": [
+              "حرارة 38 درجة أو أكثر وعدلاتك أقل من 0.5، أو كنت تتلقى علاجا كيميائيا",
+              "التهاب حلق مع حمى وأنت تتناول الكاربيمازول أو دواء معروفا بخفض العدلات",
+              "كريات بيضاء مرتفعة جدا مع نزف أو كدمات أو تعب شديد",
+              "نقص الهيموغلوبين والصفائح والكريات البيضاء معا دون سبب واضح",
+              "تعرق ليلي غزير ونقص وزن وتضخم غدد لمفاوية مع تحليل غير طبيعي",
+              "قشعريرة شديدة أو هبوط ضغط أو اضطراب وعي مع حمى"
+            ]}
+        },
+        {
+          "h2": "كيف تستعد لتحليل WBC وتعيده بطريقة صحيحة؟",
+          "paras": [
+            "تحليل كريات الدم البيضاء لا يحتاج إلى صيام. لكن لتكون النتيجة معبرة، تجنب الرياضة الشديدة في الساعات التي تسبقه، ولا تدخن قبله مباشرة، وأخبر المختبر بأي دواء تتناوله، خاصة الكورتيزون والمضادات الحيوية وأدوية الغدة الدرقية. وإذا كانت لديك نزلة برد أو التهاب، فاعلم أن الرقم قد يعكس هذه الحالة العابرة لا حالتك المعتادة.",
+            "إذا جاءت النتيجة غير طبيعية بقليل، فيطلب الطبيب عادة إعادتها بعد أسبوعين إلى ستة أسابيع، ويفضل في المختبر نفسه، مع التعداد التفريقي كاملا. وفي المختبرات الصغيرة غير المعتمدة قد تخطئ الأجهزة في التفريق بين الأنواع، فإذا كانت النتيجة غريبة، فاطلب فحص لطاخة الدم تحت المجهر أو أعد التحليل في مختبر أكبر.",
+            "واحتفظ دائما بنسخ تحاليلك القديمة. فرقم عدلات منخفض ثابت منذ عشر سنوات قصة مختلفة تماما عن رقم هبط فجأة هذا الشهر، وطبيبك يحتاج إلى هذه المقارنة أكثر من حاجته إلى أي تحليل جديد. ولمعرفة بقية أرقام الورقة، اقرأ دليلنا الكامل عن صورة الدم الكاملة."
+          ]
+        }
+      ],
+      "tie": "مع تطبيق صحتك يمكنك تصوير ورقة صورة الدم ليحفظ ماسح المختبر رقم الكريات البيضاء والعدلات واللمفاويات مع تواريخها، فترى بسهولة هل الرقم ثابت منذ سنوات أم تغير فجأة، واسأل المساعد الذكي عن معنى ما في ورقتك. يبقى ذلك أداة مساعدة، وأي حمى مع عدلات منخفضة جدا تعني التوجه إلى الطبيب فورا.",
+      "faqs": [
+        {"q": "كم المعدل الطبيعي لكريات الدم البيضاء؟", "a": "عند معظم البالغين من 4 إلى 11 بوحدة 10⁹/L، أي من 4 آلاف إلى 11 ألفا في الميكرولتر. عند الأطفال يكون أعلى، وعند كثير من الأصحاء من أصول عربية وإفريقية قد يكون الحد الأدنى أقل من 4."},
+        {"q": "هل ارتفاع كريات الدم البيضاء يعني سرطان الدم؟", "a": "في الغالب لا. أكثر أسباب الارتفاع شيوعا العدوى البكتيرية والالتهاب والتدخين والكورتيزون. يشك الطبيب في مرض دموي عندما يكون الارتفاع كبيرا ومستمرا أو تظهر خلايا غير ناضجة في اللطاخة."},
+        {"q": "ما معنى نقص العدلات الحميد؟", "a": "هو انخفاض خفيف ومستقر في العدلات عند أصحاء، شائع عند من لهم أصول عربية وإفريقية، ويرتبط بصفة وراثية تسمى Duffy-null. لا يزيد خطر العدوى ولا يحتاج إلى علاج، لكن الطبيب يتأكد أولا من استبعاد الأسباب الأخرى."},
+        {"q": "ماذا يعني ارتفاع الخلايا اللمفاوية؟", "a": "غالبا عدوى فيروسية حديثة أو في طور الشفاء. تأكد أولا من الرقم المطلق لا النسبة المئوية، لأن النسبة قد ترتفع فقط بسبب انخفاض العدلات."},
+        {"q": "ما سبب ارتفاع الحمضات في التحليل؟", "a": "أشهر الأسباب الحساسية والربو والأكزيما والديدان المعوية وبعض الأدوية. إذا كان الارتفاع واضحا فقد يطلب الطبيب تحليل البراز للبحث عن الطفيليات."},
+        {"q": "هل حقنة الكورتيزون ترفع كريات الدم البيضاء؟", "a": "نعم، ترفعها خلال ساعات وقد يتجاوز الرقم 20 ألفا، ومعظم الارتفاع من العدلات. أخبر الطبيب والمختبر إذا أخذت كورتيزون قبل التحليل."},
+        {"q": "هل يحتاج تحليل كريات الدم البيضاء إلى صيام؟", "a": "لا يحتاج إلى صيام. تجنب الجهد الشديد والتدخين قبله مباشرة، وأخبر المختبر بأدويتك لتكون النتيجة معبرة."}
+      ]
+    },
+    "en": {
+      "title": "White Blood Cell Count (WBC): Normal Range and Differential",
+      "desc": "A normal WBC is 4 to 11 x10⁹/L. See a table of neutrophils, lymphocytes and the other types, what high and low results usually mean, and when it is truly urgent.",
+      "keywords": "white blood cell count normal range, WBC blood test, high white blood cells, low white blood cells, neutrophils low, lymphocytes high, benign ethnic neutropenia, eosinophils high, WBC differential",
+      "h1": "White blood cell (WBC) test: what is normal, what high and low counts mean, and how to read the five types",
+      "takeaways": [
+        "A normal adult white cell count is 4 to 11 x10⁹/L, which is 4,000 to 11,000 per microlitre.",
+        "The commonest causes of a high count are bacterial infection, inflammation, smoking and steroids, not leukaemia.",
+        "A mildly low neutrophil count is common in healthy people of Arab and African ancestry, called benign ethnic neutropenia, and it often causes needless worry.",
+        "High eosinophils usually point to allergy, asthma or intestinal worms.",
+        "Fever with neutrophils below 0.5, or a very high count with bleeding or severe tiredness, needs assessment the same day."
+      ],
+      "sections": [
+        {
+          "h2": "What is a normal white blood cell count?",
+          "paras": [
+            "A normal white blood cell count for most adults is between 4 and 11 x10⁹/L, meaning 4,000 to 11,000 cells in every microlitre of blood. You will find it on your complete blood count, or CBC, next to the abbreviation WBC, and depending on the lab it may be written as 6.8 or 6800, which mean the same thing.",
+            "White blood cells are the soldiers of the immune system. They are made in the bone marrow and travel through the blood and tissues, attacking bacteria, viruses and parasites and clearing away damaged cells. They are not a single type but five main types, each with a different job, which is why the total count alone tells you only half the story.",
+            "The number changes through the day and rises after exercise, stress and smoking. It is higher in children and newborns than in adults and rises a little in pregnancy. The limits also differ between populations: a 2025 study of 253 healthy adults in Northern Sudan found the normal range started at about 2.9 rather than 4, which shows that a result like 3.5 can be entirely normal for many people in the region.",
+            "If your number is slightly outside the range and you feel well, the first step is usually to look at the breakdown of white cell types and then repeat the test in a few weeks, not to panic or search for the worst possibility."
+          ],
+          "visual": {"type": "range-scale", "title": "Where your white cell count sits", "label": "WBC", "unit": "10⁹/L", "min": 0, "max": 20,
+            "zones": [{"to": 4, "tone": "warn", "label": "Low"}, {"to": 11, "tone": "good", "label": "Normal"}, {"to": 20, "tone": "warn", "label": "High"}],
+            "marker": {"value": 3.5, "label": "Example: common mild low"},
+            "source": "MedlinePlus: White Blood Count", "source_url": "https://medlineplus.gov/lab-tests/white-blood-count-wbc/"}
+        },
+        {
+          "h2": "WBC differential chart: neutrophils, lymphocytes and the rest",
+          "paras": [
+            "The breakdown of white cell types is called the differential. It splits the total into five types: neutrophils, the first line of defence against bacteria; lymphocytes, which lead the fight against viruses and make antibodies; monocytes, which clean up after inflammation; eosinophils, which tackle parasites and take part in allergy; and basophils, which are very few and also involved in allergic reactions.",
+            "What many people miss is that the lab reports each type in two ways, as a percentage and as an absolute count, and the absolute count is what matters. Lymphocytes at 45 percent may look high, but that can simply reflect low neutrophils while the absolute lymphocyte count is perfectly normal. So look on your report for the numbers marked with a # sign or the letters ABS.",
+            "The table below summarises what a rise or fall in each type usually means. It is a guide to reading your report, not a diagnosis, because your doctor reads the types together with your symptoms and examination."
+          ],
+          "visual": {"type": "table", "title": "White cell types and what changes usually mean",
+            "head": ["Type", "High usually means", "Low usually means"],
+            "rows": [
+              ["Neutrophils", "Bacterial infection, inflammation, steroids, smoking, exertion or stress", "Viral infection, benign inherited low count, some medicines, low B12"],
+              ["Lymphocytes", "Viral infection, whooping cough, rarely chronic leukaemia", "Steroids, severe infection, immune deficiency"],
+              ["Monocytes", "Recovery from infection, tuberculosis, chronic inflammation", "Rarely meaningful on its own"],
+              ["Eosinophils", "Allergy, asthma, eczema, worms and parasites, drug reactions", "Steroids and acute stress"],
+              ["Basophils", "Allergy, rarely bone marrow disease", "Usually of no practical importance"]
+            ],
+            "source": "MedlinePlus: Blood Differential", "source_url": "https://medlineplus.gov/lab-tests/blood-differential/"}
+        },
+        {
+          "h2": "What causes a high white blood cell count?",
+          "paras": [
+            "A white cell count above 11, called leukocytosis, is most often the body responding normally to something, not a disease of the blood. The commonest cause is bacterial infection such as pus-forming tonsillitis, pneumonia or a urinary infection, where neutrophils in particular rise. Smoking, obesity, hard exercise just before the test, acute stress, surgery and fractures are also common causes.",
+            "High neutrophils with a raised CRP and a fever favour a bacterial infection, while high lymphocytes with a mild temperature favour a viral one. In children the count rises easily with any infection and can reach numbers that frighten parents before settling once they recover. High eosinophils lead a doctor to ask about allergy and asthma and to request a stool test for worms, especially in children and in people living in rural areas or with unsafe water.",
+            "What frightens people most is leukaemia. The truth is that leukaemia is a rare cause of a high count compared with infection and inflammation. Doctors suspect it when the rise is very large and persistent, when immature cells called blasts appear on the blood film, or when it comes with unexplained anaemia and low platelets. A mild isolated rise with a cold looks nothing like that picture.",
+            "It also helps to know that the total can stay normal while one type changes. The white count might be 9, for example, with only the eosinophils raised because of intestinal worms in a child with night-time itching and recurring tummy aches. So do not stop at the first line of the report: read all five types, or ask your doctor to walk you through them."
+          ]
+        },
+        {
+          "h2": "Benign ethnic neutropenia: why your count is low when you are healthy",
+          "paras": [
+            "For many readers in the region this is the most important part of the article. In a large share of people of Arab and African ancestry, the neutrophil count sits below a range drawn from European populations, with no disease at all. This is called benign ethnic neutropenia, and it is linked to an inherited blood group trait called Duffy-null. People with it do not get more infections than anyone else and need no treatment.",
+            "The regional figures are striking. A 2022 study of healthy Arab blood donors in Qatar found neutropenia in 10.7 percent overall, 32 percent of women and 6 percent of men, and the researchers suggested iron deficiency may contribute in women. A study of more than 26,000 children in Abu Dhabi found low neutrophils in 15.4 percent of North African Arab children and around 10 percent of children from the Levant, Iraq and the Arabian Peninsula.",
+            "The problem is that many of these people are sent for repeated tests, sometimes even a bone marrow biopsy, over a count that is normal for them. Benign neutropenia is mild and stable over years, with no recurrent infections and the rest of the blood count normal. If your neutrophils have sat between 1 and 1.5 for years and you are well, bring your old results to your doctor, because they are the strongest evidence that it is benign."
+          ],
+          "visual": {"type": "bar", "title": "Low neutrophils in healthy children in Abu Dhabi, by origin", "unit": "%",
+            "items": [
+              {"label": "North African Arab", "value": 15.4, "tone": "warn", "highlight": true},
+              {"label": "Peninsular Arab", "value": 10.9},
+              {"label": "Levant and Iraq Arab", "value": 9.8},
+              {"label": "Indian", "value": 10.2},
+              {"label": "Iranian", "value": 3.1}
+            ],
+            "source": "Denic et al, BMC Hematology, 2016", "source_url": "https://pubmed.ncbi.nlm.nih.gov/27213048/"}
+        },
+        {
+          "h2": "Other causes of a low white blood cell count",
+          "paras": [
+            "Beyond benign neutropenia, the commonest causes of a low white count, called leukopenia, are viral infections such as flu, measles, viral hepatitis and dengue. In dengue the count falls alongside platelets as expected and then recovers. Brucellosis, or Malta fever, caught from unpasteurised milk across the region, can also lower white cells.",
+            "Some medicines lower white cells too, including some thyroid medicines such as carbimazole, certain antibiotics, anti-epileptic drugs, some psychiatric medicines, and of course chemotherapy. Nutritional causes include low vitamin B12 and folate. Autoimmune conditions such as lupus can cause a persistent low count.",
+            "If you take carbimazole or a similar thyroid medicine and develop a sore throat with a fever, you need a blood count the same day, because this medicine can rarely cause a sharp fall in neutrophils. Do not stop the medicine yourself, but call your doctor straight away.",
+            "How does a doctor tell these causes apart from benign neutropenia? Usually with simple questions first: do you get repeated infections or mouth ulcers, have you started a new medicine recently, does anyone in your family have the same low count? Then a repeat blood count with the full differential, often with vitamin B12 and folate, and ferritin in women, since the Qatar study linked low neutrophils in women with lower haemoglobin. If the picture is still unclear after that, or infections keep coming back, the next step is a referral to a haematologist rather than more guesswork."
+          ]
+        },
+        {
+          "h2": "Do steroids raise the white blood cell count?",
+          "paras": [
+            "Yes, clearly. Steroid medicines such as prednisolone and dexamethasone, whether as tablets or injections, raise the white count within hours. In a 1981 study in the American Journal of Medicine of 80 patients taking prednisone, the count sometimes passed 20,000 from the very first day, usually peaked within two weeks, and the rise was mostly neutrophils.",
+            "The same study showed that steroids lower eosinophils, and sometimes lymphocytes, at the same time, a pattern doctors recognise. What helps tell this apart from infection is more than 6 percent immature band cells or toxic granulation on the blood film, which point towards infection rather than steroids.",
+            "So if you have had a steroid injection for an asthma attack or allergy, or take steroid tablets for a long-term condition, tell your doctor and the lab before the test. That one fact can explain a rise that looks worrying on paper and spare you antibiotics you do not need."
+          ],
+          "visual": {"type": "stats", "title": "How prednisone affects the white cell count",
+            "items": [
+              {"value": "80", "label": "patients followed in the study", "tone": "info"},
+              {"value": "20,000+", "label": "count sometimes reached on day one", "tone": "warn"},
+              {"value": "2 weeks", "label": "usual time to peak", "tone": "neutral"}
+            ],
+            "source": "Shoenfeld et al, American Journal of Medicine, 1981", "source_url": "https://pubmed.ncbi.nlm.nih.gov/7304648/"}
+        },
+        {
+          "h2": "When is an abnormal white cell count urgent?",
+          "paras": [
+            "Most changes in the white count do not need emergency care, but a few situations cannot wait. The most important is a fever in someone whose neutrophils are below 0.5, because the body has lost its first line of defence and infection can spread quickly. This matters especially for anyone on chemotherapy or on medicines that suppress immunity.",
+            "Other urgent pictures include a very high white count with severe tiredness, bleeding, bruising or bone pain, immature cells on the blood film, or low haemoglobin and low platelets together with no explanation. These need assessment the same day, not an appointment weeks away.",
+            "If the change is mild and you feel well, the better course is to repeat the test after you have recovered from any cold and to compare it with your previous results. The list below is what calls for prompt action."
+          ],
+          "visual": {"type": "callout", "tone": "bad", "title": "Get medical care the same day if",
+            "items": [
+              "You have a temperature of 38°C or more and neutrophils below 0.5, or you are on chemotherapy",
+              "You have a sore throat with fever while taking carbimazole or another medicine known to lower neutrophils",
+              "Your white count is very high with bleeding, bruising or severe tiredness",
+              "Haemoglobin, platelets and white cells are all low with no clear cause",
+              "Heavy night sweats, weight loss and swollen glands come with an abnormal result",
+              "Fever comes with shaking chills, low blood pressure or confusion"
+            ]}
+        },
+        {
+          "h2": "How to prepare for a WBC test and repeat it properly",
+          "paras": [
+            "A white cell count does not need fasting. To get a meaningful result, avoid hard exercise in the hours before, do not smoke just before the test, and tell the lab about any medicines you take, especially steroids, antibiotics and thyroid medicines. If you have a cold or an infection, remember the number may reflect that passing illness rather than your usual state.",
+            "If the result is slightly abnormal, your doctor will usually repeat it in two to six weeks, ideally at the same lab and with the full differential. In small unaccredited labs the analyser can misclassify cell types, so if a result looks strange, ask for a blood film under the microscope or repeat the test at a larger lab.",
+            "Always keep copies of your old results. A low neutrophil count that has been stable for ten years is a completely different story from one that dropped suddenly this month, and your doctor needs that comparison more than any new test. For the rest of the numbers on the report, read our full guide to the complete blood count."
+          ]
+        }
+      ],
+      "tie": "With the Sihtak app you can photograph your blood count report so the lab scanner saves your white cell, neutrophil and lymphocyte numbers with their dates, letting you see at a glance whether a number has been stable for years or changed suddenly, and you can ask the AI assistant what your report means. It is a helping tool only: a fever with a very low neutrophil count means seeing a doctor at once.",
+      "faqs": [
+        {"q": "What is a normal white blood cell count?", "a": "For most adults it is 4 to 11 x10⁹/L, or 4,000 to 11,000 per microlitre. It is higher in children, and in many healthy people of Arab and African ancestry the lower limit can be below 4."},
+        {"q": "Does a high white blood cell count mean leukaemia?", "a": "Usually not. The commonest causes are bacterial infection, inflammation, smoking and steroids. A blood disease is suspected when the rise is large and persistent or immature cells appear on the blood film."},
+        {"q": "What is benign ethnic neutropenia?", "a": "It is a mild, stable low neutrophil count in healthy people, common in those of Arab and African ancestry and linked to an inherited trait called Duffy-null. It does not raise infection risk and needs no treatment, though a doctor first rules out other causes."},
+        {"q": "What do high lymphocytes mean?", "a": "Most often a recent or resolving viral infection. Check the absolute count rather than the percentage first, because the percentage can rise simply because neutrophils are low."},
+        {"q": "What causes high eosinophils?", "a": "The commonest causes are allergy, asthma, eczema, intestinal worms and some medicines. If the rise is clear, your doctor may ask for a stool test to look for parasites."},
+        {"q": "Does a steroid injection raise the white count?", "a": "Yes, within hours, and the count can pass 20,000, mostly from neutrophils. Tell your doctor and the lab if you have had steroids before the test."},
+        {"q": "Do I need to fast for a white blood cell test?", "a": "No fasting is needed. Avoid hard exercise and smoking just before it, and tell the lab about your medicines so the result is meaningful."}
+      ]
+    }
+  }
+}

@@ -83,7 +83,7 @@ FOOTER = {
         <div class="footer-brand-section"><div class="footer-logo-row"><img src="/images/app-icon-112.webp" alt="" width="40" height="40"><span>صحتك</span></div>
           <p class="footer-tag">مساعدك الصحي الذكي، مجاني وبدون إعلانات.</p>
           <a href="__PLAY__" class="btn btn-primary btn-sm" target="_blank" rel="noopener">حمّل الآن</a></div>
-        <div class="footer-col"><h4>استكشف</h4><ul class="footer-links"><li><a href="/#features">المزايا</a></li><li><a href="/articles/">المقالات</a></li><li><a href="/tools/">الأدوات</a></li></ul></div>
+        <div class="footer-col"><h4>استكشف</h4><ul class="footer-links"><li><a href="/#features">المزايا</a></li><li><a href="/articles/">المقالات</a></li><li><a href="/tools/">الأدوات</a></li><li><a href="/lab-test-reader/">قراءة التحاليل</a></li><li><a href="/pill-reminder/">تذكير الدواء</a></li><li><a href="/family-health/">صحة العائلة</a></li><li><a href="/download/">تحميل التطبيق</a></li></ul></div>
         <div class="footer-col"><h4>قانوني</h4><ul class="footer-links"><li><a href="/privacy/">سياسة الخصوصية</a></li><li><a href="/terms/">شروط الاستخدام</a></li><li><a href="/contact/">تواصل معنا</a></li></ul></div></div>
       <div class="footer-bottom"><p class="footer-copy">&copy; 2026 Sihtak. جميع الحقوق محفوظة.</p>
         <p class="footer-owner" style="font-size:13px;color:var(--text-d);margin-top:6px;"><span>منتج من</span> <a href="https://poctify.com" target="_blank" rel="noopener" style="color:var(--text-m);font-weight:600;text-decoration:none;">POCTIFY LTD</a></p>
@@ -94,7 +94,7 @@ FOOTER = {
         <div class="footer-brand-section"><div class="footer-logo-row"><img src="/images/app-icon-112.webp" alt="" width="40" height="40"><span>Sihtak</span></div>
           <p class="footer-tag">Your smart health companion, free with no ads.</p>
           <a href="__PLAY__" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Download</a></div>
-        <div class="footer-col"><h4>Explore</h4><ul class="footer-links"><li><a href="/#features">Features</a></li><li><a href="/en/articles/">Articles</a></li><li><a href="/en/tools/">Tools</a></li></ul></div>
+        <div class="footer-col"><h4>Explore</h4><ul class="footer-links"><li><a href="/#features">Features</a></li><li><a href="/en/articles/">Articles</a></li><li><a href="/en/tools/">Tools</a></li><li><a href="/en/lab-test-reader/">Lab test reader</a></li><li><a href="/en/pill-reminder/">Pill reminder</a></li><li><a href="/en/family-health/">Family health</a></li><li><a href="/en/download/">Download the app</a></li></ul></div>
         <div class="footer-col"><h4>Legal</h4><ul class="footer-links"><li><a href="/privacy/">Privacy Policy</a></li><li><a href="/terms/">Terms of Service</a></li><li><a href="/contact/">Contact Us</a></li></ul></div></div>
       <div class="footer-bottom"><p class="footer-copy">&copy; 2026 Sihtak. All rights reserved.</p>
         <p class="footer-owner" style="font-size:13px;color:var(--text-d);margin-top:6px;"><span>A product of</span> <a href="https://poctify.com" target="_blank" rel="noopener" style="color:var(--text-m);font-weight:600;text-decoration:none;">POCTIFY LTD</a></p>
@@ -281,7 +281,8 @@ def a1c_body(lang):
 def labunit_body(lang):
     if lang == "ar":
         opts = [("glucose", "سكر الدم (الغلوكوز)"), ("cholesterol", "الكوليسترول (كلي/LDL/HDL)"),
-                ("triglycerides", "الدهون الثلاثية"), ("creatinine", "الكرياتينين"), ("urea", "اليوريا (Urea)"), ("bun", "نتروجين اليوريا (BUN)")]
+                ("triglycerides", "الدهون الثلاثية"), ("creatinine", "الكرياتينين"), ("urea", "اليوريا (Urea)"), ("bun", "نتروجين اليوريا (BUN)"),
+                ("vitd", "فيتامين د (25-OH)"), ("uric", "حمض اليوريك"), ("hgb", "الهيموجلوبين (HGB)"), ("calcium", "الكالسيوم"), ("bili", "البيليروبين")]
         options = "".join(f'<option value="{v}">{e(t)}</option>' for v, t in opts)
         return ('<div class="tool-card">\n  <div class="tool-fields">\n'
             f'    <div class="tool-field"><label for="lu-analyte">التحليل</label><select class="tool-select" id="lu-analyte">{options}</select></div>\n'
@@ -291,7 +292,8 @@ def labunit_body(lang):
             '  <button class="tool-btn" id="lu-calc" type="button">حوّل الوحدة</button>\n'
             '  <div class="tool-result" id="lu-result"><div class="tool-big">--</div><div class="tool-unit"></div><div class="tool-sub"></div></div>\n</div>\n')
     opts = [("glucose", "Glucose"), ("cholesterol", "Cholesterol (total/LDL/HDL)"),
-            ("triglycerides", "Triglycerides"), ("creatinine", "Creatinine"), ("urea", "Urea"), ("bun", "Blood urea nitrogen (BUN)")]
+            ("triglycerides", "Triglycerides"), ("creatinine", "Creatinine"), ("urea", "Urea"), ("bun", "Blood urea nitrogen (BUN)"),
+            ("vitd", "Vitamin D (25-OH)"), ("uric", "Uric acid"), ("hgb", "Haemoglobin (HGB)"), ("calcium", "Calcium"), ("bili", "Bilirubin")]
     options = "".join(f'<option value="{v}">{e(t)}</option>' for v, t in opts)
     return ('<div class="tool-card">\n  <div class="tool-fields">\n'
         f'    <div class="tool-field"><label for="lu-analyte">Analyte</label><select class="tool-select" id="lu-analyte">{options}</select></div>\n'

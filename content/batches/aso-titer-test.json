@@ -1,0 +1,365 @@
+{
+  "slug": "aso-titer-test",
+  "category": "lab-tests",
+  "chip_ar": "فهم التحاليل",
+  "chip_en": "Understanding Lab Tests",
+  "date_iso": "2026-11-29",
+  "sources": [
+    {"label": "Kotby AA, Habeeb NM, Ezz El Elarab S et al: Antistreptolysin O titer in health and disease: levels and significance, Pediatric reports, 2012", "url": "https://pubmed.ncbi.nlm.nih.gov/22690314/"},
+    {"label": "Gewitz MH, Baltimore RS, Tani LY et al: Revision of the Jones Criteria for the diagnosis of acute rheumatic fever in the era of Doppler echocardiography: a scientific statement from the American Heart Association, Circulation, 2015", "url": "https://pubmed.ncbi.nlm.nih.gov/25908771/"},
+    {"label": "Gerber MA, Baltimore RS, Eaton CB et al: Prevention of rheumatic fever and diagnosis and treatment of acute Streptococcal pharyngitis: a scientific statement from the American Heart Association Rheumatic Fever, Endocarditis, and Kawasaki Disease Committee of the Council on Cardiovascular Disease in the Young, the Interdisciplinary Council on Functional Genomics and Translational Biology, and the Interdisciplinary Council on Quality of Care and Outcomes Research: endorsed by the American Academy of Pediatrics, Circulation, 2009", "url": "https://pubmed.ncbi.nlm.nih.gov/19246689/"},
+    {"label": "Fareed A, Saleh O, Maklady F et al: Screening for the prevalence of rheumatic heart disease among school children in Egypt, Echocardiography (Mount Kisco, N.Y.), 2023", "url": "https://pubmed.ncbi.nlm.nih.gov/37129364/"},
+    {"label": "Hossain A: Tests for streptolysin-O antibodies in health and suspected streptococcal infections in Saudi Arabia, The Journal of tropical medicine and hygiene, 1987", "url": "https://pubmed.ncbi.nlm.nih.gov/3586090/"},
+    {"label": "World Health Organization: Rheumatic heart disease fact sheet", "url": "https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease"}
+  ],
+  "content": {
+    "ar": {
+      "title": "تحليل ASO: المعدل الطبيعي للأطفال والكبار ومعنى ارتفاعه",
+      "desc": "المعدل الطبيعي لتحليل ASO حسب العمر، ولماذا لا يعني ارتفاعه وحده حمى روماتيزمية، ومعايير جونز بلغة بسيطة، ومتى تكون إبرة البنسلين الشهرية ضرورية فعلا.",
+      "keywords": "تحليل ASO, تحليل ASOT, ارتفاع ASO, ASO الطبيعي للأطفال, تحليل الحمى الروماتيزمية, تحليل الروماتيزم للأطفال, انتي ستربتوليسين, إبرة البنسلين طويلة المفعول, Antistreptolysin O, ASO titre",
+      "h1": "تحليل ASO (Antistreptolysin O): ماذا يعني الارتفاع، وهل يحتاج طفلك فعلا إلى إبرة البنسلين الشهرية؟",
+      "takeaways": [
+        "تحليل ASO يقيس أجساما مضادة تركتها عدوى سابقة ببكتيريا المكورات العقدية، ولا يدل على التهاب حالي ولا على الحمى الروماتيزمية وحده.",
+        "المعدل الطبيعي يختلف بحسب العمر والمختبر، والأطفال في سن المدرسة لديهم قيم أعلى من الكبار، وفي دراسة مصرية بلغ الحد الأعلى الطبيعي 400 IU عند أطفال أصحاء.",
+        "الحمى الروماتيزمية تشخص بمعايير جونز: أعراض محددة في القلب والمفاصل والجلد والجهاز العصبي، مع دليل على عدوى عقدية حديثة، وليس برقم ASO.",
+        "ألم المفاصل مع ASO مرتفع وحده ليس حمى روماتيزمية، ولا يبرر إبرة البنسلين الشهرية لسنوات.",
+        "من شخصت إصابته بالحمى الروماتيزمية فعلا يحتاج إلى الوقاية بالبنسلين المنتظم لسنوات، والتوقف عنها خطر حقيقي على صمامات القلب."
+      ],
+      "sections": [
+        {
+          "h2": "ما هو تحليل ASO وما معدله الطبيعي؟",
+          "paras": [
+            "تحليل ASO، ويكتب أحيانا ASOT أو ASO titre، اختصار لعبارة الأجسام المضادة للستربتوليسين O (Antistreptolysin O). الستربتوليسين مادة تفرزها بكتيريا المكورات العقدية من المجموعة A (Group A Streptococcus)، وهي البكتيريا المسؤولة عن بعض حالات التهاب الحلق واللوزتين. عندما يصاب الطفل بهذه البكتيريا، يصنع جهازه المناعي أجساما مضادة ضد الستربتوليسين، وهذه الأجسام هي ما يقيسه التحليل.",
+            "الجواب المباشر عن المعدل الطبيعي: لا يوجد رقم واحد يصلح للجميع. كثير من المختبرات تكتب للكبار حدا أعلى نحو 200 IU/mL، وبعضها يكتب أقل من 200 أو أقل من 250. أما الأطفال في سن المدرسة فقيمهم الطبيعية أعلى، لأنهم يصابون بالتهابات الحلق العقدية مرارا. في دراسة من مستشفى جامعة عين شمس في القاهرة شملت 200 طفل سليم، بلغ الحد الأعلى الطبيعي 400 IU، وفي دراسة سعودية قديمة كانت القيم الطبيعية أعلى ما يكون عند أطفال المدارس مقارنة ببقية الأعمار.",
+            "لذلك إذا رأيت في تقرير طفلك رقما مثل 300 أو 400 IU/mL وبجانبه كلمة مرتفع، فاعلم أن هذا الرقم قد يكون طبيعيا تماما لطفل في عمره يعيش في منطقتنا. والأهم من الرقم هو سبب طلب التحليل أصلا، وما الأعراض التي يعاني منها الطفل."
+          ],
+          "visual": {
+            "type": "range-scale",
+            "title": "أين تقع نتيجة ASO عند طفل في سن المدرسة",
+            "label": "ASO",
+            "unit": "IU/mL",
+            "min": 0,
+            "max": 1000,
+            "zones": [
+              {"to": 200, "tone": "good", "label": "طبيعي للكبار"},
+              {"to": 400, "tone": "info", "label": "شائع عند الأطفال"},
+              {"to": 1000, "tone": "warn", "label": "مرتفع"}
+            ],
+            "marker": {"value": 320, "label": "مثال: طبيعي لطفل في العاشرة"},
+            "source": "Kotby وآخرون، Pediatric Reports، 2012",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/22690314/"
+          }
+        },
+        {
+          "h2": "متى يرتفع ASO ومتى ينخفض؟",
+          "paras": [
+            "أهم حقيقة عن تحليل ASO أنه يتأخر عن العدوى. فالأجسام المضادة تبدأ بالارتفاع بعد أسبوع إلى ثلاثة أسابيع من التهاب الحلق العقدي، وتصل إلى ذروتها بعد ثلاثة إلى خمسة أسابيع تقريبا، ثم تنخفض ببطء على مدى أشهر. وهذا يعني أن ASO لا يفيد في تشخيص التهاب الحلق الحالي، فالطفل المصاب اليوم بالتهاب اللوزتين قد يكون رقمه طبيعيا تماما.",
+            "ويعني أيضا أن ارتفاع ASO اليوم قد يكون أثرا لالتهاب حلق عابر قبل شهر أو شهرين، شفي منه الطفل تماما. ولهذا لا معنى لإعادة ASO كل شهر لمتابعة الطفل، ولا يعد انخفاضه هدفا للعلاج. فالرقم ينخفض من تلقاء نفسه مع الوقت، وإبر البنسلين لا تخفضه بسرعة ولا تحتاج إلى أن تفعل.",
+            "لتشخيص التهاب الحلق العقدي الحالي، تستخدم مسحة الحلق السريعة (Rapid strep test) أو مزرعة الحلق (Throat culture)، وليس تحليل الدم. وعند الشك في الحمى الروماتيزمية قد يطلب الطبيب ASO مرتين بفاصل أسبوعين، لأن الارتفاع الواضح بين القراءتين أقوى دلالة من رقم واحد. وبعض الأطباء يضيف تحليل Anti-DNase B لأنه يرتفع أيضا بعد التهابات الجلد العقدية التي لا ترفع ASO كثيرا."
+          ],
+          "visual": {
+            "type": "timeline",
+            "title": "رحلة ASO بعد التهاب الحلق العقدي",
+            "items": [
+              {"when": "اليوم الأول", "what": "التهاب حلق ببكتيريا عقدية، ASO ما زال طبيعيا"},
+              {"when": "بعد 1 إلى 3 أسابيع", "what": "تبدأ الأجسام المضادة بالارتفاع"},
+              {"when": "بعد 3 إلى 5 أسابيع", "what": "يصل ASO إلى ذروته تقريبا"},
+              {"when": "خلال الأشهر التالية", "what": "ينخفض الرقم ببطء دون أي علاج"}
+            ]
+          }
+        },
+        {
+          "h2": "ارتفاع ASO: ماذا يعني وماذا لا يعني؟",
+          "paras": [
+            "ارتفاع ASO يعني شيئا واحدا فقط: أن الطفل تعرض لبكتيريا المكورات العقدية في الأسابيع أو الأشهر الماضية. لا يعني أن البكتيريا ما زالت في حلقه، ولا يعني أن لديه حمى روماتيزمية، ولا يعني أن قلبه في خطر. ففي منطقتنا يتعرض أغلب الأطفال لهذه البكتيريا مرات عدة في سنوات المدرسة، ومعظمهم لا يصاب بأي مضاعفات.",
+            "في الدراسة المصرية نفسها، كان الحد الأعلى عند أطفال أصحاء يتكرر لديهم التهاب اللوزتين أكثر من ثلاث مرات في السنة 1600 IU، أي أربعة أضعاف أقرانهم، وكان الرقم يرتفع مع عدد نوبات التهاب اللوزتين ويزيد في الشتاء وبعد سن العاشرة. وحذر الباحثون صراحة من أن الإفراط في تشخيص الحمى الروماتيزمية بناء على ارتفاع ASO ليس أمرا نادرا في المناطق الموبوءة.",
+            "هذه هي المشكلة التي تراها عائلات كثيرة: طفل يشكو ألما في ساقيه ليلا، يطلب له تحليل ASO فيكون 400، فيقال للأهل إنه روماتيزم ويبدأ بإبرة بنسلين كل شهر لسنوات. هذا القرار يحتاج إلى أكثر بكثير من رقم ASO، كما سنشرح في الأقسام التالية.",
+            "فما الذي تفعله إذا وجدت ASO مرتفعا في تقرير طفلك وهو بصحة جيدة ولا يشكو شيئا محددا؟ في الغالب لا شيء سوى الاطمئنان. لا يحتاج الطفل إلى مضاد حيوي، ولا إلى إعادة التحليل، ولا إلى إبر. ويستحق الأمر زيارة الطبيب فقط إذا ظهرت أعراض من النوع الذي نشرحه أدناه، مثل تورم مفصل مع حرارة، أو ضيق في التنفس، أو حركات لاإرادية، أو بول داكن. واحتفظ بالتقرير مع تاريخه، فقد يفيد الطبيب لاحقا إن احتاج إلى مقارنة رقمين."
+          ]
+        },
+        {
+          "h2": "الحمى الروماتيزمية ومعايير جونز بلغة بسيطة",
+          "paras": [
+            "الحمى الروماتيزمية (Rheumatic fever) رد فعل مناعي يحدث بعد أسابيع من التهاب حلق عقدي لم يعالج جيدا، فيهاجم جهاز المناعة بالخطأ القلب والمفاصل والجلد والدماغ. لا يوجد تحليل واحد يشخصها. يعتمد الأطباء في العالم على معايير جونز (Jones criteria) التي حدثتها جمعية القلب الأمريكية عام 2015، وأضافت إليها تخطيط صدى القلب (Echocardiography) لكشف التهاب القلب الذي لا يسمع بالسماعة.",
+            "الفكرة بسيطة: يجب أولا وجود دليل على عدوى عقدية حديثة، وهنا فقط يأتي دور ASO أو مسحة الحلق. ثم يجب أن يكون لدى الطفل علامتان رئيسيتان، أو علامة رئيسية وعلامتان ثانويتان. والعلامات الرئيسية خمس: التهاب القلب، والتهاب المفاصل، والرقص أو الحركات اللاإرادية (Chorea)، وطفح جلدي حلقي نادر، وعقيدات صغيرة غير مؤلمة تحت الجلد قرب المفاصل.",
+            "والعلامات الثانوية تشمل الحمى، وارتفاع علامات الالتهاب في الدم مثل سرعة الترسيب ESR وتحليل CRP، وتغيرا معينا في تخطيط القلب الكهربائي، وألم المفاصل دون تورم. وفي المناطق التي ينتشر فيها المرض، ومنها أجزاء من منطقتنا، تكون المعايير أوسع قليلا، فيقبل التهاب مفصل واحد أو ألم عدة مفاصل علامة رئيسية. لكن حتى في هذه الحالة، ASO مرتفع مع ألم مفاصل وحده لا يكفي أبدا للتشخيص."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "معايير جونز المعدلة باختصار",
+            "head": ["النوع", "العلامات", "ملاحظة"],
+            "rows": [
+              ["شرط أساسي", "دليل على عدوى عقدية حديثة", "ASO مرتفع أو متصاعد، أو مسحة حلق إيجابية"],
+              ["علامات رئيسية", "التهاب القلب، التهاب المفاصل، الحركات اللاإرادية، الطفح الحلقي، العقيدات تحت الجلد", "التهاب القلب قد يكشف بالإيكو فقط"],
+              ["علامات ثانوية", "الحمى، ارتفاع ESR أو CRP، تغير في تخطيط القلب، ألم المفاصل", "ألم المفاصل لا يعد إذا عد التهاب المفاصل رئيسيا"],
+              ["التشخيص", "علامتان رئيسيتان، أو رئيسية وثانويتان", "مع الشرط الأساسي دائما"]
+            ],
+            "source": "Gewitz وآخرون، جمعية القلب الأمريكية، Circulation، 2015",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/25908771/"
+          }
+        },
+        {
+          "h2": "ASO مرتفع مع ألم المفاصل: هل هي حمى روماتيزمية؟",
+          "paras": [
+            "التهاب المفاصل في الحمى الروماتيزمية له صفات مميزة: يصيب المفاصل الكبيرة مثل الركبتين والكاحلين والمرفقين والرسغين، ويكون المفصل متورما وساخنا ومؤلما جدا حتى إن الطفل لا يحتمل لمسه، وينتقل من مفصل إلى آخر خلال أيام، ويصاحبه غالبا ارتفاع في الحرارة وفي CRP وسرعة الترسيب. ويستجيب بسرعة واضحة لمسكنات الالتهاب، ثم يشفى دون أن يترك أثرا في المفصل.",
+            "أما ألم الساقين الليلي عند طفل نشيط في النهار ولا يعرج، فأشيع أسبابه آلام النمو، وهي حالة غير خطيرة. وهناك أسباب أخرى لألم المفاصل عند أطفالنا يجب أن يفكر فيها الطبيب: الالتهابات الفيروسية العابرة، ونقص فيتامين د، وليونة المفاصل الزائدة، وأمراض المناعة مثل التهاب المفاصل الشبابي، وفقر الدم المنجلي في العائلات التي يوجد فيها، والحمى المالطية في المناطق التي يشرب فيها الحليب غير المبستر.",
+            "لذلك إذا قيل لك إن طفلك مصاب بالحمى الروماتيزمية، فمن حقك أن تسأل: ما العلامات الرئيسية التي وجدها الطبيب؟ هل كان المفصل متورما فعلا أم مؤلما فقط؟ هل أجري تخطيط صدى القلب؟ هل كانت علامات الالتهاب مرتفعة؟ هذه الأسئلة لا تعني التشكيك في الطبيب، بل تساعدك على فهم قرار سيستمر سنوات."
+          ],
+          "visual": {
+            "type": "steps",
+            "title": "أسئلة تطرحها على الطبيب قبل بدء إبرة البنسلين الشهرية",
+            "items": [
+              "ما العلامات الرئيسية من معايير جونز التي وجدتها عند طفلي؟",
+              "هل كان المفصل متورما وساخنا، أم كان الألم وحده؟",
+              "هل أجري تخطيط صدى القلب (Echo)، وماذا أظهر؟",
+              "هل كانت CRP وسرعة الترسيب مرتفعة؟",
+              "كم سنة سيحتاج طفلي إلى الإبرة، ولماذا هذه المدة؟"
+            ]
+          }
+        },
+        {
+          "h2": "متى تكون إبرة البنسلين الشهرية ضرورية فعلا؟",
+          "paras": [
+            "الإبرة المقصودة هي البنسلين طويل المفعول، واسمه العلمي البنزاثين بنسلين (Benzathine penicillin G)، وتعطى في العضل عادة كل ثلاثة إلى أربعة أسابيع. هدفها ليس علاج ASO المرتفع، بل منع أي التهاب حلق عقدي جديد عند طفل أصيب فعلا بالحمى الروماتيزمية، لأن كل نوبة جديدة قد تزيد تلف صمامات القلب. وهذا ما يسمى الوقاية الثانوية، وتؤكد منظمة الصحة العالمية أنها الوسيلة الأنجع لمنع تكرار المرض.",
+            "عند الطفل الذي شخص تشخيصا صحيحا، هذه الإبرة منقذة للقلب، والتوقف عنها أو تأخيرها من الأخطاء الشائعة والخطرة. وتحدد جمعية القلب الأمريكية مدتها بحسب ما أصاب القلب، كما في الجدول أدناه، وقد يقرر طبيب القلب مدة أطول في بعض الحالات.",
+            "أما الطفل الذي لم تتحقق فيه معايير جونز، فإبرة البنسلين الشهرية لا تفيده، وتعرضه لألم الحقن المتكرر وللخوف من الذهاب إلى العيادة، ولخطر الحساسية من البنسلين، وهي نادرة لكنها قد تكون شديدة، ولهذا يجب أن تعطى الإبرة دائما في مكان مجهز للتعامل مع الحساسية. كما أن الاستعمال غير الضروري للمضادات الحيوية يساهم في مشكلة مقاومة البكتيريا. وإذا كان طفلك يأخذ الإبرة الآن، فلا توقفها من تلقاء نفسك، بل راجع طبيب أطفال أو طبيب قلب أطفال ليعيد تقييم التشخيص."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "مدة الوقاية بالبنسلين بعد الحمى الروماتيزمية المؤكدة",
+            "head": ["الحالة", "المدة المعتادة"],
+            "rows": [
+              ["حمى روماتيزمية دون التهاب في القلب", "5 سنوات أو حتى عمر 21 سنة، أيهما أطول"],
+              ["التهاب في القلب شفي دون أثر في الصمامات", "10 سنوات أو حتى عمر 21 سنة، أيهما أطول"],
+              ["التهاب في القلب مع إصابة دائمة في الصمامات", "10 سنوات أو حتى عمر 40 سنة، أيهما أطول، وأحيانا مدى الحياة"]
+            ],
+            "source": "Gerber وآخرون، جمعية القلب الأمريكية، Circulation، 2009",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/19246689/"
+          }
+        },
+        {
+          "h2": "الحمى الروماتيزمية وأمراض صمامات القلب ما زالت موجودة في منطقتنا",
+          "paras": [
+            "الحديث عن الإفراط في التشخيص لا يعني أن المرض اختفى. تقدر منظمة الصحة العالمية أن مرض القلب الروماتيزمي يصيب نحو 55 مليون شخص في العالم ويقتل نحو 360 ألفا كل عام، وتذكر الشرق الأوسط بين المناطق التي ما زال منتشرا فيها. وهو أشيع مرض قلب مكتسب عند من هم دون الخامسة والعشرين.",
+            "وفي مصر، فحص باحثون بتخطيط صدى القلب 1560 تلميذا بين 6 و18 سنة في محافظات شرقية، ونشروا نتائجهم عام 2023، فوجدوا مرض قلب روماتيزميا مؤكدا عند 2.3 بالمئة منهم، دون حساب الحالات غير المحسومة، وكان ارتجاع الصمام التاجي أشيع إصابة. كثير من هؤلاء الأطفال لم يكن لديهم تشخيص سابق.",
+            "والمرض يمنع في أساسه بخطوة بسيطة: علاج التهاب الحلق العقدي بالمضاد الحيوي المناسب وللمدة الكاملة التي يحددها الطبيب، وعادة عشرة أيام للبنسلين أو الأموكسيسيلين. فإذا شعر الطفل بتحسن في اليوم الثالث، لا يوقف الدواء. هذا العلاج المبكر هو ما يحمي القلب فعلا، وليس تحليل ASO."
+          ],
+          "visual": {
+            "type": "stats",
+            "title": "عبء مرض القلب الروماتيزمي",
+            "items": [
+              {"value": "55 مليون", "label": "مصاب في العالم", "tone": "warn"},
+              {"value": "360 ألف", "label": "وفاة كل عام", "tone": "bad"},
+              {"value": "2.3%", "label": "من تلاميذ مدارس في شرق مصر لديهم إصابة مؤكدة", "tone": "warn"}
+            ],
+            "source": "منظمة الصحة العالمية، وFareed وآخرون، Echocardiography، 2023",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/37129364/"
+          }
+        },
+        {
+          "h2": "متى يكون الأمر عاجلا؟ علامات تستدعي الطبيب سريعا",
+          "paras": [
+            "تحليل ASO نفسه لا يكون حالة طارئة أبدا. لكن بعض الأعراض التي تظهر بعد التهاب الحلق بأسابيع تحتاج إلى فحص طبي في اليوم نفسه، لأنها قد تدل على التهاب في القلب أو في الكلى. ومن مضاعفات العدوى العقدية التهاب الكلى التالي للعدوى العقدية (Post-streptococcal glomerulonephritis)، ويظهر غالبا ببول داكن بلون الشاي أو الكولا وتورم حول العينين وارتفاع في ضغط الدم.",
+            "أما الطفل المشخص سابقا بالحمى الروماتيزمية أو بمرض في صمامات القلب، فأي ضيق في التنفس أو تورم في القدمين أو خفقان جديد عنده يستدعي مراجعة طبيب القلب دون تأخير. والفتيات المصابات بمرض صمامي يحتجن إلى متابعة قلبية قبل الحمل وخلاله، لأن الحمل يزيد العبء على الصمامات."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "bad",
+            "title": "راجع الطبيب أو الطوارئ في اليوم نفسه إذا ظهر بعد التهاب الحلق",
+            "items": [
+              "ضيق في التنفس أو ألم في الصدر أو خفقان واضح",
+              "مفصل متورم وساخن ومؤلم جدا مع حرارة",
+              "حركات لاإرادية مفاجئة في اليدين أو الوجه أو تغير في خط اليد",
+              "بول داكن بلون الشاي أو الكولا مع تورم حول العينين",
+              "تورم في القدمين أو تعب شديد عند طفل مصاب بمرض في صمامات القلب"
+            ]
+          }
+        }
+      ],
+      "tie": "بتطبيق صحتك تستطيع حفظ نتائج ASO وCRP وتواريخ التهابات الحلق ومواعيد إبرة البنسلين لطفلك، فلا تفوتك جرعة إن كان يحتاجها فعلا، ويرى الطبيب الصورة كاملة بدلا من رقم واحد.",
+      "faqs": [
+        {"q": "ما المعدل الطبيعي لتحليل ASO عند الأطفال؟", "a": "يختلف بحسب العمر والمختبر. كثير من المختبرات تكتب للكبار حدا أعلى نحو 200 IU/mL، لكن الأطفال في سن المدرسة لديهم قيم أعلى، وفي دراسة مصرية بلغ الحد الأعلى الطبيعي عند أطفال أصحاء 400 IU."},
+        {"q": "هل ارتفاع ASO يعني أن طفلي مصاب بالحمى الروماتيزمية؟", "a": "لا. ارتفاع ASO يعني فقط أن الطفل تعرض لبكتيريا عقدية في الأسابيع أو الأشهر الماضية. تشخيص الحمى الروماتيزمية يحتاج إلى علامات محددة في القلب أو المفاصل أو الجلد أو الجهاز العصبي وفق معايير جونز."},
+        {"q": "هل يدل تحليل ASO على التهاب اللوزتين الحالي؟", "a": "لا، لأن ASO يبدأ بالارتفاع بعد أسبوع إلى ثلاثة أسابيع من العدوى. لتشخيص التهاب الحلق العقدي الحالي تستخدم مسحة الحلق السريعة أو مزرعة الحلق."},
+        {"q": "كم يحتاج ASO لينخفض بعد العدوى؟", "a": "يصل إلى ذروته بعد ثلاثة إلى خمسة أسابيع تقريبا، ثم ينخفض ببطء على مدى أشهر من تلقاء نفسه. لذلك لا فائدة من إعادته كل شهر، ولا يعد خفضه هدفا للعلاج."},
+        {"q": "هل تخفض إبرة البنسلين طويل المفعول رقم ASO؟", "a": "ليس هذا هدفها. الإبرة تمنع التهابات حلق عقدية جديدة عند من أصيب فعلا بالحمى الروماتيزمية، لحماية صمامات القلب. إعطاؤها لخفض رقم ASO وحده لا يستند إلى دليل."},
+        {"q": "طفلي يأخذ إبرة البنسلين الشهرية، هل أوقفها؟", "a": "لا توقفها من تلقاء نفسك، فإن كان التشخيص صحيحا فالتوقف خطر على القلب. راجع طبيب أطفال أو طبيب قلب أطفال واطلب إعادة تقييم التشخيص وفق معايير جونز وتخطيط صدى القلب."},
+        {"q": "ما الفرق بين ASO وتحليل الروماتويد RF؟", "a": "ASO يقيس أجساما مضادة لبكتيريا عقدية ويرتبط بالحمى الروماتيزمية، أما RF فيرتبط غالبا بالتهاب المفاصل الروماتويدي عند الكبار. هما مرضان مختلفان رغم تشابه الاسم بالعربية."}
+      ]
+    },
+    "en": {
+      "title": "ASO Titre Test: Normal Range in Children and What High Means",
+      "desc": "Normal ASO titre by age, why a high result alone is not rheumatic fever, the Jones criteria in plain words, and when monthly penicillin injections are truly needed.",
+      "keywords": "ASO test, ASO titre, ASOT blood test, high ASO, normal ASO in children, antistreptolysin O, rheumatic fever test, Jones criteria, benzathine penicillin injection, anti-DNase B",
+      "h1": "ASO titre (antistreptolysin O): what a high result means, and does your child really need monthly penicillin injections?",
+      "takeaways": [
+        "The ASO test measures antibodies left behind by a past strep infection. It does not show a current infection and cannot diagnose rheumatic fever on its own.",
+        "Normal values vary with age and lab, school-age children run higher than adults, and in an Egyptian study the upper limit of normal in healthy children was 400 IU.",
+        "Rheumatic fever is diagnosed with the Jones criteria, specific signs in the heart, joints, skin and nervous system plus evidence of a recent strep infection, not with an ASO number.",
+        "Joint pain with a high ASO alone is not rheumatic fever and does not justify years of monthly penicillin injections.",
+        "Anyone genuinely diagnosed with rheumatic fever needs regular penicillin prevention for years, and stopping it is a real danger to the heart valves."
+      ],
+      "sections": [
+        {
+          "h2": "What is the ASO test and what is a normal result?",
+          "paras": [
+            "The ASO test, sometimes written ASOT or ASO titre, stands for antistreptolysin O. Streptolysin O is a substance released by group A streptococcus, the bacterium behind some cases of sore throat and tonsillitis. When a child is infected, their immune system makes antibodies against streptolysin, and those antibodies are what the test measures.",
+            "The direct answer on normal values is that no single number fits everyone. Many labs print an adult upper limit of about 200 IU/mL, and some use below 200 or below 250. School-age children have higher normal values, because they catch strep throat repeatedly. In a study at Ain Shams University Hospital in Cairo of 200 healthy children, the upper limit of normal was 400 IU, and an older Saudi study found normal values were highest in school-age children compared with every other age group.",
+            "So if your child's report shows a number such as 300 or 400 IU/mL with the word high next to it, that number may be completely normal for a child of that age living in the region. What matters more than the number is why the test was ordered in the first place, and what symptoms your child actually has."
+          ],
+          "visual": {
+            "type": "range-scale",
+            "title": "Where an ASO result sits for a school-age child",
+            "label": "ASO",
+            "unit": "IU/mL",
+            "min": 0,
+            "max": 1000,
+            "zones": [
+              {"to": 200, "tone": "good", "label": "Adult normal"},
+              {"to": 400, "tone": "info", "label": "Common in children"},
+              {"to": 1000, "tone": "warn", "label": "High"}
+            ],
+            "marker": {"value": 320, "label": "Example: normal for a 10-year-old"},
+            "source": "Kotby et al, Pediatric Reports, 2012",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/22690314/"
+          }
+        },
+        {
+          "h2": "When does ASO go up and when does it come down?",
+          "paras": [
+            "The most important fact about the ASO test is that it lags behind the infection. Antibodies start to rise one to three weeks after a strep throat, peak at roughly three to five weeks, and then fall slowly over months. That means ASO is no use for diagnosing a sore throat today. A child with tonsillitis right now may have a completely normal result.",
+            "It also means a high ASO today may simply be the trace of a passing sore throat a month or two ago that your child has fully recovered from. That is why there is no point repeating ASO every month to follow a child, and bringing it down is not a goal of treatment. The number falls by itself with time, and penicillin injections do not bring it down quickly, nor do they need to.",
+            "To diagnose a current strep throat, doctors use a rapid strep test or a throat culture, not a blood test. When rheumatic fever is suspected, a doctor may order ASO twice, two weeks apart, because a clear rise between the two readings means more than any single number. Some doctors add an anti-DNase B test, which also rises after strep skin infections that do not push ASO up much."
+          ],
+          "visual": {
+            "type": "timeline",
+            "title": "How ASO changes after a strep throat",
+            "items": [
+              {"when": "Day one", "what": "Strep throat begins, ASO is still normal"},
+              {"when": "After 1 to 3 weeks", "what": "Antibodies start to rise"},
+              {"when": "After 3 to 5 weeks", "what": "ASO reaches roughly its peak"},
+              {"when": "Over the following months", "what": "The number falls slowly with no treatment"}
+            ]
+          }
+        },
+        {
+          "h2": "High ASO: what it means and what it does not",
+          "paras": [
+            "A high ASO means one thing only: your child has met group A strep in the past weeks or months. It does not mean the bacteria are still in the throat, it does not mean rheumatic fever, and it does not mean the heart is in danger. In the region most children meet this bacterium several times during their school years, and the great majority never have any complications.",
+            "In the same Egyptian study, healthy children who had tonsillitis more than three times a year had an upper limit of 1600 IU, four times higher than their peers. The number rose with the number of tonsillitis episodes, was higher in winter, and was higher after the age of ten. The researchers warned plainly that overdiagnosis of rheumatic fever based on a raised ASO is not uncommon in areas where the disease is common.",
+            "This is the situation many families recognise. A child complains of leg pain at night, an ASO test comes back at 400, the parents are told it is rheumatism, and the child starts a penicillin injection every month for years. That decision needs far more than an ASO number, as the next sections explain.",
+            "So what should you do if your child's report shows a high ASO while they are well and have no particular complaint? Usually nothing except be reassured. Your child does not need an antibiotic, a repeat test or injections. It is worth seeing a doctor only if symptoms of the kind described below appear, such as a swollen joint with fever, breathlessness, jerky movements or dark urine. Keep the report with its date, because it may help a doctor later if two numbers ever need comparing."
+          ]
+        },
+        {
+          "h2": "Rheumatic fever and the Jones criteria in plain words",
+          "paras": [
+            "Rheumatic fever is an immune reaction that happens weeks after a strep throat that was not properly treated. The immune system mistakenly attacks the heart, joints, skin and brain. No single test diagnoses it. Doctors worldwide use the Jones criteria, updated by the American Heart Association in 2015, which added heart ultrasound, called echocardiography, to pick up heart inflammation that cannot be heard with a stethoscope.",
+            "The idea is simple. First there must be evidence of a recent strep infection, and this is the only place where ASO or a throat swab comes in. Then the child must have two major signs, or one major sign and two minor signs. There are five major signs: inflammation of the heart, inflammation of the joints, chorea, meaning jerky movements the child cannot control, a rare ring-shaped rash, and small painless lumps under the skin near the joints.",
+            "Minor signs include fever, raised inflammation markers in the blood such as the ESR and CRP, a particular change on the heart tracing, and joint pain without swelling. In areas where the disease is common, including parts of the region, the criteria are a little broader, so arthritis in a single joint or pain in several joints can count as a major sign. Even then, a high ASO with joint pain alone is never enough for the diagnosis."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "The revised Jones criteria in brief",
+            "head": ["Type", "Signs", "Note"],
+            "rows": [
+              ["Required", "Evidence of a recent strep infection", "Raised or rising ASO, or a positive throat swab"],
+              ["Major signs", "Heart inflammation, arthritis, chorea, ring-shaped rash, lumps under the skin", "Heart inflammation may only show on echo"],
+              ["Minor signs", "Fever, raised ESR or CRP, change on the heart tracing, joint pain", "Joint pain does not count if arthritis is already a major sign"],
+              ["Diagnosis", "Two major, or one major and two minor", "Always together with the required evidence"]
+            ],
+            "source": "Gewitz et al, American Heart Association, Circulation, 2015",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/25908771/"
+          }
+        },
+        {
+          "h2": "High ASO with joint pain: is it rheumatic fever?",
+          "paras": [
+            "The arthritis of rheumatic fever has a distinctive pattern. It affects large joints such as the knees, ankles, elbows and wrists. The joint is swollen, hot and so painful that the child cannot bear it being touched. It moves from one joint to another over a few days, usually comes with fever and raised CRP and ESR, responds strikingly quickly to anti-inflammatory painkillers, and then heals without leaving any damage.",
+            "Leg pain at night in a child who is active during the day and does not limp is most often growing pains, which are harmless. Other causes of joint pain in children here that a doctor should think about include passing viral infections, low vitamin D, very flexible joints, immune conditions such as juvenile arthritis, sickle cell disease in families who carry it, and brucellosis in areas where unpasteurised milk is drunk.",
+            "So if you are told your child has rheumatic fever, you are entitled to ask: which major signs did the doctor find? Was the joint really swollen, or only painful? Was an echo done? Were the inflammation markers raised? Asking is not doubting the doctor. It helps you understand a decision that will last for years."
+          ],
+          "visual": {
+            "type": "steps",
+            "title": "Questions to ask before monthly penicillin injections start",
+            "items": [
+              "Which major Jones criteria signs did you find in my child?",
+              "Was the joint swollen and hot, or was there pain only?",
+              "Has an echocardiogram been done, and what did it show?",
+              "Were the CRP and ESR raised?",
+              "How many years will my child need the injection, and why that long?"
+            ]
+          }
+        },
+        {
+          "h2": "When are monthly penicillin injections really needed?",
+          "paras": [
+            "The injection in question is long-acting penicillin, called benzathine penicillin G, usually given into the muscle every three to four weeks. Its purpose is not to treat a high ASO. It is to prevent any new strep throat in a child who really has had rheumatic fever, because each new attack can add damage to the heart valves. This is called secondary prevention, and the World Health Organization describes it as the most effective way to stop the disease coming back.",
+            "For a child who has been correctly diagnosed, this injection protects the heart, and stopping or delaying it is a common and dangerous mistake. The American Heart Association sets the duration according to what happened to the heart, as in the table below, and a cardiologist may decide on a longer period in some cases.",
+            "For a child who does not meet the Jones criteria, monthly penicillin brings no benefit. It exposes them to painful repeated injections, fear of the clinic, and the risk of penicillin allergy, which is rare but can be severe, so the injection should always be given somewhere equipped to deal with an allergic reaction. Unnecessary antibiotics also add to the problem of resistant bacteria. If your child is on the injection now, do not stop it yourself. See a paediatrician or children's heart specialist and ask for the diagnosis to be reviewed."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "How long penicillin prevention lasts after confirmed rheumatic fever",
+            "head": ["Situation", "Usual duration"],
+            "rows": [
+              ["Rheumatic fever without heart inflammation", "5 years or until age 21, whichever is longer"],
+              ["Heart inflammation that healed without valve damage", "10 years or until age 21, whichever is longer"],
+              ["Heart inflammation with lasting valve damage", "10 years or until age 40, whichever is longer, sometimes for life"]
+            ],
+            "source": "Gerber et al, American Heart Association, Circulation, 2009",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/19246689/"
+          }
+        },
+        {
+          "h2": "Rheumatic fever and heart valve disease are still present in the region",
+          "paras": [
+            "Talking about overdiagnosis does not mean the disease has gone. The World Health Organization estimates that rheumatic heart disease affects about 55 million people worldwide and kills about 360,000 each year, and it names the Middle East among the regions where it remains common. It is the most common acquired heart disease in people under 25.",
+            "In Egypt, researchers used heart ultrasound to screen 1,560 school pupils aged 6 to 18 in eastern governorates and published their results in 2023. They found definite rheumatic heart disease in 2.3 percent, without counting borderline cases, and a leaking mitral valve was the commonest finding. Many of these children had never been diagnosed.",
+            "At its root the disease is prevented by one simple step: treating a strep throat with the right antibiotic for the full course your doctor sets, usually ten days for penicillin or amoxicillin. If your child feels better on day three, do not stop the medicine. That early treatment is what really protects the heart, not the ASO test."
+          ],
+          "visual": {
+            "type": "stats",
+            "title": "The burden of rheumatic heart disease",
+            "items": [
+              {"value": "55 million", "label": "people affected worldwide", "tone": "warn"},
+              {"value": "360,000", "label": "deaths every year", "tone": "bad"},
+              {"value": "2.3%", "label": "of school pupils screened in eastern Egypt had definite disease", "tone": "warn"}
+            ],
+            "source": "World Health Organization, and Fareed et al, Echocardiography, 2023",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/37129364/"
+          }
+        },
+        {
+          "h2": "When is it urgent? Signs that need a doctor quickly",
+          "paras": [
+            "An ASO result on its own is never an emergency. But some symptoms that appear weeks after a sore throat need a medical examination the same day, because they may point to inflammation of the heart or the kidneys. One complication of strep infection is post-streptococcal glomerulonephritis, a kidney inflammation that usually shows up as dark urine the colour of tea or cola, puffiness around the eyes and raised blood pressure.",
+            "For a child already diagnosed with rheumatic fever or heart valve disease, any new breathlessness, swollen feet or palpitations means seeing the cardiologist without delay. Girls with valve disease also need heart follow-up before and during pregnancy, because pregnancy increases the load on the valves."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "bad",
+            "title": "See a doctor or go to the emergency department the same day if, after a sore throat, there is",
+            "items": [
+              "Breathlessness, chest pain or obvious palpitations",
+              "A swollen, hot, very painful joint with fever",
+              "Sudden jerky movements of the hands or face, or a change in handwriting",
+              "Dark urine the colour of tea or cola with puffiness around the eyes",
+              "Swollen feet or severe tiredness in a child with heart valve disease"
+            ]
+          }
+        }
+      ],
+      "tie": "With Sihtak you can keep your child's ASO and CRP results, the dates of sore throats and the schedule of penicillin injections in one place, so no dose is missed if it is truly needed, and the doctor sees the whole picture instead of one number.",
+      "faqs": [
+        {"q": "What is a normal ASO level in children?", "a": "It varies with age and lab. Many labs print an adult upper limit of about 200 IU/mL, but school-age children run higher, and in an Egyptian study the upper limit of normal in healthy children was 400 IU."},
+        {"q": "Does a high ASO mean my child has rheumatic fever?", "a": "No. A high ASO only means your child has met strep bacteria in the past weeks or months. Rheumatic fever needs specific signs in the heart, joints, skin or nervous system according to the Jones criteria."},
+        {"q": "Can the ASO test diagnose tonsillitis right now?", "a": "No, because ASO only starts to rise one to three weeks after the infection. A current strep throat is diagnosed with a rapid strep test or a throat culture."},
+        {"q": "How long does ASO take to come down after an infection?", "a": "It peaks at roughly three to five weeks, then falls slowly over months on its own. There is no benefit in repeating it every month, and lowering it is not a goal of treatment."},
+        {"q": "Does a long-acting penicillin injection lower the ASO?", "a": "That is not its purpose. The injection prevents new strep throats in someone who really has had rheumatic fever, to protect the heart valves. Giving it just to bring down an ASO number has no evidence behind it."},
+        {"q": "My child gets the monthly penicillin injection. Should I stop it?", "a": "Do not stop it yourself, because if the diagnosis is right, stopping puts the heart at risk. See a paediatrician or children's heart specialist and ask for the diagnosis to be reviewed against the Jones criteria and an echocardiogram."},
+        {"q": "What is the difference between ASO and the RF test?", "a": "ASO measures antibodies to strep bacteria and is linked to rheumatic fever, while RF, rheumatoid factor, is mainly linked to rheumatoid arthritis in adults. They are different diseases despite the similar names."}
+      ]
+    }
+  }
+}

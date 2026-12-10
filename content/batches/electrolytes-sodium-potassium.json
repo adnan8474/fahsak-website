@@ -1,0 +1,410 @@
+{
+  "slug": "electrolytes-sodium-potassium",
+  "category": "lab-tests",
+  "chip_ar": "فهم التحاليل",
+  "chip_en": "Understanding Lab Tests",
+  "date_iso": "2026-11-24",
+  "sources": [
+    {"label": "Al Yaqoubi IH, Al-Maqbali JS, Al Farsi AA et al: Prevalence of hyponatremia among medically hospitalized patients and associated outcomes: a retrospective cohort study, Annals of Saudi medicine, 2024", "url": "https://pubmed.ncbi.nlm.nih.gov/39368118/"},
+    {"label": "Schlüter K, Cadamuro J: Erroneous potassium results: preanalytical causes, detection, and corrective actions, Critical reviews in clinical laboratory sciences, 2023", "url": "https://pubmed.ncbi.nlm.nih.gov/37042478/"},
+    {"label": "Meng QH, Wagar EA: Pseudohyperkalemia: A new twist on an old phenomenon, Critical reviews in clinical laboratory sciences, 2015", "url": "https://pubmed.ncbi.nlm.nih.gov/25319088/"},
+    {"label": "Phelan MP, Ramos C, Walker LE et al: The Hidden Cost of Hemolyzed Blood Samples in the Emergency Department, The journal of applied laboratory medicine, 2021", "url": "https://pubmed.ncbi.nlm.nih.gov/33997900/"},
+    {"label": "Liamis G, Filippatos TD, Elisaf MS et al: Thiazide-associated hyponatremia in the elderly: what the clinician needs to know, Journal of geriatric cardiology : JGC, 2016", "url": "https://pubmed.ncbi.nlm.nih.gov/27168745/"},
+    {"label": "MedlinePlus: Sodium blood test, U.S. National Library of Medicine", "url": "https://medlineplus.gov/ency/article/003481.htm"},
+    {"label": "MedlinePlus: Potassium test, U.S. National Library of Medicine", "url": "https://medlineplus.gov/ency/article/003484.htm"}
+  ],
+  "content": {
+    "ar": {
+      "title": "تحليل الأملاح في الدم: جدول الصوديوم والبوتاسيوم الطبيعي",
+      "desc": "جدول المعدل الطبيعي للصوديوم والبوتاسيوم والكلور، وأسباب نقص البوتاسيوم أو ارتفاعه، ولماذا تخرج نتيجة البوتاسيوم مرتفعة كذبا، ومتى تكون النتيجة طارئة.",
+      "keywords": "تحليل الأملاح في الدم, تحليل الاملاح, تحليل الصوديوم والبوتاسيوم, نقص البوتاسيوم, ارتفاع البوتاسيوم, نقص الصوديوم, نقص الاملاح في الجسم, الشوارد في الدم, Electrolytes, Na K Cl",
+      "h1": "تحليل الأملاح في الدم (Electrolytes): ماذا يعني رقم الصوديوم والبوتاسيوم في تقريرك، ومتى يكون خطرا",
+      "takeaways": [
+        "المعدل الطبيعي للصوديوم (Na) نحو 135 إلى 145 mmol/L، وللبوتاسيوم (K) نحو 3.7 إلى 5.2 mmol/L، مع فروق بسيطة بين المختبرات.",
+        "ارتفاع البوتاسيوم في التقرير قد يكون كاذبا بسبب تكسر كريات الدم في الأنبوب، فاسأل المختبر هل كانت العينة متحللة (Hemolysed) قبل أي قلق أو علاج.",
+        "أشيع أسباب خلل الأملاح في منطقتنا: الإسهال والقيء، والتعرق الشديد في الحر، وحبوب الضغط والمدرات، وأمراض الكلى.",
+        "بوتاسيوم 6.5 mmol/L أو أكثر، أو صوديوم أقل من 125 mmol/L مع تشوش أو تشنج، حالة طارئة تحتاج إلى المستشفى في اليوم نفسه.",
+        "لا تبدأ بأكل الموز أو أقراص البوتاسيوم أو الإكثار من الملح بناء على رقم واحد، فالعلاج يعتمد على السبب."
+      ],
+      "sections": [
+        {
+          "h2": "ما هو تحليل الأملاح في الدم وما المعدل الطبيعي؟",
+          "paras": [
+            "تحليل الأملاح في الدم، ويسمى في التقارير تحليل الشوارد أو الكهارل (Electrolytes)، يقيس عدة معادن ذائبة في الدم تحمل شحنة كهربائية، أهمها الصوديوم (Sodium) ويكتب Na، والبوتاسيوم (Potassium) ويكتب K، والكلور (Chloride) ويكتب Cl، وأحيانا البيكربونات (Bicarbonate) وتكتب HCO3 أو CO2. هذه الأملاح تنظم كمية الماء في الجسم، وتسمح للأعصاب والعضلات بالعمل، وتحافظ على انتظام ضربات القلب. لذلك فإن انحرافها الكبير قد يظهر على شكل تشوش ذهني أو ضعف عضلي أو اضطراب في نبض القلب.",
+            "الجواب المختصر عن المعدل الطبيعي: الصوديوم بين 135 و145 mmol/L تقريبا، والبوتاسيوم بين 3.7 و5.2 mmol/L بحسب مرجع MedlinePlus، وكثير من المختبرات العربية تكتب للبوتاسيوم 3.5 إلى 5.1. الوحدة mmol/L تساوي في القيمة الوحدة mEq/L التي تراها في بعض التقارير، فلا تقلق إن اختلف اسم الوحدة. والأهم دائما أن تقارن رقمك بالمعدل المطبوع بجانبه في ورقة المختبر نفسه.",
+            "يطلب الطبيب هذا التحليل عادة مع وظائف الكلى، أو عند وجود إسهال وقيء شديدين، أو عند بدء أدوية الضغط والمدرات، أو لكبار السن الذين أصابهم تشوش أو سقوط مفاجئ. ولا يحتاج التحليل إلى صيام في الغالب، لكن طريقة سحب العينة ونقلها تؤثر كثيرا في نتيجة البوتاسيوم تحديدا، كما سنشرح لاحقا."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "جدول المعدلات الطبيعية في تحليل الأملاح",
+            "head": ["التحليل", "الرمز في التقرير", "المعدل الطبيعي التقريبي"],
+            "rows": [
+              ["الصوديوم", "Na", "135 إلى 145 mmol/L"],
+              ["البوتاسيوم", "K", "3.7 إلى 5.2 mmol/L"],
+              ["الكلور", "Cl", "96 إلى 106 mmol/L"],
+              ["البيكربونات", "HCO3 أو CO2", "23 إلى 29 mmol/L"]
+            ],
+            "source": "MedlinePlus، المكتبة الوطنية الأمريكية للطب",
+            "source_url": "https://medlineplus.gov/ency/article/003481.htm"
+          }
+        },
+        {
+          "h2": "نقص الصوديوم في الدم: الأسباب والأعراض",
+          "paras": [
+            "نقص الصوديوم (Hyponatremia) يعني أن الرقم أقل من 135 mmol/L. وفي أغلب الحالات لا يكون السبب قلة الملح في الطعام، بل زيادة الماء في الجسم نسبة إلى الملح، فيتخفف الصوديوم. ومن أشيع أسبابه حبوب الضغط المدرة للبول من نوع الثيازيد مثل هيدروكلوروثيازيد (Hydrochlorothiazide) وإنداباميد، خاصة عند كبار السن والنساء النحيفات، كما توضح مراجعة منشورة عام 2016 في مجلة طب الشيخوخة القلبي.",
+            "ومن الأسباب أيضا القيء والإسهال المستمران، وفشل القلب، وتليف الكبد، وبعض أدوية الاكتئاب والصرع، وقصور الغدة الدرقية أو الكظرية، وشرب كميات كبيرة جدا من الماء خلال وقت قصير. وهو شائع جدا عند المرضى المنومين: في دراسة من مستشفى جامعة السلطان قابوس في مسقط نشرت عام 2024 في حوليات الطب السعودي، شملت 736 مريضا في أقسام الباطنة، كان 51.2 بالمئة منهم يعانون نقص الصوديوم عند الدخول، وارتفعت النسبة إلى 76.4 بالمئة خلال فترة التنويم، وكان النقص الشديد أكثر عند كبار السن والنساء ومرضى الضغط والسكري.",
+            "النقص الخفيف قد لا يسبب أعراضا واضحة، أو يسبب تعبا وصداعا وغثيانا وضعفا في التركيز. ومع النقص الأشد يظهر التشوش، وعدم الثبات في المشي والسقوط عند كبار السن، والنعاس، وقد تحدث تشنجات أو غيبوبة. وسرعة الهبوط مهمة بقدر الرقم نفسه، فالهبوط السريع خلال يوم أو يومين أخطر من رقم منخفض استقر ببطء على مدى أسابيع.",
+            "وإذا كان رقمك منخفضا قليلا وأنت تتناول حبة ضغط مدرة، فلا توقفها من تلقاء نفسك، بل راجع طبيبك ليقرر هل يعدل الدواء أو يعيد التحليل. والإكثار من الملح أو شرب محاليل معينة دون معرفة السبب قد يضر، خاصة لمرضى القلب والكبد."
+          ],
+          "visuals": [
+            {
+              "type": "range-scale",
+              "title": "أين تقع نتيجة الصوديوم",
+              "label": "Na",
+              "unit": "mmol/L",
+              "min": 115,
+              "max": 160,
+              "zones": [
+                {"to": 125, "tone": "bad", "label": "نقص شديد"},
+                {"to": 135, "tone": "warn", "label": "منخفض"},
+                {"to": 145, "tone": "good", "label": "طبيعي"},
+                {"to": 160, "tone": "bad", "label": "مرتفع"}
+              ],
+              "marker": {"value": 131, "label": "مثال: نقص خفيف"},
+              "source": "MedlinePlus: Sodium blood test",
+              "source_url": "https://medlineplus.gov/ency/article/003481.htm"
+            },
+            {
+              "type": "stats",
+              "title": "نقص الصوديوم عند مرضى الباطنة في مسقط",
+              "items": [
+                {"value": "736", "label": "مريضا شملتهم الدراسة", "tone": "info"},
+                {"value": "51.2%", "label": "لديهم نقص صوديوم عند الدخول", "tone": "warn"},
+                {"value": "76.4%", "label": "أصيبوا به خلال التنويم", "tone": "bad"}
+              ],
+              "source": "Al Yaqoubi وآخرون، Annals of Saudi Medicine، 2024",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/39368118/"
+            }
+          ]
+        },
+        {
+          "h2": "ارتفاع الصوديوم: الجفاف أولا",
+          "paras": [
+            "ارتفاع الصوديوم (Hypernatremia) يعني رقما أعلى من 145 mmol/L، وسببه في الغالب نقص الماء وليس زيادة الملح. يحدث عند من لا يستطيع أن يشرب بنفسه أو لا يشعر بالعطش جيدا: الرضيع، والمسن طريح الفراش، ومريض الخرف، والمصاب بحمى شديدة أو إسهال غزير. ويحدث أيضا عند فقدان كمية كبيرة من الماء عبر البول، كما في السكري غير المنضبط أو في حالة نادرة تسمى السكري الكاذب (Diabetes insipidus).",
+            "في منطقتنا نرى ارتفاع الصوديوم عند الرضع في موقفين متكررين: تحضير الحليب الصناعي بمسحوق أكثر من الكمية المكتوبة على العلبة بنية إشباع الطفل، وتحضير محلول الإماهة الفموي بماء أقل من المطلوب. في الحالتين يصبح السائل مركزا أكثر من اللازم. لذلك اتبع دائما التعليمات المطبوعة على العبوة بدقة، ولا تضف ملحا أو سكرا من عندك.",
+            "أعراض الارتفاع تشمل العطش الشديد، وجفاف الفم، والخمول أو التهيج، وعند الرضع بكاء حاد غير معتاد ونعاس. والارتفاع الشديد يؤثر في الدماغ وقد يسبب تشنجات. والعلاج يكون بتعويض الماء تدريجيا تحت إشراف طبي، لأن التصحيح السريع جدا قد يضر الدماغ بدوره."
+          ]
+        },
+        {
+          "h2": "نقص البوتاسيوم: لماذا يحدث وما أعراضه؟",
+          "paras": [
+            "نقص البوتاسيوم (Hypokalemia) يعني رقما أقل من المعدل، أي تحت 3.5 أو 3.7 mmol/L بحسب مختبرك. أشيع أسبابه فقدان البوتاسيوم من الأمعاء بالإسهال والقيء، ومن الكلى بالمدرات مثل فوروسيميد (Furosemide) وهيدروكلوروثيازيد. ومن الأسباب الأقل شهرة: الإفراط في المسهلات، وبعض بخاخات الربو مثل السالبوتامول بجرعات عالية، وعلاج الحماض الكيتوني السكري بالإنسولين، والإفراط في عرق السوس الذي يشربه كثيرون في رمضان.",
+            "أعراض النقص الخفيف قد تكون غائبة أو مبهمة: تعب، وتشنجات في العضلات خاصة الساقين، وإمساك. أما النقص الشديد، تحت 2.5 mmol/L تقريبا، فقد يسبب ضعفا عضليا واضحا يصل إلى صعوبة الوقوف، وخفقانا واضطرابا في نظم القلب. والخطر أكبر عند من يتناول دواء الديجوكسين (Digoxin) أو لديه مرض قلبي.",
+            "الموز والتمر والبرتقال والطماطم والعدس والبطاطا مصادر غنية بالبوتاسيوم، وهي مفيدة لمن لديه نقص خفيف وكليتاه سليمتان. لكن أقراص البوتاسيوم وأكياسه الفوارة دواء له جرعة وحدود، ولا تؤخذ دون وصفة ومتابعة، لأن الزيادة منها قد ترفع البوتاسيوم إلى مستوى خطر، خاصة مع ضعف الكلى أو مع أدوية الضغط التي تحبس البوتاسيوم."
+          ]
+        },
+        {
+          "h2": "ارتفاع البوتاسيوم في الدم: الأسباب الحقيقية",
+          "paras": [
+            "ارتفاع البوتاسيوم (Hyperkalemia) هو الأخطر بين اضطرابات الأملاح لأنه قد يوقف القلب دون إنذار، وكثيرا ما يكون صامتا تماما حتى يصل إلى مستوى عال. والكلى هي المسؤول الأول عن طرد البوتاسيوم الزائد، لذلك فإن ضعف وظائف الكلى هو السبب الأشيع للارتفاع الحقيقي. وكلما انخفض معدل الترشيح eGFR زاد احتمال ارتفاع البوتاسيوم مع الطعام والأدوية.",
+            "الأدوية سبب كبير أيضا، وكثير منها شائع جدا في صيدلياتنا: حبوب الضغط من عائلة مثبطات الإنزيم مثل كابتوبريل وإنالابريل وليزينوبريل، وعائلة السارتان مثل لوسارتان وفالسارتان، ومدر البول الحابس للبوتاسيوم سبيرونولاكتون، ومسكنات الالتهاب مثل ديكلوفيناك وإيبوبروفين التي تشترى دون وصفة، وبعض المضادات الحيوية مثل تريميثوبريم. واجتماع أكثر من دواء من هذه مع ضعف الكلى أو الجفاف يرفع الخطر كثيرا.",
+            "ومن الأسباب التي يغفل عنها الناس: ملح الطعام قليل الصوديوم الذي يباع لمرضى الضغط، لأن كثيرا منه يحتوي على كلوريد البوتاسيوم بدلا من الصوديوم. وكذلك السكري غير المنضبط، وتهتك العضلات بعد الجهد العنيف أو الإصابات، وقصور الغدة الكظرية.",
+            "الأعراض إن وجدت تكون ضعفا عاما أو تنميلا أو خفقانا أو بطئا في النبض. ولأن الأعراض غير موثوقة، يعتمد الأطباء على الرقم وعلى تخطيط القلب (ECG). لكن قبل كل ذلك، هناك سؤال يجب أن يطرح على كل نتيجة بوتاسيوم مرتفعة: هل الارتفاع حقيقي أصلا؟"
+          ],
+          "visual": {
+            "type": "range-scale",
+            "title": "أين تقع نتيجة البوتاسيوم",
+            "label": "K",
+            "unit": "mmol/L",
+            "min": 2,
+            "max": 7.5,
+            "zones": [
+              {"to": 3.7, "tone": "warn", "label": "منخفض"},
+              {"to": 5.2, "tone": "good", "label": "طبيعي"},
+              {"to": 6.5, "tone": "warn", "label": "مرتفع"},
+              {"to": 7.5, "tone": "bad", "label": "خطر"}
+            ],
+            "marker": {"value": 5.9, "label": "مثال: يحتاج إعادة سريعة"},
+            "source": "MedlinePlus: Potassium test",
+            "source_url": "https://medlineplus.gov/ency/article/003484.htm"
+          }
+        },
+        {
+          "h2": "لماذا تخرج نتيجة البوتاسيوم مرتفعة وهي سليمة؟ العينة المتحللة",
+          "paras": [
+            "خلايا الدم الحمراء مليئة بالبوتاسيوم، وتركيزه داخلها أعلى بكثير منه في السائل المحيط بها. فإذا تكسرت هذه الخلايا داخل الأنبوب بعد سحب الدم، خرج البوتاسيوم منها وارتفع الرقم في التقرير، بينما البوتاسيوم في جسمك طبيعي تماما. تسمى هذه الظاهرة البوتاسيوم الكاذب (Pseudohyperkalemia)، وتسمى العينة المتكسرة متحللة (Hemolysed). وتصفها مراجعة منشورة عام 2023 في مجلة المراجعات النقدية في علوم المختبرات بأنها من أشيع أسباب نتائج البوتاسيوم الخاطئة على الإطلاق.",
+            "أسباب التحلل كلها في مرحلة ما قبل التحليل: ربط الرباط الضاغط على الذراع مدة طويلة، وفتح الكف وإغلاقها مرارا أثناء السحب، واستعمال إبرة رفيعة جدا، والسحب الصعب من وريد صغير، ورج الأنبوب بقوة، وترك العينة ساعات قبل فصلها، وتعريضها لحر السيارة أو برودة الثلاجة. وهذه الظروف شائعة عندنا، فكثير من العيادات والمختبرات الصغيرة ترسل العينات إلى مختبر مركزي بعيد، وقد تبقى في الطريق ساعات في صيف حار.",
+            "تكلفة هذا الخطأ ليست بسيطة. في دراسة من كليفلاند كلينك نشرت عام 2021، كان المريض الذي تحللت عينة البوتاسيوم الخاصة به يبقى في الطوارئ نحو ساعة إضافية في المتوسط بسبب إعادة السحب والانتظار. وفي عياداتنا قد يكون الثمن أكبر: مريض يوقف دواء ضغط يحتاجه، أو يُمنع من أكل الفاكهة، أو يقلق أياما بلا سبب.",
+            "ماذا تفعل؟ انظر في التقرير، فكثير من المختبرات تكتب ملاحظة مثل Hemolysed أو Haemolysis أو تضع رمزا بجانب النتيجة. وإن لم تجد ملاحظة فاتصل بالمختبر واسأل مباشرة. لكن انتبه: لا تفترض أن الارتفاع كاذب دون إعادة التحليل، خاصة إن كنت مريض كلى أو تتناول أدوية ترفع البوتاسيوم، فالطريق الصحيح هو عينة جديدة سليمة في أقرب وقت."
+          ],
+          "visual": {
+            "type": "steps",
+            "title": "كيف تتجنب نتيجة بوتاسيوم كاذبة عند إعادة التحليل",
+            "items": [
+              "اطلب ألا يبقى الرباط على ذراعك أكثر من دقيقة",
+              "لا تفتح كفك وتغلقها أثناء سحب الدم",
+              "اسحب العينة في المختبر نفسه بدلا من نقلها من عيادة بعيدة",
+              "اسأل هل ستفصل العينة خلال ساعة أو ساعتين من السحب",
+              "اقرأ التقرير وابحث عن كلمة Hemolysed بجانب النتيجة"
+            ]
+          }
+        },
+        {
+          "h2": "الأملاح في الحر والتعرق وصيام رمضان",
+          "paras": [
+            "العرق يحمل الصوديوم والكلور وكمية أقل من البوتاسيوم. والعامل في موقع بناء في صيف الخليج، أو الحاج الذي يمشي ساعات، أو الرياضي الذي يجري طويلا، يفقد لترات من العرق في اليوم. إذا عوض ذلك بالماء العادي وحده وبكميات كبيرة جدا، قد ينخفض الصوديوم، وإذا لم يعوضه أصلا قد يصاب بالجفاف وارتفاع الصوديوم ومشكلات الكلى. والتوازن هو شرب الماء بانتظام مع وجبات تحتوي على الملح المعتاد، واستخدام محاليل الأملاح في الجهد الطويل جدا.",
+            "أعراض خلل الأملاح في الحر تتداخل مع أعراض الإجهاد الحراري وضربة الشمس: صداع، ودوار، وتقلصات عضلية، وغثيان، وتعب شديد. وظهور التشوش أو فقدان الوعي أو توقف التعرق مع حرارة جسم عالية علامة طوارئ لا تحتمل الانتظار.",
+            "أما صيام رمضان فلا يسبب عادة خللا مهما في الأملاح عند الشخص السليم. الخطر يقع على فئات محددة: مرضى الكلى، ومن يتناول المدرات أو حبوب الضغط التي ترفع البوتاسيوم، وكبار السن، ومن يعمل في الحر أثناء الصيام. فإن كنت من هؤلاء فراجع طبيبك قبل رمضان ليرتب مواعيد الدواء، وقد يطلب تحليل الأملاح في الأسبوع الأول من الصيام. وانتبه للإفطار الذي يجمع كميات كبيرة من التمر وعصير قمر الدين والفواكه المجففة إن كانت كليتاك ضعيفتين، فهي غنية جدا بالبوتاسيوم."
+          ]
+        },
+        {
+          "h2": "الأملاح عند الأطفال مع الإسهال والقيء",
+          "paras": [
+            "الطفل الصغير يفقد الماء والأملاح بسرعة أكبر من البالغ، والإسهال عند الأطفال هو أشيع سبب لاضطراب الأملاح في هذه السن في منطقتنا، خاصة في الصيف ومع تلوث المياه. الإسهال يفقد الطفل الصوديوم والبوتاسيوم والبيكربونات معا، والقيء يضيف فقدا للكلور. لهذا قد يطلب الطبيب تحليل الأملاح للطفل المصاب بجفاف متوسط أو شديد، أو الذي يحتاج إلى محلول وريدي.",
+            "حجر الأساس في العلاج هو محلول الإماهة الفموي (ORS) بالتركيبة المعتمدة من منظمة الصحة العالمية، لأنه يحتوي على الصوديوم والبوتاسيوم والسكر بنسب مدروسة تسمح للأمعاء بامتصاص الماء. أما المشروبات الغازية والعصائر المحلاة ومشروبات الطاقة فتحتوي على سكر كثير وأملاح قليلة، وقد تزيد الإسهال سوءا. والماء العادي وحده لا يعوض الأملاح المفقودة إن طال الإسهال.",
+            "علامات الجفاف التي تستدعي الطبيب سريعا عند الطفل: قلة البلل في الحفاض أو عدم التبول ست ساعات أو أكثر، وجفاف الفم، والبكاء دون دموع، وغور العينين أو اليافوخ، والخمول وصعوبة الإيقاظ. وإذا كان الطفل يتقيأ كل ما يشربه فهو يحتاج إلى تقييم طبي في اليوم نفسه، لأن السوائل الوريدية قد تكون ضرورية."
+          ]
+        },
+        {
+          "h2": "متى تكون نتيجة الأملاح حالة طارئة؟",
+          "paras": [
+            "ليست كل نتيجة خارج المعدل خطيرة. صوديوم 133 أو بوتاسيوم 5.4 في شخص بلا أعراض يحتاج عادة إلى مراجعة الطبيب وإعادة التحليل خلال أيام. لكن هناك أرقاما وأعراضا لا تنتظر، ويقسم الأطباء الشدة تقريبا كما في الجدول أدناه، مع العلم أن الطبيب يقرر بحسب حالتك وأدويتك وسرعة التغير.",
+            "إذا اتصل بك المختبر بنفسه ليبلغك بنتيجة، فهذا يعني غالبا أن الرقم تجاوز حدا حرجا عنده، فلا تؤجل. توجه إلى الطوارئ ومعك التقرير وقائمة أدويتك. وإذا كان المختبر قد كتب أن العينة متحللة، فاذكر ذلك للطبيب، لكن دع الطبيب يقرر بعد عينة جديدة وتخطيط للقلب.",
+            "ولمن يعيش في مكان بعيد عن مستشفى مجهز: احتفظ بنسخة من آخر نتيجة للأملاح ووظائف الكلى مع تاريخها، فالطبيب في الطوارئ يستفيد كثيرا من معرفة الرقم السابق ليعرف هل التغير جديد وسريع أم قديم وثابت."
+          ],
+          "visuals": [
+            {
+              "type": "table",
+              "title": "درجات الشدة التقريبية",
+              "head": ["التحليل", "خفيف", "متوسط", "شديد"],
+              "rows": [
+                ["نقص الصوديوم", "130 إلى 134", "125 إلى 129", "أقل من 125"],
+                ["ارتفاع البوتاسيوم", "5.5 إلى 5.9", "6.0 إلى 6.4", "6.5 أو أكثر"],
+                ["نقص البوتاسيوم", "3.0 إلى 3.4", "2.5 إلى 2.9", "أقل من 2.5"]
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "bad",
+              "title": "اذهب إلى الطوارئ فورا إذا ظهر مع خلل الأملاح",
+              "items": [
+                "تشوش أو نعاس شديد أو صعوبة في الإيقاظ",
+                "تشنجات أو فقدان للوعي",
+                "خفقان قوي أو نبض بطيء جدا أو ألم في الصدر",
+                "ضعف عضلي شديد يمنعك من الوقوف أو المشي",
+                "بوتاسيوم 6.5 mmol/L أو أكثر حتى دون أعراض",
+                "طفل لم يتبول منذ ست ساعات أو يتقيأ كل ما يشربه"
+              ]
+            }
+          ]
+        }
+      ],
+      "tie": "بتطبيق صحتك تستطيع حفظ نتائج الصوديوم والبوتاسيوم مع التاريخ وأسماء أدويتك، لترى هل الرقم يتحسن أم يتكرر، وتعرض السجل كاملا على طبيبك بدلا من ورقة واحدة.",
+      "faqs": [
+        {"q": "ما المعدل الطبيعي للصوديوم والبوتاسيوم في الدم؟", "a": "الصوديوم الطبيعي بين 135 و145 mmol/L تقريبا، والبوتاسيوم بين 3.7 و5.2 mmol/L بحسب MedlinePlus، وكثير من المختبرات تكتب 3.5 إلى 5.1. قارن رقمك دائما بالمعدل المطبوع في تقرير مختبرك نفسه."},
+        {"q": "هل يمكن أن تكون نتيجة البوتاسيوم المرتفعة خاطئة؟", "a": "نعم، وهذا شائع. إذا تكسرت كريات الدم الحمراء في الأنبوب بسبب الرباط الطويل أو رج العينة أو تأخر فصلها، يخرج البوتاسيوم منها ويرتفع الرقم كذبا. ابحث عن كلمة Hemolysed في التقرير، لكن لا تتجاهل النتيجة قبل إعادة التحليل بعينة سليمة."},
+        {"q": "ما أعراض نقص البوتاسيوم؟", "a": "النقص الخفيف قد لا يسبب أعراضا، أو يسبب تعبا وتشنجات عضلية وإمساكا. والنقص الشديد قد يسبب ضعفا عضليا واضحا وخفقانا واضطرابا في نبض القلب، ويستدعي مراجعة طبية عاجلة."},
+        {"q": "هل أحتاج إلى الصيام قبل تحليل الأملاح؟", "a": "لا يحتاج تحليل الأملاح وحده إلى صيام في الغالب. لكن إذا طلب معه تحليل السكر أو الدهون فقد تحتاج إلى الصيام، فاسأل المختبر عن التحاليل المطلوبة كلها."},
+        {"q": "هل يرفع الموز البوتاسيوم إلى مستوى خطير؟", "a": "عند شخص كليتاه سليمتان لا يرفع الطعام البوتاسيوم إلى مستوى خطر عادة. لكن مع ضعف الكلى أو مع أدوية مثل سبيرونولاكتون أو مثبطات الإنزيم قد تصبح الكميات الكبيرة من الموز والتمر والعصائر المجففة مشكلة حقيقية، فاتبع إرشادات طبيبك."},
+        {"q": "لماذا ينقص الصوديوم عند كبار السن؟", "a": "كبار السن أكثر عرضة لأن كثيرا منهم يتناول مدرات من نوع الثيازيد أو أدوية اكتئاب، ولأن قدرة الكلى على ضبط الماء تقل مع العمر. ويظهر النقص عندهم غالبا على شكل تشوش أو سقوط متكرر بدلا من أعراض واضحة."},
+        {"q": "ما الفرق بين الصوديوم في الدم والملح في الطعام؟", "a": "رقم الصوديوم في الدم يعكس في الغالب توازن الماء في الجسم أكثر مما يعكس كمية الملح التي تأكلها. لذلك قد ينخفض الصوديوم عند من يأكل ملحا كثيرا، وقد يرتفع عند من يأكل قليلا إن كان يعاني الجفاف."}
+      ]
+    },
+    "en": {
+      "title": "Electrolytes Test: Normal Sodium and Potassium Levels Table",
+      "desc": "Normal ranges for sodium, potassium and chloride, what low or high levels mean, why a potassium result can be falsely high, and which numbers are an emergency.",
+      "keywords": "electrolytes blood test, sodium potassium test, normal potassium level, low potassium, high potassium, low sodium, hyponatremia, hyperkalemia, hemolysed sample potassium, Na K Cl",
+      "h1": "Electrolytes blood test: what your sodium and potassium numbers mean, and when a result is dangerous",
+      "takeaways": [
+        "Normal sodium (Na) is about 135 to 145 mmol/L and normal potassium (K) about 3.7 to 5.2 mmol/L, with small differences between labs.",
+        "A high potassium result can be false if red cells broke open in the tube, so ask the lab whether the sample was haemolysed before you worry or start treatment.",
+        "The commonest causes of electrolyte problems in the region are diarrhoea and vomiting, heavy sweating in the heat, blood pressure pills and diuretics, and kidney disease.",
+        "Potassium of 6.5 mmol/L or more, or sodium below 125 mmol/L with confusion or seizures, is an emergency that needs hospital the same day.",
+        "Do not start bananas, potassium tablets or extra salt on the strength of one number, because treatment depends on the cause."
+      ],
+      "sections": [
+        {
+          "h2": "What is an electrolytes test and what is the normal range?",
+          "paras": [
+            "An electrolytes blood test, sometimes called a U&E or electrolyte panel, measures several dissolved minerals in your blood that carry an electrical charge. The main ones are sodium, shown as Na, potassium, shown as K, chloride, shown as Cl, and often bicarbonate, shown as HCO3 or CO2. These salts control how much water your body holds, let your nerves and muscles fire, and keep your heartbeat regular. That is why a large swing in any of them can show up as confusion, muscle weakness or an irregular heartbeat.",
+            "The short answer on normal values: sodium is roughly 135 to 145 mmol/L, and potassium is 3.7 to 5.2 mmol/L according to MedlinePlus, though many labs in the region print 3.5 to 5.1. The unit mmol/L is numerically the same as mEq/L, which some reports use instead, so a different unit name is nothing to worry about. Always compare your number with the range printed next to it on your own lab report.",
+            "Doctors usually order this test together with kidney function tests, or when someone has severe diarrhoea and vomiting, when starting blood pressure pills or diuretics, or when an older person suddenly becomes confused or falls. You usually do not need to fast for it. However, the way the blood is drawn and transported has a big effect on the potassium result in particular, as you will see below."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Normal ranges on an electrolytes report",
+            "head": ["Test", "Shown on report as", "Approximate normal range"],
+            "rows": [
+              ["Sodium", "Na", "135 to 145 mmol/L"],
+              ["Potassium", "K", "3.7 to 5.2 mmol/L"],
+              ["Chloride", "Cl", "96 to 106 mmol/L"],
+              ["Bicarbonate", "HCO3 or CO2", "23 to 29 mmol/L"]
+            ],
+            "source": "MedlinePlus, U.S. National Library of Medicine",
+            "source_url": "https://medlineplus.gov/ency/article/003481.htm"
+          }
+        },
+        {
+          "h2": "Low sodium in the blood: causes and symptoms",
+          "paras": [
+            "Low sodium, or hyponatremia, means a result below 135 mmol/L. In most cases the cause is not too little salt in your food but too much water in your body relative to salt, which dilutes the sodium. One of the commonest causes is thiazide-type water pills for blood pressure, such as hydrochlorothiazide and indapamide, especially in older people and slim women, as a 2016 review in the Journal of Geriatric Cardiology explains.",
+            "Other causes include ongoing vomiting and diarrhoea, heart failure, liver cirrhosis, some antidepressants and epilepsy medicines, an underactive thyroid or adrenal gland, and drinking very large amounts of water in a short time. It is extremely common in people admitted to hospital. In a study from Sultan Qaboos University Hospital in Muscat, published in the Annals of Saudi Medicine in 2024, 51.2 percent of 736 medical ward patients had low sodium on admission, rising to 76.4 percent during their stay. Severe cases were more common in older people, women, and patients with high blood pressure or diabetes.",
+            "Mild low sodium may cause no clear symptoms, or tiredness, headache, nausea and poor concentration. As it gets lower you may see confusion, unsteady walking and falls in older people, and drowsiness, and in severe cases seizures or coma. How fast it falls matters as much as the number. A drop over a day or two is more dangerous than a low number that has settled slowly over weeks.",
+            "If your sodium is slightly low and you take a water pill for blood pressure, do not stop it on your own. See your doctor, who can decide whether to adjust the medicine or repeat the test. Adding lots of salt or drinking particular fluids without knowing the cause can do harm, especially if you have heart or liver disease."
+          ],
+          "visuals": [
+            {
+              "type": "range-scale",
+              "title": "Where your sodium result sits",
+              "label": "Na",
+              "unit": "mmol/L",
+              "min": 115,
+              "max": 160,
+              "zones": [
+                {"to": 125, "tone": "bad", "label": "Severe low"},
+                {"to": 135, "tone": "warn", "label": "Low"},
+                {"to": 145, "tone": "good", "label": "Normal"},
+                {"to": 160, "tone": "bad", "label": "High"}
+              ],
+              "marker": {"value": 131, "label": "Example: mildly low"},
+              "source": "MedlinePlus: Sodium blood test",
+              "source_url": "https://medlineplus.gov/ency/article/003481.htm"
+            },
+            {
+              "type": "stats",
+              "title": "Low sodium in medical patients in Muscat",
+              "items": [
+                {"value": "736", "label": "patients in the study", "tone": "info"},
+                {"value": "51.2%", "label": "had low sodium on admission", "tone": "warn"},
+                {"value": "76.4%", "label": "had it at some point during the stay", "tone": "bad"}
+              ],
+              "source": "Al Yaqoubi et al, Annals of Saudi Medicine, 2024",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/39368118/"
+            }
+          ]
+        },
+        {
+          "h2": "High sodium: usually dehydration",
+          "paras": [
+            "High sodium, or hypernatremia, means a result above 145 mmol/L, and it is usually caused by too little water rather than too much salt. It happens in people who cannot drink for themselves or do not feel thirst properly: babies, bedbound older people, people with dementia, and anyone with a high fever or heavy diarrhoea. It can also follow large water losses in the urine, as in poorly controlled diabetes or a rare condition called diabetes insipidus.",
+            "In the region we see high sodium in babies in two recurring situations. One is making up formula milk with more powder than the tin says, in the hope of filling the baby up. The other is mixing oral rehydration salts with less water than instructed. Either way the drink becomes too concentrated. Always follow the printed instructions exactly and never add salt or sugar of your own.",
+            "Symptoms include intense thirst, a dry mouth, sluggishness or irritability, and in babies an unusual high-pitched cry and drowsiness. Severe high sodium affects the brain and can cause seizures. Treatment is gradual replacement of water under medical supervision, because correcting it too fast can also harm the brain."
+          ]
+        },
+        {
+          "h2": "Low potassium: why it happens and what it feels like",
+          "paras": [
+            "Low potassium, or hypokalemia, means a result below the range, under 3.5 or 3.7 mmol/L depending on your lab. The commonest causes are losses from the gut through diarrhoea and vomiting, and losses through the kidneys from diuretics such as furosemide and hydrochlorothiazide. Less well known causes include overusing laxatives, high doses of asthma inhalers such as salbutamol, insulin treatment for diabetic ketoacidosis, and drinking large amounts of liquorice root drink, which many people enjoy in Ramadan.",
+            "Mild low potassium may cause no symptoms, or vague ones: tiredness, muscle cramps especially in the legs, and constipation. Severe low potassium, below about 2.5 mmol/L, can cause marked muscle weakness, sometimes to the point of struggling to stand, along with palpitations and heart rhythm problems. The risk is higher if you take digoxin or have heart disease.",
+            "Bananas, dates, oranges, tomatoes, lentils and potatoes are rich in potassium and are helpful for mild low potassium if your kidneys are healthy. Potassium tablets and fizzy sachets, however, are medicines with doses and limits. They should not be taken without a prescription and follow-up, because too much can push potassium to a dangerous level, especially with weak kidneys or blood pressure pills that hold on to potassium."
+          ]
+        },
+        {
+          "h2": "High potassium in the blood: the real causes",
+          "paras": [
+            "High potassium, or hyperkalemia, is the most dangerous electrolyte problem because it can stop the heart without warning, and it is often completely silent until it is high. The kidneys are the main route for getting rid of extra potassium, so reduced kidney function is the commonest cause of a genuine rise. The lower your eGFR, the more easily food and medicines push potassium up.",
+            "Medicines are another big cause, and many are very common in pharmacies across the region. They include ACE inhibitor blood pressure pills such as captopril, enalapril and lisinopril, the sartan family such as losartan and valsartan, the potassium-sparing diuretic spironolactone, anti-inflammatory painkillers such as diclofenac and ibuprofen bought without a prescription, and some antibiotics such as trimethoprim. Taking more than one of these together with weak kidneys or dehydration raises the risk considerably.",
+            "Causes people often overlook include low-sodium table salt sold for people with high blood pressure, because much of it replaces sodium chloride with potassium chloride. Others are uncontrolled diabetes, muscle breakdown after extreme exertion or injury, and an underactive adrenal gland.",
+            "Symptoms, when present, are general weakness, tingling, palpitations or a slow pulse. Because symptoms are unreliable, doctors rely on the number and on an ECG, a tracing of the heart's electrical activity. But before any of that, there is one question every high potassium result should face: is the rise real at all?"
+          ],
+          "visual": {
+            "type": "range-scale",
+            "title": "Where your potassium result sits",
+            "label": "K",
+            "unit": "mmol/L",
+            "min": 2,
+            "max": 7.5,
+            "zones": [
+              {"to": 3.7, "tone": "warn", "label": "Low"},
+              {"to": 5.2, "tone": "good", "label": "Normal"},
+              {"to": 6.5, "tone": "warn", "label": "High"},
+              {"to": 7.5, "tone": "bad", "label": "Danger"}
+            ],
+            "marker": {"value": 5.9, "label": "Example: repeat promptly"},
+            "source": "MedlinePlus: Potassium test",
+            "source_url": "https://medlineplus.gov/ency/article/003484.htm"
+          }
+        },
+        {
+          "h2": "Why is my potassium high when I feel fine? The haemolysed sample",
+          "paras": [
+            "Red blood cells are packed with potassium, at a far higher concentration than in the fluid around them. If those cells break open inside the tube after the blood is drawn, potassium leaks out and the number on your report goes up, while the potassium in your body is completely normal. This is called pseudohyperkalemia, or false high potassium, and a sample with broken cells is described as haemolysed. A 2023 review in Critical Reviews in Clinical Laboratory Sciences describes it as one of the commonest reasons for a wrong potassium result.",
+            "The causes all happen before the sample reaches the analyser: leaving the tourniquet on the arm for a long time, clenching and unclenching the fist during the draw, using a very fine needle, a difficult draw from a small vein, shaking the tube hard, leaving the sample for hours before it is spun, and exposing it to a hot car or a cold fridge. These conditions are common in the region, where many clinics and small labs send samples to a distant central lab, and tubes can sit in transit for hours in summer heat.",
+            "The cost of this error is not trivial. In a 2021 analysis from Cleveland Clinic, patients whose potassium sample was haemolysed spent about an hour longer in the emergency department on average, waiting for a redraw and a new result. In clinics here the price can be higher still: someone stops a blood pressure medicine they need, is told to avoid fruit, or worries for days for no reason.",
+            "So what should you do? Look at the report, because many labs add a note such as haemolysed or haemolysis, or a symbol next to the result. If there is no note, phone the lab and ask directly. But be careful: do not assume a high result is false without a repeat test, especially if you have kidney disease or take medicines that raise potassium. The right answer is a fresh, clean sample as soon as possible."
+          ],
+          "visual": {
+            "type": "steps",
+            "title": "How to avoid a false potassium result on the repeat test",
+            "items": [
+              "Ask for the tourniquet to stay on your arm no longer than a minute",
+              "Do not pump your fist while the blood is drawn",
+              "Have the sample taken at the lab itself rather than sent from a distant clinic",
+              "Ask whether the sample will be spun within an hour or two of the draw",
+              "Read the report and look for the word haemolysed next to the result"
+            ]
+          }
+        },
+        {
+          "h2": "Electrolytes in the heat, heavy sweating and Ramadan fasting",
+          "paras": [
+            "Sweat carries sodium and chloride, and a smaller amount of potassium. A labourer on a building site in a Gulf summer, a pilgrim walking for hours, or a runner on a long route can lose litres of sweat a day. If they replace it with very large amounts of plain water alone, sodium can fall. If they do not replace it at all, they risk dehydration, high sodium and kidney strain. The balance is to drink regularly, eat meals with normal amounts of salt, and use electrolyte drinks during very long exertion.",
+            "Symptoms of an electrolyte problem in the heat overlap with heat exhaustion and heat stroke: headache, dizziness, muscle cramps, nausea and severe tiredness. Confusion, collapse, or a hot body that has stopped sweating is an emergency that cannot wait.",
+            "Ramadan fasting does not usually cause significant electrolyte problems in healthy people. The risk falls on particular groups: people with kidney disease, those taking diuretics or blood pressure pills that raise potassium, older people, and anyone working in the heat while fasting. If that is you, see your doctor before Ramadan to plan the timing of your medicines, and they may ask for an electrolytes test in the first week of fasting. If your kidneys are weak, also watch an iftar that piles up dates, apricot juice and dried fruit, which are very rich in potassium."
+          ]
+        },
+        {
+          "h2": "Electrolytes in children with diarrhoea and vomiting",
+          "paras": [
+            "Young children lose water and salts faster than adults, and diarrhoea in children is the commonest cause of electrolyte problems at this age in the region, especially in summer and where water is unsafe. Diarrhoea drains sodium, potassium and bicarbonate together, and vomiting adds a loss of chloride. That is why a doctor may order an electrolytes test for a child with moderate or severe dehydration, or one who needs a drip.",
+            "The cornerstone of treatment is oral rehydration salts, or ORS, made to the World Health Organization formula, because they contain sodium, potassium and sugar in proportions that let the gut absorb water. Fizzy drinks, sweetened juices and energy drinks contain lots of sugar and few salts, and can make diarrhoea worse. Plain water alone does not replace lost salts if the diarrhoea goes on.",
+            "Signs of dehydration that need a doctor quickly include few wet nappies or no urine for six hours or more, a dry mouth, crying without tears, sunken eyes or a sunken soft spot on a baby's head, and floppiness or being hard to wake. A child who vomits everything they drink needs medical assessment the same day, because fluids into a vein may be needed."
+          ]
+        },
+        {
+          "h2": "When is an electrolytes result an emergency?",
+          "paras": [
+            "Not every result outside the range is dangerous. Sodium of 133 or potassium of 5.4 in someone with no symptoms usually means seeing your doctor and repeating the test within days. But some numbers and symptoms cannot wait. Doctors grade severity roughly as in the table below, though your doctor will decide based on your condition, your medicines and how fast the number has changed.",
+            "If the lab phones you about a result, it usually means the number has crossed one of their critical limits, so do not delay. Go to the emergency department with the report and a list of your medicines. If the lab has noted that the sample was haemolysed, tell the doctor, but let them decide after a fresh sample and an ECG.",
+            "If you live far from a well-equipped hospital, keep a copy of your last electrolytes and kidney results with their dates. An emergency doctor gains a lot from knowing your previous number, because it shows whether a change is new and fast or old and stable."
+          ],
+          "visuals": [
+            {
+              "type": "table",
+              "title": "Approximate severity grades",
+              "head": ["Test", "Mild", "Moderate", "Severe"],
+              "rows": [
+                ["Low sodium", "130 to 134", "125 to 129", "Below 125"],
+                ["High potassium", "5.5 to 5.9", "6.0 to 6.4", "6.5 or more"],
+                ["Low potassium", "3.0 to 3.4", "2.5 to 2.9", "Below 2.5"]
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "bad",
+              "title": "Go to the emergency department now if an electrolyte problem comes with",
+              "items": [
+                "Confusion, severe drowsiness or being hard to wake",
+                "Seizures or loss of consciousness",
+                "Strong palpitations, a very slow pulse or chest pain",
+                "Muscle weakness so severe you cannot stand or walk",
+                "Potassium of 6.5 mmol/L or more, even without symptoms",
+                "A child with no urine for six hours or who vomits everything they drink"
+              ]
+            }
+          ]
+        }
+      ],
+      "tie": "With Sihtak you can save your sodium and potassium results with their dates and the names of your medicines, see whether a number is improving or keeps coming back, and show your doctor the whole record instead of a single sheet of paper.",
+      "faqs": [
+        {"q": "What are normal sodium and potassium levels in the blood?", "a": "Normal sodium is about 135 to 145 mmol/L, and normal potassium is 3.7 to 5.2 mmol/L according to MedlinePlus, with many labs printing 3.5 to 5.1. Always compare your number with the range printed on your own lab report."},
+        {"q": "Can a high potassium result be wrong?", "a": "Yes, and it is common. If red blood cells break open in the tube because of a long tourniquet, shaking or a delay before the sample is spun, potassium leaks out and the number rises falsely. Look for the word haemolysed on the report, but do not ignore the result until a clean repeat sample has been tested."},
+        {"q": "What are the symptoms of low potassium?", "a": "Mild low potassium may cause no symptoms, or tiredness, muscle cramps and constipation. Severe low potassium can cause marked muscle weakness, palpitations and an irregular heartbeat, and needs urgent medical review."},
+        {"q": "Do I need to fast before an electrolytes test?", "a": "An electrolytes test on its own usually does not need fasting. If glucose or cholesterol tests are being done at the same time you may need to fast, so ask the lab about the full list of tests."},
+        {"q": "Can bananas raise potassium to a dangerous level?", "a": "In someone with healthy kidneys, food does not usually raise potassium to a dangerous level. With weak kidneys, or with medicines such as spironolactone or ACE inhibitors, large amounts of bananas, dates and dried fruit juices can become a real problem, so follow your doctor's advice."},
+        {"q": "Why does sodium drop in older people?", "a": "Older people are more at risk because many take thiazide water pills or antidepressants, and the kidneys' ability to manage water declines with age. In older people low sodium often shows up as confusion or repeated falls rather than obvious symptoms."},
+        {"q": "Is blood sodium the same as the salt in my food?", "a": "Your blood sodium mostly reflects your body's water balance rather than how much salt you eat. That is why sodium can be low in someone who eats lots of salt, and high in someone who eats little but is dehydrated."}
+      ]
+    }
+  }
+}

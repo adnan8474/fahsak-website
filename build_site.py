@@ -71,6 +71,10 @@ PAIRED_PAGES = [
     ("/tools/bmi/", "/en/tools/bmi/", "monthly", "0.7"),
     ("/tools/a1c-converter/", "/en/tools/a1c-converter/", "monthly", "0.7"),
     ("/tools/lab-unit-converter/", "/en/tools/lab-unit-converter/", "monthly", "0.7"),
+    ("/lab-test-reader/", "/en/lab-test-reader/", "monthly", "0.8"),
+    ("/pill-reminder/", "/en/pill-reminder/", "monthly", "0.8"),
+    ("/family-health/", "/en/family-health/", "monthly", "0.8"),
+    ("/download/", "/en/download/", "monthly", "0.8"),
     ("/about/", "/en/about/", "monthly", "0.6"),
     ("/author/", "/en/author/", "monthly", "0.5"),
 ]

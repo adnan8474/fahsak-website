@@ -10,9 +10,14 @@
     // Urea and BUN are different numbers for the same test: urea mg/dL is
     // about 2.14 times BUN mg/dL, so each needs its own factor.
     urea:         { ar: 'اليوريا (Urea)', en: 'Urea', conv: 'mg/dL', si: 'mmol/L', f: 0.1665 },
-    bun:          { ar: 'نتروجين اليوريا (BUN)', en: 'Blood urea nitrogen (BUN)', conv: 'mg/dL', si: 'mmol/L', f: 0.357 }
+    bun:          { ar: 'نتروجين اليوريا (BUN)', en: 'Blood urea nitrogen (BUN)', conv: 'mg/dL', si: 'mmol/L', f: 0.357 },
+    vitd:         { ar: 'فيتامين د (25-OH)', en: 'Vitamin D (25-OH)', conv: 'ng/mL', si: 'nmol/L', f: 2.496 },
+    uric:         { ar: 'حمض اليوريك', en: 'Uric acid', conv: 'mg/dL', si: 'µmol/L', f: 59.48 },
+    hgb:          { ar: 'الهيموجلوبين (HGB)', en: 'Haemoglobin (HGB)', conv: 'g/dL', si: 'g/L', f: 10 },
+    calcium:      { ar: 'الكالسيوم', en: 'Calcium', conv: 'mg/dL', si: 'mmol/L', f: 0.2495 },
+    bili:         { ar: 'البيليروبين', en: 'Bilirubin', conv: 'mg/dL', si: 'µmol/L', f: 17.1 }
   };
-  function decimals(unit) { return unit === 'µmol/L' ? 0 : 2; }
+  function decimals(unit) { return (unit === 'µmol/L' || unit === 'nmol/L' || unit === 'g/L') ? 0 : 2; }
   function calc() {
     var key = document.getElementById('lu-analyte').value;
     var val = parseFloat(document.getElementById('lu-value').value);

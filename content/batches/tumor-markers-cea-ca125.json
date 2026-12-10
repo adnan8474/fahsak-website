@@ -1,0 +1,535 @@
+{
+  "slug": "tumor-markers-cea-ca125",
+  "category": "lab-tests",
+  "chip_ar": "فهم التحاليل",
+  "chip_en": "Understanding Lab Tests",
+  "date_iso": "2026-11-23",
+  "sources": [
+    {
+      "label": "Menon U, Gentry-Maharaj A, Burnell M et al: Ovarian cancer population screening and mortality after long-term follow-up in the UK Collaborative Trial of Ovarian Cancer Screening (UKCTOCS): a randomised controlled trial, Lancet (London, England), 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33991479/"
+    },
+    {
+      "label": "Kim JE, Lee KT, Lee JK et al: Clinical usefulness of carbohydrate antigen 19-9 as a screening test for pancreatic cancer in an asymptomatic population, Journal of gastroenterology and hepatology, 2004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14731128/"
+    },
+    {
+      "label": "Sajid KM, Chaouachi K, Mahmood R et al: Hookah smoking and cancer: carcinoembryonic antigen (CEA) levels in exclusive/ever hookah smokers, Harm reduction journal, 2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18501010/"
+    },
+    {
+      "label": "Tsen A, Barbara M, Rosenkranz L et al: Dilemma of elevated CA 19-9 in biliary pathology, Pancreatology : official journal of the International Association of Pancreatology (IAP) ... [et al.], 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30249386/"
+    },
+    {
+      "label": "Wong RJ, Ahmed A, Gish RG et al: Elevated alpha-fetoprotein: differential diagnosis - hepatocellular carcinoma and other disorders, Clinics in liver disease, 2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25921665/"
+    },
+    {
+      "label": "Matsas S, Bueso Pineda AR, Saowapa S et al: Inappropriate Use of Tumor Markers in Asymptomatic Patients: A Systematic Review and Proposed Follow-Up Algorithm, Asian Pacific journal of cancer prevention : APJCP, 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42522803/"
+    },
+    {
+      "label": "National Cancer Institute: Tumor Markers fact sheet",
+      "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet"
+    }
+  ],
+  "content": {
+    "ar": {
+      "title": "تحليل دلالات الأورام: جدول المعدلات الطبيعية ومعنى الارتفاع",
+      "desc": "جدول دلالات الأورام CEA وCA125 وCA 19-9 وAFP بالمعدل الطبيعي وأسباب الارتفاع غير السرطانية لكل منها، ولماذا لا تصلح للكشف المبكر، ومتى يكون الارتفاع مقلقا فعلا.",
+      "keywords": "تحليل دلالات الأورام, دلالات الاورام, ارتفاع دلالات الأورام هل يعني سرطان, ارتفاع CA125, تحليل CEA, تحليل CA 19-9, تحليل AFP, مؤشرات الأورام, المعدل الطبيعي لدلالات الأورام, Tumor markers",
+      "h1": "تحليل دلالات الأورام (Tumor markers): ماذا يعني ارتفاع CEA أو CA125 أو CA 19-9 أو AFP، ومتى تقلق فعلا",
+      "takeaways": [
+        "ارتفاع دلالات الأورام لا يعني وجود سرطان، فكثير من الأسباب البسيطة يرفعها مثل التدخين والدورة الشهرية وحصى المرارة والتهاب الكبد.",
+        "دلالات الأورام ليست فحصا للكشف المبكر عند شخص سليم بلا أعراض، والتجارب الكبيرة لم تثبت أنها تنقذ الأرواح بهذه الطريقة.",
+        "فائدتها الحقيقية في متابعة سرطان معروف: هل استجاب للعلاج، وهل عاد بعد الجراحة.",
+        "النتيجة المرتفعة قليلا تعاد غالبا بعد أسابيع في المختبر نفسه، لأن اتجاه الرقم أهم من رقم واحد.",
+        "الأعراض هي ما يستدعي الإسراع: نزول الوزن دون سبب، اليرقان، نزف غير معتاد، أو كتلة جديدة."
+      ],
+      "sections": [
+        {
+          "h2": "هل ارتفاع دلالات الأورام يعني سرطان؟",
+          "paras": [
+            "الجواب المختصر: لا. ارتفاع أي من دلالات الأورام وحده لا يعني أن لديك سرطانا، ولا يكفي لتشخيصه. دلالات الأورام (Tumor markers) مواد يصنعها الجسم، بعضها تفرزه الخلايا السرطانية بكميات أكبر، لكن الخلايا السليمة تفرزها أيضا، وترتفع مع حالات كثيرة لا علاقة لها بالسرطان. لهذا يرى الأطباء كل يوم أشخاصا بنتائج مرتفعة وهم أصحاء تماما.",
+            "يحدث هذا كثيرا في منطقتنا بطريقة متكررة: يدخل شخص إلى مختبر خاص ليجري فحصا شاملا، فيعرض عليه المختبر باقة تضم CEA وCA125 وCA 19-9 وAFP بحجة الاطمئنان. ثم يأتي رقم واحد فوق الحد بقليل، فتبدأ أيام من القلق والبحث على الإنترنت. هذا المقال كتب لهذه اللحظة بالذات، ليشرح لك ما يقوله الرقم وما لا يقوله.",
+            "أهم ما يجب أن تعرفه أن قيمة دلالات الأورام تعتمد على سبب طلبها. عند مريض شخص سرطانه سابقا ويتابع علاجه، يكون ارتفاع الرقم معلومة مهمة جدا. أما عند شخص سليم بلا أعراض أجرى التحليل من باب الفضول، فالرقم المرتفع في أغلب الحالات إنذار كاذب."
+          ],
+          "visual": {
+            "type": "range-scale",
+            "title": "أين تقع نتيجة CEA لديك",
+            "label": "CEA",
+            "unit": "ng/mL",
+            "min": 0,
+            "max": 20,
+            "zones": [
+              {
+                "to": 5,
+                "tone": "good",
+                "label": "المعتاد"
+              },
+              {
+                "to": 10,
+                "tone": "warn",
+                "label": "ارتفاع خفيف"
+              },
+              {
+                "to": 20,
+                "tone": "bad",
+                "label": "ارتفاع واضح"
+              }
+            ],
+            "marker": {
+              "value": 6.5,
+              "label": "مثال لمدخن"
+            },
+            "source": "حدود تقريبية شائعة، وتختلف بين المختبرات وطرق القياس"
+          }
+        },
+        {
+          "h2": "جدول دلالات الأورام: المعدل الطبيعي وأسباب الارتفاع غير السرطانية",
+          "paras": [
+            "يجمع الجدول التالي أكثر أربع دلالات تطلب في المختبرات العربية. الحدود المكتوبة هي الحدود الشائعة في كثير من المختبرات، لكن كل مختبر يكتب حده الخاص بجانب النتيجة، لأن أجهزة القياس وكواشفها تختلف. لذلك قارن رقمك دائما بالحد المطبوع على ورقتك أنت، لا بجدول من موقع آخر.",
+            "لاحظ العمود الأخير جيدا، لأنه ما تغفله معظم الصفحات العربية. لكل دلالة قائمة من الأسباب غير السرطانية التي ترفعها، وبعضها شائع جدا: التدخين والنرجيلة مع CEA، والدورة الشهرية والأورام الليفية مع CA125، وحصى المرارة واليرقان مع CA 19-9، والتهاب الكبد B وC والحمل مع AFP.",
+            "ويوجد تفصيل يقع فيه كثيرون: نسبة قليلة من الناس لا يصنع جسمهم CA 19-9 أصلا بسبب صفة وراثية في فصيلة الدم من نوع لويس (Lewis). عند هؤلاء يبقى الرقم منخفضا حتى لو وجد ورم، وهذا سبب إضافي لعدم الاطمئنان الزائف إلى رقم طبيعي، كما لا يجوز الذعر من رقم مرتفع."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "دلالات الأورام الأكثر طلبا في لمحة",
+            "head": [
+              "الدلالة",
+              "الحد الشائع",
+              "يستخدم أساسا لمتابعة",
+              "أسباب غير سرطانية للارتفاع"
+            ],
+            "rows": [
+              [
+                "CEA",
+                "أقل من 3 إلى 5 ng/mL",
+                "سرطان القولون والمستقيم",
+                "التدخين والنرجيلة، أمراض الكبد، التهاب القولون، التهاب البنكرياس، قصور الكلى"
+              ],
+              [
+                "CA125",
+                "أقل من 35 U/mL",
+                "سرطان المبيض",
+                "الدورة الشهرية، الحمل، بطانة الرحم المهاجرة، الأورام الليفية، التهاب الحوض، تليف الكبد"
+              ],
+              [
+                "CA 19-9",
+                "أقل من 37 U/mL",
+                "سرطان البنكرياس والقنوات الصفراوية",
+                "حصى المرارة، انسداد القنوات الصفراوية واليرقان، التهاب البنكرياس، السكري غير المضبوط"
+              ],
+              [
+                "AFP",
+                "أقل من نحو 10 ng/mL",
+                "سرطان الكبد وأورام الخصية",
+                "الحمل، التهاب الكبد B وC، تليف الكبد"
+              ]
+            ],
+            "source": "National Cancer Institute; Wong وزملاؤه 2015؛ Tsen وزملاؤه 2018"
+          }
+        },
+        {
+          "h2": "لماذا لا يصلح تحليل دلالات الأورام للكشف المبكر عن السرطان؟",
+          "paras": [
+            "الفكرة تبدو منطقية: تحليل دم بسيط يكشف السرطان قبل أن يظهر. لكن الأرقام تقول غير ذلك. في دراسة من مركز سامسونغ الطبي في سيول نشرت عام 2004، أجري تحليل CA 19-9 لنحو 70,940 شخصا بلا أعراض. كان الرقم مرتفعا عند 1,063 منهم، ولم يتبين وجود سرطان البنكرياس إلا عند أربعة فقط. أي أن الغالبية الساحقة ممن ارتفع رقمهم كانوا أصحاء، وخضع كثير منهم لصور وفحوص إضافية لا داعي لها.",
+            "وأكبر تجربة في العالم على هذا السؤال هي التجربة البريطانية UKCTOCS التي نشرت نتائجها في مجلة The Lancet عام 2021. شملت 202,638 امرأة بين 50 و74 عاما، وقسمت بعضهن إلى فحص سنوي يعتمد على CA125 مع الأمواج فوق الصوتية. بعد متابعة استمرت في المتوسط أكثر من 16 عاما، لم ينخفض عدد الوفيات من سرطان المبيض انخفاضا يعتد به مقارنة بالنساء اللواتي لم يفحصن.",
+            "وفي مراجعة منهجية نشرت عام 2026 جمعت 38 دراسة عن استخدام CA125 وCA 19-9 وCEA وAFP وCA 15-3 عند أشخاص بلا أعراض، كانت القيمة التنبؤية للنتيجة الإيجابية منخفضة باستمرار، وأدت النتائج الكاذبة إلى تصوير وتدخلات جراحية وصلت مضاعفاتها في بعض الدراسات إلى 15 بالمئة. الخلاصة واضحة: الباقة الشاملة لدلالات الأورام عند شخص سليم تجلب القلق أكثر مما تجلب الأمان."
+          ],
+          "visual": {
+            "type": "stats",
+            "title": "ماذا حدث عندما استخدم CA 19-9 فحصا لأشخاص بلا أعراض",
+            "items": [
+              {
+                "value": "70,940",
+                "label": "شخصا أجري لهم التحليل",
+                "tone": "info"
+              },
+              {
+                "value": "1,063",
+                "label": "كانت نتيجتهم مرتفعة",
+                "tone": "warn"
+              },
+              {
+                "value": "4",
+                "label": "فقط تبين أن لديهم سرطان البنكرياس",
+                "tone": "bad"
+              }
+            ],
+            "source": "Kim وزملاؤه، Journal of Gastroenterology and Hepatology، 2004",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/14731128/"
+          }
+        },
+        {
+          "h2": "ارتفاع CA125 عند المرأة: الأسباب الشائعة غير السرطانية",
+          "paras": [
+            "تحليل CA125 هو أكثر دلالة تسبب الهلع عند النساء، لأنه ارتبط في أذهان الناس بسرطان المبيض. لكن هذه المادة تصنعها أيضا بطانة الرحم والغشاء المبطن للبطن والصدر، ولذلك ترتفع مع كل ما يهيج هذه الأنسجة. الدورة الشهرية نفسها قد ترفع الرقم، فإذا سحبت العينة أثناء الحيض فقد تأتي النتيجة أعلى من حقيقتها.",
+            "من أشهر الأسباب أيضا بطانة الرحم المهاجرة، والأورام الليفية في الرحم، والتهاب الحوض، والحمل المبكر، وتكيسات المبيض البسيطة. وخارج الجهاز التناسلي يرتفع CA125 مع تليف الكبد وتجمع السوائل في البطن، وفشل القلب، والتهاب الرئة أو غشائها. امرأة في الثلاثين تعاني من آلام دورة شديدة ونتيجتها 60 U/mL هي في الغالب أمام بطانة رحم مهاجرة، لا أمام سرطان.",
+            "متى يستخدم CA125 فعلا؟ عندما يرى الطبيب كتلة في المبيض بالسونار، يساعد الرقم مع شكل الكتلة وعمر المرأة في تقدير درجة الخطورة، خصوصا بعد سن اليأس. ويستخدم كذلك لمتابعة امرأة شخص لديها سرطان المبيض أثناء العلاج وبعده. وإذا كان في عائلتك عدة حالات من سرطان المبيض أو سرطان الثدي في سن مبكرة، فهذه حالة مختلفة تستحق استشارة متخصصة، وتجد المزيد عن ذلك في مقالنا عن الكشف المبكر عن سرطان الثدي."
+          ]
+        },
+        {
+          "h2": "ارتفاع CEA: هل التدخين والنرجيلة سبب؟",
+          "paras": [
+            "نعم، والتدخين من أشهر أسباب ارتفاع المستضد السرطاني المضغي (CEA) عند الأصحاء. لهذا تكتب بعض المختبرات حدين مختلفين: حدا لغير المدخنين يقارب 3 ng/mL، وحدا أعلى للمدخنين قد يصل إلى 5 ng/mL. فإذا كنت مدخنا ونتيجتك 4.5، فقد تكون طبيعية تماما بالنسبة إليك.",
+            "والنرجيلة ليست بريئة كما يظن كثيرون. في دراسة نشرت عام 2008 في مجلة Harm Reduction Journal قيس CEA عند 59 رجلا لا يدخنون إلا النرجيلة، مقارنة بـ 36 من غير المدخنين. كان متوسط من يدخنونها بكثرة، أي أكثر من ساعتين يوميا، نحو 5.1 ng/mL مقابل 2.35 عند غير المدخنين، وهو فرق ذو دلالة. أما من يدخنها قليلا فلم يختلف رقمه كثيرا.",
+            "ومن الأسباب الأخرى لارتفاع CEA أمراض الكبد مثل الكبد الدهني والتليف، والتهاب القولون التقرحي وداء كرون، والتهاب البنكرياس، وقصور الكلى، وقصور الغدة الدرقية. الاستخدام الصحيح لهذا التحليل هو قبل جراحة سرطان القولون وبعدها، إذ يفترض أن ينخفض الرقم بعد استئصال الورم، وارتفاعه من جديد في المتابعة قد يكون أول علامة على عودة المرض."
+          ]
+        },
+        {
+          "h2": "ارتفاع CA 19-9 وAFP: المرارة والكبد قبل التفكير في الورم",
+          "paras": [
+            "يرتفع CA 19-9 ارتفاعا كبيرا أحيانا مع حالات حميدة، وأشهرها انسداد القنوات الصفراوية بحصاة، والتهاب القنوات الصفراوية، والتهاب البنكرياس. تشير مراجعة نشرت عام 2018 في مجلة Pancreatology إلى أن اليرقان الانسدادي قد يرفع الرقم إلى مستويات توحي بالسرطان، وأن الرقم ينخفض غالبا بعد إزالة الحصاة وتصريف العصارة الصفراوية. ولذلك يعاد التحليل بعد علاج الانسداد قبل الحكم عليه.",
+            "أما AFP فهو بروتين يصنعه الجنين، ولذلك يرتفع طبيعيا عند الحامل، وتستخدمه بعض المختبرات أيضا في فحوص الحمل. وخارج الحمل يرتفع مع التهاب الكبد B والتهاب الكبد C، ومع تليف الكبد، لأن خلايا الكبد التي تتجدد بعد التلف تصنع AFP. وهذا شائع في منطقتنا، خصوصا في مصر حيث انتشر التهاب الكبد C لعقود.",
+            "عند مريض تليف الكبد أو التهاب الكبد B المزمن، يستخدم الأطباء AFP مع السونار كل ستة أشهر تقريبا لمراقبة ظهور سرطان الكبد. هنا للرقم معنى حقيقي، خصوصا إذا أخذ يرتفع من فحص إلى آخر. ويستخدم AFP أيضا مع هرمون الحمل Beta hCG لمتابعة أورام الخصية عند الشباب. وإذا كانت لديك ارتفاعات في إنزيمات الكبد مع AFP، فالأولى البحث عن سبب مشكلة الكبد نفسها."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "warn",
+            "title": "أسئلة يطرحها الطبيب قبل أن يقلق من رقم مرتفع",
+            "items": [
+              "هل تدخن السجائر أو النرجيلة؟",
+              "هل سحبت العينة أثناء الدورة الشهرية أو في حمل محتمل؟",
+              "هل لديك حصى في المرارة أو اصفرار في العينين؟",
+              "هل لديك التهاب كبد B أو C أو كبد دهني؟",
+              "هل أجري التحليل في المختبر نفسه وبالطريقة نفسها في المرة السابقة؟"
+            ]
+          }
+        },
+        {
+          "h2": "متى يكون تحليل دلالات الأورام مفيدا فعلا؟",
+          "paras": [
+            "الاستخدام الأهم والأوضح هو متابعة سرطان شخص من قبل. يقاس الرقم قبل بدء العلاج ليكون نقطة مرجعية، ثم يتابع أثناء العلاج الكيميائي أو بعد الجراحة. انخفاضه يعني غالبا أن العلاج يعمل، وارتفاعه المتكرر بعد فترة استقرار قد ينبه الطبيب إلى ضرورة إجراء صور مبكرا. يشير المعهد الوطني الأمريكي للسرطان إلى أن معظم دلالات الأورام تستخدم بهذه الطريقة، مع الأعراض والصور والخزعة، لا بمفردها.",
+            "وتستخدم بعض الدلالات أيضا للمساعدة في التشخيص عند وجود اشتباه حقيقي، مثل CA125 مع كتلة في المبيض، أو AFP مع عقدة في كبد متليف. لكن الخزعة وفحص الأنسجة يبقيان الطريق الوحيد لتأكيد السرطان. لا يوجد تحليل دم واحد يحسم وجود السرطان أو غيابه.",
+            "أما دلالة البروستاتا PSA فلها وضع خاص، لأنها الوحيدة التي قد تستخدم في الكشف المبكر بعد نقاش بين الرجل وطبيبه. وقد خصصنا لها مقالا مستقلا عن تحليل PSA يشرح متى يفيد ومتى يضر."
+          ],
+          "visual": {
+            "type": "timeline",
+            "title": "كيف يتابع CEA عادة بعد جراحة سرطان القولون",
+            "items": [
+              {
+                "when": "قبل الجراحة",
+                "what": "قياس أول يصبح نقطة المقارنة"
+              },
+              {
+                "when": "بعد 4 إلى 6 أسابيع",
+                "what": "يفترض أن ينخفض الرقم إلى المعتاد إذا استؤصل الورم"
+              },
+              {
+                "when": "خلال السنوات الأولى",
+                "what": "قياس دوري كل بضعة أشهر حسب خطة الطبيب"
+              },
+              {
+                "when": "إذا ارتفع مرتين متتاليتين",
+                "what": "يطلب الطبيب صورا للبحث عن السبب"
+              }
+            ]
+          }
+        },
+        {
+          "h2": "نتيجتي مرتفعة: ماذا أفعل الآن؟",
+          "paras": [
+            "أولا، لا تكرر التحليل في مختبر آخر في اليوم التالي. الأجهزة المختلفة تعطي أرقاما مختلفة للعينة نفسها، والمقارنة بينها قد تزيد الحيرة. الأفضل أن تعرض النتيجة على طبيب، وأن يعاد التحليل بعد أربعة إلى ثمانية أسابيع في المختبر نفسه، بعد استبعاد الأسباب المؤقتة مثل الدورة الشهرية أو التهاب حاد.",
+            "ثانيا، انتبه إلى حجم الارتفاع واتجاهه. رقم يزيد قليلا على الحد ثم يبقى ثابتا أو ينخفض في الإعادة يكون في الغالب بلا أهمية. أما رقم يرتفع كثيرا، أو يتضاعف بين فحص وآخر، فيستحق تقييما أدق بالفحص السريري والصور المناسبة. وكثيرا ما يكشف هذا التقييم عن سبب حميد كحصاة أو التهاب.",
+            "ثالثا، لا تشتر مكملات أو أعشابا يروج لها على أنها تخفض دلالات الأورام. خفض الرقم لا يغير شيئا في سببه، وقد يخفي معلومة يحتاجها الطبيب. وإذا كنت تدخن، فالإقلاع عن التدخين خطوة تفيد صحتك كلها وقد تعيد CEA إلى مستواه المعتاد خلال أشهر.",
+            "وأخيرا، احتفظ بكل أوراقك مرتبة بالتاريخ واسم المختبر ووحدة القياس، وخذها معك إلى الطبيب. كثير من المرضى في منطقتنا يتنقلون بين مختبرات ومدن مختلفة، وتضيع النتائج القديمة، فيضطر الطبيب إلى البدء من الصفر. ورقة قديمة واحدة تثبت أن الرقم كان مرتفعا قليلا منذ سنوات دون تغير قد توفر عليك صورا مكلفة وأسابيع من القلق."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "bad",
+            "title": "راجع الطبيب سريعا ولا تنتظر الإعادة إذا ظهر",
+            "items": [
+              "نزول في الوزن دون سبب واضح",
+              "اصفرار في العينين أو الجلد أو بول داكن جدا",
+              "دم في البراز أو تغير مستمر في عادات الإخراج",
+              "انتفاخ متواصل في البطن مع شبع سريع لدى المرأة",
+              "نزف مهبلي بعد سن اليأس",
+              "كتلة جديدة في الثدي أو الخصية أو الرقبة"
+            ]
+          }
+        }
+      ],
+      "tie": "إذا كنت تتابع دلالة ورمية بعد علاج، فاحفظ كل نتيجة في صحتك مع التاريخ واسم المختبر، لترى أنت وطبيبك اتجاه الرقم عبر الأشهر بدلا من الحكم على ورقة واحدة.",
+      "faqs": [
+        {
+          "q": "هل ارتفاع دلالات الأورام يعني أنني مصاب بالسرطان؟",
+          "a": "لا. ارتفاع دلالات الأورام وحده لا يشخص السرطان، فكثير من الحالات الحميدة ترفعها مثل التدخين والدورة الشهرية وحصى المرارة والتهاب الكبد. التشخيص يحتاج إلى أعراض وصور وغالبا خزعة."
+        },
+        {
+          "q": "هل أجري تحليل دلالات الأورام للاطمئنان كل سنة؟",
+          "a": "لا ينصح بذلك لشخص سليم بلا أعراض. التجارب الكبيرة مثل UKCTOCS لم تثبت أن الفحص بـ CA125 يقلل الوفيات، والنتائج الكاذبة تقود إلى فحوص وتدخلات غير ضرورية. الكشف المبكر الصحيح يكون بفحوص محددة مثل الماموغرام وتنظير القولون حسب العمر."
+        },
+        {
+          "q": "ما هو المعدل الطبيعي لـ CA125؟",
+          "a": "الحد الشائع في معظم المختبرات أقل من 35 U/mL. لكنه قد يرتفع عند امرأة سليمة أثناء الدورة الشهرية أو الحمل أو مع بطانة الرحم المهاجرة، لذلك يفسر الرقم مع العمر والأعراض والسونار."
+        },
+        {
+          "q": "هل التدخين يرفع تحليل CEA؟",
+          "a": "نعم، التدخين من أشهر أسباب ارتفاع CEA عند الأصحاء، ولذلك تضع بعض المختبرات حدا أعلى للمدخنين يقارب 5 ng/mL. والنرجيلة بكثرة ترفعه أيضا كما أظهرت دراسة نشرت عام 2008."
+        },
+        {
+          "q": "هل يجب أن أصوم قبل تحليل دلالات الأورام؟",
+          "a": "لا تحتاج معظم دلالات الأورام إلى صيام. لكن إذا طلبت معها تحاليل أخرى مثل السكر أو الدهون فقد يطلب منك المختبر الصيام. وتفضل المرأة سحب عينة CA125 بعيدا عن أيام الحيض."
+        },
+        {
+          "q": "لماذا اختلف رقمي بين مختبرين؟",
+          "a": "لأن الأجهزة والكواشف تختلف، فقد يعطي مختبران رقمين مختلفين للعينة نفسها. لهذا تجرى المتابعة في المختبر نفسه، ويقارن كل رقم بالحد المطبوع على ورقته."
+        },
+        {
+          "q": "هل يمكن أن يكون تحليل دلالات الأورام طبيعيا رغم وجود سرطان؟",
+          "a": "نعم. كثير من السرطانات في مراحلها المبكرة لا ترفع هذه الدلالات، وبعض الناس لا يصنعون CA 19-9 أصلا لسبب وراثي. لذلك لا تتجاهل عرضا مقلقا لأن التحليل جاء طبيعيا."
+        }
+      ]
+    },
+    "en": {
+      "title": "Tumour Markers Test: Normal Ranges and What High Means",
+      "desc": "A table of CEA, CA-125, CA 19-9 and AFP normal ranges with the harmless causes of each raised result, why they are not cancer screens, and when to worry.",
+      "keywords": "tumour markers blood test, tumor markers normal range, high CA-125 not cancer, CEA high smoker, CA 19-9 elevated gallstones, AFP high hepatitis, do tumor markers detect cancer, cancer markers test",
+      "h1": "Tumour markers (CEA, CA-125, CA 19-9, AFP): what a raised level really means, and when it matters",
+      "takeaways": [
+        "A raised tumour marker does not mean cancer: smoking, periods, gallstones and hepatitis are common harmless causes.",
+        "Tumour markers are not screening tests for healthy people, and large trials show screening with them does not save lives.",
+        "Their real job is monitoring a known cancer: is treatment working, and has it come back after surgery.",
+        "A slightly high result is usually repeated after a few weeks at the same lab, because the trend matters more than one number.",
+        "Symptoms are what need speed: unexplained weight loss, jaundice, unusual bleeding or a new lump."
+      ],
+      "sections": [
+        {
+          "h2": "Does a high tumour marker mean cancer?",
+          "paras": [
+            "The short answer is no. A raised tumour marker on its own does not mean you have cancer and cannot diagnose it. Tumour markers are substances your body makes. Some cancers release more of them, but healthy cells make them too, and they rise in many conditions that have nothing to do with cancer. Doctors see healthy people with high results every week.",
+            "It happens across the region in a very familiar way. Someone goes to a private lab for a general check-up, and the lab offers a package with CEA, CA-125, CA 19-9 and AFP for peace of mind. One number comes back slightly above the line, and days of worry and late-night searching follow. This page is written for exactly that moment, to explain what the number says and what it does not.",
+            "The most important thing to understand is that a tumour marker only means something in light of why it was ordered. In a person already diagnosed with cancer and being treated, a rising level is genuinely useful information. In a healthy person with no symptoms who tested out of curiosity, a high level is most often a false alarm."
+          ],
+          "visual": {
+            "type": "range-scale",
+            "title": "Where your CEA result sits",
+            "label": "CEA",
+            "unit": "ng/mL",
+            "min": 0,
+            "max": 20,
+            "zones": [
+              {
+                "to": 5,
+                "tone": "good",
+                "label": "Usual"
+              },
+              {
+                "to": 10,
+                "tone": "warn",
+                "label": "Mildly high"
+              },
+              {
+                "to": 20,
+                "tone": "bad",
+                "label": "Clearly high"
+              }
+            ],
+            "marker": {
+              "value": 6.5,
+              "label": "Example: a smoker"
+            },
+            "source": "Common approximate cut-offs; they vary between labs and methods"
+          }
+        },
+        {
+          "h2": "Tumour markers table: normal ranges and harmless causes of a high result",
+          "paras": [
+            "The table below covers the four markers most often ordered in labs across the region. The limits shown are common ones, but every lab prints its own limit next to your result because analysers and reagents differ. Always compare your number with the limit on your own report, not with a chart from another website.",
+            "Look closely at the last column, because it is what most pages leave out. Each marker has a list of non-cancer causes that push it up, and some are very common: smoking and shisha for CEA, periods and fibroids for CA-125, gallstones and jaundice for CA 19-9, and hepatitis B, hepatitis C and pregnancy for AFP.",
+            "There is one more detail that catches people out. A small share of people cannot make CA 19-9 at all, because of an inherited trait in the Lewis blood group system. In them the level stays low even when a tumour is present. That is another reason not to take false comfort from a normal number, just as you should not panic over a high one."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "The most requested tumour markers at a glance",
+            "head": [
+              "Marker",
+              "Common limit",
+              "Mainly used to follow",
+              "Non-cancer causes of a rise"
+            ],
+            "rows": [
+              [
+                "CEA",
+                "Below 3 to 5 ng/mL",
+                "Bowel (colorectal) cancer",
+                "Smoking and shisha, liver disease, colitis, pancreatitis, kidney failure"
+              ],
+              [
+                "CA-125",
+                "Below 35 U/mL",
+                "Ovarian cancer",
+                "Periods, pregnancy, endometriosis, fibroids, pelvic infection, cirrhosis"
+              ],
+              [
+                "CA 19-9",
+                "Below 37 U/mL",
+                "Pancreas and bile duct cancer",
+                "Gallstones, blocked bile ducts and jaundice, pancreatitis, poorly controlled diabetes"
+              ],
+              [
+                "AFP",
+                "Below about 10 ng/mL",
+                "Liver cancer and testicular tumours",
+                "Pregnancy, hepatitis B and C, cirrhosis"
+              ]
+            ],
+            "source": "National Cancer Institute; Wong et al 2015; Tsen et al 2018"
+          }
+        },
+        {
+          "h2": "Why tumour markers are not a cancer screening test",
+          "paras": [
+            "The idea sounds sensible: a simple blood test that finds cancer before it shows itself. The numbers tell a different story. In a study from Samsung Medical Center in Seoul published in 2004, CA 19-9 was measured in 70,940 people with no symptoms. It was raised in 1,063 of them, and only four turned out to have pancreatic cancer. The overwhelming majority with a high result were healthy, and many went through scans and procedures they never needed.",
+            "The largest trial ever run on this question is the UK trial UKCTOCS, published in The Lancet in 2021. It enrolled 202,638 women aged 50 to 74 and assigned some of them to yearly screening based on CA-125 plus ultrasound. After an average follow-up of more than 16 years, deaths from ovarian cancer were not meaningfully lower than in women who had no screening at all.",
+            "A systematic review published in 2026 pooled 38 studies of CA-125, CA 19-9, CEA, AFP and CA 15-3 in people without symptoms. The positive predictive value, the chance that a high result really means cancer, was consistently low, and false positives led to imaging, invasive procedures and surgery with complication rates of up to 15 percent in some studies. The conclusion is plain: a tumour marker package for a healthy person brings more anxiety than safety."
+          ],
+          "visual": {
+            "type": "stats",
+            "title": "What happened when CA 19-9 was used to screen people without symptoms",
+            "items": [
+              {
+                "value": "70,940",
+                "label": "people tested",
+                "tone": "info"
+              },
+              {
+                "value": "1,063",
+                "label": "had a high result",
+                "tone": "warn"
+              },
+              {
+                "value": "4",
+                "label": "actually had pancreatic cancer",
+                "tone": "bad"
+              }
+            ],
+            "source": "Kim et al, Journal of Gastroenterology and Hepatology, 2004",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/14731128/"
+          }
+        },
+        {
+          "h2": "High CA-125 in women: the common causes that are not cancer",
+          "paras": [
+            "CA-125 is the marker that frightens women most, because people link it with ovarian cancer. But the lining of the womb and the linings of the abdomen and chest make it too, so anything that irritates those tissues can raise it. Your period itself can push the level up, so a sample taken during menstruation may read higher than your true baseline.",
+            "Other common causes include endometriosis, uterine fibroids, pelvic infection, early pregnancy and simple ovarian cysts. Outside the reproductive system, CA-125 rises with cirrhosis and fluid in the abdomen, heart failure, and inflammation of the lungs or their lining. A woman of 30 with very painful periods and a result of 60 U/mL is far more likely to be looking at endometriosis than at cancer.",
+            "So when is CA-125 genuinely useful? When an ultrasound shows a mass on an ovary, the level helps a doctor judge the risk together with the look of the mass and the woman's age, especially after menopause. It is also used to follow a woman already diagnosed with ovarian cancer during and after treatment. If several relatives have had ovarian cancer or early breast cancer, that is a different situation that deserves specialist advice, and our guide to breast cancer screening covers family risk."
+          ]
+        },
+        {
+          "h2": "High CEA: can smoking and shisha cause it?",
+          "paras": [
+            "Yes. Smoking is one of the best known causes of a raised carcinoembryonic antigen (CEA) in healthy people. That is why some labs print two limits: one for non-smokers of around 3 ng/mL and a higher one for smokers that can reach 5 ng/mL. If you smoke and your result is 4.5, it may be entirely normal for you.",
+            "Shisha is not as innocent as many people believe. In a study published in Harm Reduction Journal in 2008, CEA was measured in 59 men who smoked only shisha and in 36 non-smokers. Heavy shisha smokers, those smoking more than two hours a day, averaged about 5.1 ng/mL compared with 2.35 in non-smokers, a significant difference. Light smokers were not very different from non-smokers.",
+            "Other causes of a high CEA include liver disease such as fatty liver and cirrhosis, ulcerative colitis and Crohn's disease, pancreatitis, kidney failure and an underactive thyroid. The correct use of the test is before and after surgery for bowel cancer. The level should fall once the tumour is removed, and a new rise during follow-up can be the first sign that the disease has returned."
+          ]
+        },
+        {
+          "h2": "High CA 19-9 and AFP: think gallbladder and liver before tumour",
+          "paras": [
+            "CA 19-9 can rise sharply in benign conditions, most often a gallstone blocking the bile duct, infection of the bile ducts, or pancreatitis. A 2018 review in the journal Pancreatology notes that obstructive jaundice can push the level into a range that looks like cancer, and that it usually falls once the stone is removed and bile drains again. That is why the test is repeated after the blockage is treated before anyone draws a conclusion.",
+            "AFP is a protein made by the unborn baby, so it rises normally in pregnancy, and some labs use it in pregnancy screening for that reason. Outside pregnancy it rises with hepatitis B, hepatitis C and cirrhosis, because liver cells regenerating after damage make AFP. This is common in the region, particularly in Egypt where hepatitis C was widespread for decades.",
+            "In someone with cirrhosis or long-term hepatitis B, doctors use AFP with an ultrasound roughly every six months to watch for liver cancer. Here the number does carry meaning, especially if it keeps climbing from one test to the next. AFP is also used with the pregnancy hormone beta hCG to follow testicular tumours in young men. If your liver enzymes are raised along with AFP, the first job is to find out what is troubling the liver itself."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Questions a doctor asks before worrying about a high number",
+            "items": [
+              "Do you smoke cigarettes or shisha?",
+              "Was the sample taken during your period, or could you be pregnant?",
+              "Do you have gallstones or any yellowing of the eyes?",
+              "Do you have hepatitis B or C, or fatty liver?",
+              "Was the last test done at the same lab with the same method?"
+            ]
+          }
+        },
+        {
+          "h2": "When is a tumour marker test actually useful?",
+          "paras": [
+            "The clearest use is monitoring a cancer that has already been diagnosed. The level is measured before treatment starts to set a baseline, then followed during chemotherapy or after surgery. A fall usually means treatment is working, and a repeated rise after a stable period can prompt the doctor to arrange scans sooner. The US National Cancer Institute notes that most tumour markers are used this way, together with symptoms, scans and biopsy, never on their own.",
+            "Some markers also help with diagnosis when there is a genuine suspicion, such as CA-125 with an ovarian mass, or AFP with a nodule in a cirrhotic liver. Even then, a biopsy and examination of the tissue is the only way to confirm cancer. No single blood test can prove that cancer is present or absent.",
+            "The prostate marker PSA is a special case, because it is the one marker that may be used for early detection after a discussion between a man and his doctor. It has its own page: see our guide to the PSA test for when it helps and when it does harm."
+          ],
+          "visual": {
+            "type": "timeline",
+            "title": "How CEA is usually followed after bowel cancer surgery",
+            "items": [
+              {
+                "when": "Before surgery",
+                "what": "A first reading becomes the baseline"
+              },
+              {
+                "when": "4 to 6 weeks after",
+                "what": "The level should fall to the usual range if the tumour was removed"
+              },
+              {
+                "when": "First few years",
+                "what": "Regular checks every few months on the doctor's plan"
+              },
+              {
+                "when": "If it rises twice in a row",
+                "what": "The doctor arranges scans to look for a cause"
+              }
+            ]
+          }
+        },
+        {
+          "h2": "My result is high: what should I do now?",
+          "paras": [
+            "First, do not rush to repeat the test at a different lab the next day. Different analysers give different numbers for the same sample, and comparing them only adds confusion. It is better to show the result to a doctor and repeat the test after four to eight weeks at the same lab, once temporary causes such as your period or an acute infection have been ruled out.",
+            "Second, look at how high it is and which way it is moving. A number slightly above the limit that stays flat or falls on repeat is usually of no importance. A number that is far above the limit, or doubles between tests, deserves a closer look with an examination and the right scan. That assessment very often finds something benign, such as a stone or an inflammation.",
+            "Third, do not buy supplements or herbs marketed as lowering tumour markers. Lowering the number changes nothing about its cause and may hide information your doctor needs. And if you smoke, stopping helps every part of your health and may bring your CEA back to its usual level within months.",
+            "Finally, keep all your reports in order with the date, the lab name and the unit, and bring them to your doctor. Many patients in the region move between labs and cities and lose older results, so the doctor has to start from scratch. One old report showing that the number has been mildly high and unchanged for years can save you expensive scans and weeks of worry."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "bad",
+            "title": "See a doctor promptly, without waiting for a repeat test, if you have",
+            "items": [
+              "Weight loss you cannot explain",
+              "Yellow eyes or skin, or very dark urine",
+              "Blood in your stool or a lasting change in bowel habit",
+              "Persistent bloating with feeling full quickly, in a woman",
+              "Vaginal bleeding after the menopause",
+              "A new lump in the breast, testicle or neck"
+            ]
+          }
+        }
+      ],
+      "tie": "If you are following a tumour marker after treatment, save every result in Sihtak with the date and the lab name, so you and your doctor can see the trend over months instead of judging a single sheet of paper.",
+      "faqs": [
+        {
+          "q": "Does a high tumour marker mean I have cancer?",
+          "a": "No. A raised tumour marker alone cannot diagnose cancer, and many benign conditions raise these markers, including smoking, periods, gallstones and hepatitis. A diagnosis needs symptoms, imaging and usually a biopsy."
+        },
+        {
+          "q": "Should I have a tumour marker test every year for peace of mind?",
+          "a": "It is not recommended for a healthy person with no symptoms. Large trials such as UKCTOCS did not show that screening with CA-125 reduces deaths, and false positives lead to unnecessary tests and procedures. Proper early detection uses specific tests such as mammograms and bowel screening according to your age."
+        },
+        {
+          "q": "What is a normal CA-125 level?",
+          "a": "The common limit in most labs is below 35 U/mL. It can be higher in a healthy woman during her period, in pregnancy or with endometriosis, so the number is read alongside age, symptoms and an ultrasound."
+        },
+        {
+          "q": "Does smoking raise CEA?",
+          "a": "Yes. Smoking is one of the most common reasons for a raised CEA in healthy people, and some labs set a higher limit of about 5 ng/mL for smokers. Heavy shisha smoking raises it too, as a 2008 study showed."
+        },
+        {
+          "q": "Do I need to fast before a tumour marker test?",
+          "a": "Most tumour markers do not need fasting. If other tests such as glucose or cholesterol are ordered at the same time, the lab may ask you to fast. Women are better off having CA-125 drawn outside their period."
+        },
+        {
+          "q": "Why did my result differ between two labs?",
+          "a": "Analysers and reagents differ, so two labs can report different numbers for the same sample. That is why follow-up should happen at the same lab, with each number compared to the limit printed on its own report."
+        },
+        {
+          "q": "Can a tumour marker be normal even if there is cancer?",
+          "a": "Yes. Many early cancers do not raise these markers, and some people cannot make CA 19-9 at all for inherited reasons. So never ignore a worrying symptom because a marker came back normal."
+        }
+      ]
+    }
+  }
+}

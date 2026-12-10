@@ -1188,5 +1188,173 @@
   "slug": "psa-test-prostate",
   "en": "PSA test: what a high result means for your prostate",
   "angle": "Men's health is a gap on the site. Explain PSA plainly, what raises it other than cancer (enlarged prostate, infection, recent ejaculation, cycling, catheter), age-related ranges as a table with source, free vs total PSA. The honest debate about screening: shared decision from about 50, earlier with family history. What happens after a raised result (repeat, MRI, biopsy) as a timeline. Symptoms of an enlarged prostate. Range-scale."
+ },
+ {
+  "b": 21,
+  "cat": "lab-tests",
+  "slug": "hba1c-test-explained",
+  "en": "HbA1c test (تحليل السكر التراكمي): normal range table and what your number means",
+  "angle": "Arabic queries: تحليل السكر التراكمي, معدل السكر التراكمي الطبيعي, جدول السكر التراكمي, السكر التراكمي 6.5. Our A1c converter already ranks, so this is the missing explainer. Give a table mapping HbA1c % to mmol/mol to estimated average glucose (mg/dL and mmol/L), a range-scale with normal/prediabetes/diabetes zones, what falsely raises or lowers it (anaemia, thalassaemia trait, G6PD, pregnancy, recent transfusion, which are common in the region), how often to repeat it, and Ramadan timing. Competing Arabic pages stop at the three cut-offs and ignore haemoglobin variants."
+ },
+ {
+  "b": 21,
+  "cat": "lab-tests",
+  "slug": "fasting-glucose-ogtt-test",
+  "en": "Fasting, random and 2-hour sugar tests: normal values and how to prepare",
+  "angle": "Arabic queries: تحليل السكر الصائم, السكر الفاطر, منحنى السكر, السكر بعد الأكل بساعتين, معدل السكر الطبيعي. Cover fasting, random, post-prandial and the 75 g OGTT, with values in both mg/dL and mmol/L (Gulf labs use mmol/L, Levant/Egypt mg/dL). Preparation (how many hours fasting, water allowed, not dieting before an OGTT), home glucometer vs lab, and why one high reading is not a diagnosis. Competitors give numbers but not preparation mistakes that cause false results."
+ },
+ {
+  "b": 21,
+  "cat": "lab-tests",
+  "slug": "insulin-resistance-homa-ir",
+  "en": "Insulin resistance test (HOMA-IR): fasting insulin, what is normal, what helps",
+  "angle": "Arabic queries: تحليل مقاومة الإنسولين, تحليل الأنسولين الصائم, HOMA-IR الطبيعي, علاج مقاومة الانسولين. Very searched in the Gulf and by women with PCOS. Explain the HOMA-IR formula with a worked example, honest note that cut-offs vary by population and lab and there is no single agreed number, signs (acanthosis nigricans, waist), PCOS link, and evidence-based fixes (weight, exercise, sleep). Debunk supplements sold for it. Competitors present a single cut-off as fact."
+ },
+ {
+  "b": 21,
+  "cat": "lab-tests",
+  "slug": "platelet-count-explained",
+  "en": "Platelet count (PLT): low and high platelets, causes and when to worry",
+  "angle": "Arabic queries: تحليل الصفائح الدموية, نقص الصفائح الدموية, ارتفاع الصفائح, الصفائح الدموية الطبيعي. Range-scale for PLT, causes of low (dengue in the Gulf/Yemen/Sudan, viral infections, medicines, pseudothrombocytopenia from EDTA clumping, a common lab artefact) and high (iron deficiency, inflammation). Clear red-flag callout: bleeding gums, petechiae, dengue warning signs. Debunk papaya leaf as a cure."
+ },
+ {
+  "b": 21,
+  "cat": "lab-tests",
+  "slug": "white-blood-cells-wbc-test",
+  "en": "White blood cells (WBC) test: high and low counts and the differential explained",
+  "angle": "Arabic queries: كريات الدم البيضاء, ارتفاع كريات الدم البيضاء, نقص كريات الدم البيضاء, تحليل WBC, الخلايا اللمفاوية, العدلات. Table of the differential (neutrophils, lymphocytes, monocytes, eosinophils, basophils) with what each high/low usually means, benign ethnic neutropenia (common in people of Middle Eastern and African ancestry, a frequent cause of needless anxiety), parasites raising eosinophils, steroids raising WBC. Competitors scare readers with leukaemia; be calm and precise about when it is urgent."
+ },
+ {
+  "b": 21,
+  "cat": "lab-tests",
+  "slug": "d-dimer-test",
+  "en": "D-dimer test: what a high result means and why it is often not a clot",
+  "angle": "Arabic queries: تحليل D-dimer, ارتفاع دي دايمر, تحليل تجلط الدم, دي دايمر الطبيعي. Explain it rules OUT clots rather than ruling them in, age-adjusted cut-off, why it is high in pregnancy, after surgery, infection, COVID, older age. Red-flag callout for DVT and pulmonary embolism symptoms (go to emergency). Note the long-haul travel and post-partum risk. Competitors imply a high D-dimer means a clot."
+ },
+ {
+  "b": 21,
+  "cat": "lab-tests",
+  "slug": "electrolytes-sodium-potassium",
+  "en": "Electrolytes test: sodium, potassium and chloride, low and high levels explained",
+  "angle": "Arabic queries: تحليل الأملاح في الدم, نقص البوتاسيوم, ارتفاع البوتاسيوم, نقص الصوديوم, تحليل الصوديوم والبوتاسيوم. Range-scales for Na and K, causes common in the region (heat and sweating, diarrhoea in children, diuretics and blood pressure pills, kidney disease, haemolysed sample giving falsely high potassium, a very common artefact), symptoms, when it is an emergency. Ramadan and heat angle. Competitors ignore the haemolysis artefact."
+ },
+ {
+  "b": 21,
+  "cat": "lab-tests",
+  "slug": "calcium-and-pth-test",
+  "en": "Calcium and PTH blood tests: low and high calcium, parathyroid and vitamin D",
+  "angle": "Arabic queries: تحليل الكالسيوم, نقص الكالسيوم في الدم, ارتفاع الكالسيوم, تحليل الغدة الجار درقية PTH. Explain corrected calcium vs ionised calcium (albumin), the vitamin D to PTH to calcium chain (vitamin D deficiency is extremely common in the Gulf despite sunshine), primary hyperparathyroidism, symptoms, and why calcium supplements are not always the answer. Table of patterns (Ca, PTH, vitamin D) and what each pattern usually suggests."
+ },
+ {
+  "b": 21,
+  "cat": "lab-tests",
+  "slug": "aso-titer-test",
+  "en": "ASO titre test: what a high antistreptolysin O means and when it matters",
+  "angle": "Arabic queries: تحليل ASO, ارتفاع ASO, تحليل الحمى الروماتيزمية, ASO الطبيعي للأطفال. Hugely over-ordered in Arab clinics and a big source of needless monthly penicillin injections. Explain what it measures (past strep exposure, not current infection), normal values vary with age, the Jones criteria for rheumatic fever in plain words, when long-term penicillin really is indicated, and that a high ASO with joint pain alone is not rheumatic fever. Rheumatic heart disease is still present in parts of the region, so be balanced."
+ },
+ {
+  "b": 21,
+  "cat": "lab-tests",
+  "slug": "tumor-markers-cea-ca125",
+  "en": "Tumour markers (CEA, CA-125, CA 19-9, AFP): what a raised level really means",
+  "angle": "Arabic queries: دلالات الأورام, تحليل دلالات الأورام, ارتفاع CA125, تحليل CEA, ارتفاع دلالات الأورام هل يعني سرطان. People order these privately as a cancer screen. Explain clearly they are NOT screening tests, list benign causes of each (endometriosis, fibroids, periods and pregnancy for CA-125; smoking and liver disease for CEA; hepatitis for AFP; gallstones for CA 19-9), table per marker. Calm, accurate, where they are genuinely used (monitoring known cancer). PSA has its own article: link it."
+ },
+ {
+  "b": 21,
+  "cat": "lab-tests",
+  "slug": "testosterone-test-men",
+  "en": "Testosterone test for men: normal levels by age, low T symptoms and real causes",
+  "angle": "Arabic queries: تحليل هرمون الذكورة, تحليل التستوستيرون, نقص هرمون التستوستيرون, التستوستيرون الطبيعي للرجال. Morning sample, repeat before concluding, total vs free, obesity and sleep apnoea and diabetes as common reversible causes, risks of injecting gym steroids and unprescribed testosterone (common in the Gulf and Egypt, causes infertility). Link semen-analysis-explained. Competitors push supplements."
+ },
+ {
+  "b": 21,
+  "cat": "womens-health",
+  "slug": "fsh-lh-estradiol-tests",
+  "en": "FSH, LH and estradiol tests: day 3 hormones, normal values and what they mean",
+  "angle": "Arabic queries: تحليل هرمونات الخصوبة, تحليل FSH و LH, تحليل الهرمونات في اليوم الثالث من الدورة, نسبة LH إلى FSH, تحليل الاستروجين E2. Explain why day 2 to 3 of the cycle, the LH:FSH ratio and PCOS (and that the ratio is no longer a diagnostic criterion), high FSH and ovarian reserve (link AMH article), menopause, men's FSH. Table by cycle phase. Competitors list numbers without cycle-phase context, which is why readers panic."
+ },
+ {
+  "b": 21,
+  "cat": "womens-health",
+  "slug": "progesterone-test",
+  "en": "Progesterone test: day 21 ovulation check and progesterone in early pregnancy",
+  "angle": "Arabic queries: تحليل البروجسترون, تحليل هرمون الحمل البروجسترون, نقص البروجسترون في الحمل, تحليل اليوم 21. Explain the mid-luteal test (day 21 is only right for a 28-day cycle, how to time it for longer cycles), what level suggests ovulation, progesterone in early pregnancy and the evidence on progesterone support for threatened miscarriage (cite trials honestly). Link hcg-pregnancy-blood-test, which is our second best page."
+ },
+ {
+  "b": 21,
+  "cat": "womens-health",
+  "slug": "early-pregnancy-symptoms",
+  "en": "Early pregnancy symptoms: the first signs week by week, and when to test",
+  "angle": "Arabic queries: أعراض الحمل المبكرة, أعراض الحمل في الأسبوع الأول, علامات الحمل قبل الدورة, متى يظهر الحمل في التحليل. Timeline visual from ovulation to missed period, which symptoms are real vs PMS overlap, implantation bleeding, when a home test and a blood hCG become reliable (link hCG article), first steps (folic acid, stop risky medicines only after talking to a doctor, avoid self-medication common in pharmacies). Competitors list 20 vague symptoms; be honest that none are reliable before a test."
+ },
+ {
+  "b": 21,
+  "cat": "womens-health",
+  "slug": "bleeding-early-pregnancy",
+  "en": "Bleeding in early pregnancy: causes, miscarriage signs and when to go to hospital",
+  "angle": "Arabic queries: نزول دم في بداية الحمل, نزيف الشهر الأول من الحمل, علامات الإجهاض, الحمل خارج الرحم أعراض. Implantation bleeding, threatened miscarriage, ectopic pregnancy (red-flag callout, emergency), molar pregnancy, Rh negative mothers need anti-D (link blood group article). Serial hCG and ultrasound. Gentle tone for loss. Bed rest evidence. Competitors under-emphasise ectopic warning signs."
+ },
+ {
+  "b": 21,
+  "cat": "womens-health",
+  "slug": "ovulation-fertile-days",
+  "en": "Ovulation and fertile days: how to calculate them and signs you are ovulating",
+  "angle": "Arabic queries: حساب أيام التبويض, أعراض التبويض, متى يحدث التبويض, أيام الخصوبة, اختبار التبويض. Worked calculation for 28, 32 and irregular cycles, the 6-day fertile window, LH strips, cervical mucus, basal temperature, why apps and calendars fail with irregular cycles (PCOS), when to see a doctor (12 months, or 6 if over 35). Steps visual. Competitors use only 28-day examples."
+ },
+ {
+  "b": 21,
+  "cat": "womens-health",
+  "slug": "blood-group-rh-negative-pregnancy",
+  "en": "Blood group and Rh negative in pregnancy: anti-D injection explained",
+  "angle": "Arabic queries: فصيلة الدم سالب والحمل, حقنة anti D, اختلاف فصيلة الدم بين الزوجين, عامل الريسوس, فصيلة الدم O سالب. Explain ABO and Rh, when Rh incompatibility matters (only Rh-negative mother with Rh-positive baby), when anti-D is given (28 weeks, after delivery, after bleeding or miscarriage), indirect Coombs test, and debunk the myth that couples with different blood groups cannot marry or have children. Table of parent combinations."
+ },
+ {
+  "b": 21,
+  "cat": "medicines",
+  "slug": "iron-supplements-how-to-take",
+  "en": "Iron tablets: how to take them, side effects and how long until levels rise",
+  "angle": "Arabic queries: حبوب الحديد, أفضل وقت لأخذ حبوب الحديد, أعراض جانبية لحبوب الحديد, الحديد مع الشاي, متى يرتفع الهيموجلوبين بعد الحديد. Alternate-day dosing evidence, tea and coffee (Arabic tea culture), vitamin C, constipation and black stools, child poisoning risk (keep away from children), timeline to recheck ferritin. Never give a dose. Link ferritin and iron-rich foods articles, both of which rank."
+ },
+ {
+  "b": 21,
+  "cat": "medicines",
+  "slug": "semaglutide-ozempic-mounjaro",
+  "en": "Weight-loss injections (semaglutide, tirzepatide): how they work, side effects and fakes",
+  "angle": "Arabic queries: إبر التنحيف, إبرة أوزمبيك, مونجارو للتنحيف, ساكسندا, أضرار إبر التنحيف, إبر التنحيف المقلدة. Huge Gulf and Egypt interest. Use generic names first (semaglutide, tirzepatide, liraglutide) and mention brand names only as how people search. Evidence on weight loss from the major trials, side effects (nausea, gallstones, pancreatitis, muscle loss), weight regain after stopping, counterfeit pens sold online (cite regulator warnings), who should not use them, not for cosmetic use without a doctor. No dosing."
+ },
+ {
+  "b": 21,
+  "cat": "medicines",
+  "slug": "omeprazole-ppi-guide",
+  "en": "Omeprazole and stomach-protection pills (PPIs): when they help and long-term risks",
+  "angle": "Arabic queries: أوميبرازول, دواء حماية المعدة, أضرار أوميبرازول على المدى الطويل, متى يؤخذ أوميبرازول, مضاد الحموضة. Extremely over-used in the region, often bought over the counter. When to take relative to food, rebound acid on stopping and how doctors taper, long-term associations (B12, magnesium, fractures, infections) told honestly with the strength of evidence, interactions (clopidogrel). Link gerd-acid-reflux and h-pylori articles."
+ },
+ {
+  "b": 21,
+  "cat": "medicines",
+  "slug": "steroids-prednisolone-dexamethasone",
+  "en": "Steroid tablets and injections (prednisolone, dexamethasone): uses and dangers of misuse",
+  "angle": "Arabic queries: الكورتيزون, حقنة الديكساميثازون, أضرار الكورتيزون, بريدنيزولون, إبرة الكورتيزون للبرد. Dexamethasone injections are given for colds and fatigue in many Arab clinics and pharmacies, and hidden steroids appear in herbal and weight-gain products. Explain legitimate uses, short vs long courses, never stopping a long course suddenly (adrenal crisis), sugar spikes in diabetics, infections, osteoporosis, and the weight-gain pill problem (cite regional reports). No dosing."
+ },
+ {
+  "b": 21,
+  "cat": "medicines",
+  "slug": "augmentin-amoxicillin-guide",
+  "en": "Amoxicillin and Augmentin (co-amoxiclav): what they treat, side effects and allergy",
+  "angle": "Arabic queries: أوجمنتين, أموكسيسيلين, دواعي استعمال أوجمنتين, هل الأوجمنتين مضاد حيوي قوي, حساسية البنسلين. The most bought antibiotics in the region, often without prescription. What they actually treat, why they do nothing for colds, diarrhoea and thrush side effects, true vs mislabelled penicillin allergy, finishing vs the evidence on shorter courses (cite honestly), effect on the contraceptive pill (largely a myth for non-enzyme-inducing antibiotics). Link antibiotics-when-you-need-them and antibiotic-resistance-arab-world. No dosing."
+ },
+ {
+  "b": 21,
+  "cat": "medicines",
+  "slug": "antihistamines-allergy-medicines",
+  "en": "Allergy medicines (antihistamines): which ones cause drowsiness and which are safer",
+  "angle": "Arabic queries: دواء الحساسية, حبوب الحساسية التي لا تسبب النعاس, لوراتادين, سيتريزين, دواء الحساسية للأطفال, حساسية الربيع والغبار. Dust storms and pollen in the region. First vs second generation, driving and exam risks, children (old sedating syrups), pregnancy, nasal steroid sprays as often more effective for rhinitis, when allergy is an emergency (anaphylaxis callout). Table comparing common antihistamines by drowsiness. No dosing."
+ },
+ {
+  "b": 21,
+  "cat": "child-health",
+  "slug": "children-cough-cold-medicines",
+  "en": "Cough and cold medicines for children: what is safe and what to avoid",
+  "angle": "Arabic queries: دواء كحة للأطفال, شراب الكحة للرضع, علاج الزكام عند الأطفال, دواء البرد للأطفال تحت سنتين. Regulators advise against OTC cough and cold medicines under 2 (and restrict under 6 in many countries); cite FDA/MHRA. Honey for over 1 year (evidence), saline, fluids, what does not work, codeine danger in children, combination products doubling paracetamol (link paracetamol-safe-use, our best page), red-flag callout for breathing difficulty, dehydration and fever in infants under 3 months."
  }
 ]

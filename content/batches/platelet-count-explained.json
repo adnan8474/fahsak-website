@@ -1,0 +1,292 @@
+{
+  "slug": "platelet-count-explained",
+  "category": "lab-tests",
+  "chip_ar": "فهم التحاليل",
+  "chip_en": "Understanding Lab Tests",
+  "date_iso": "2026-11-23",
+  "sources": [
+    {"label": "MedlinePlus: Platelet Tests, US National Library of Medicine", "url": "https://medlineplus.gov/lab-tests/platelet-tests/"},
+    {"label": "Lutfi MF, Hassan AA, Adam I et al: Reference Intervals of Hematological Parameters Among Healthy Adults in Northern Sudan: A Community-Based Cross-Sectional Study, Journal of clinical laboratory analysis, 2025", "url": "https://pubmed.ncbi.nlm.nih.gov/40420321/"},
+    {"label": "Badreddine S, Al-Dhaheri F, Al-Dabbagh A et al: Dengue fever. Clinical features of 567 consecutive patients admitted to a tertiary care center in Saudi Arabia, Saudi medical journal, 2017", "url": "https://pubmed.ncbi.nlm.nih.gov/28917067/"},
+    {"label": "Rajapakse S, de Silva NL, Weeratunga P et al: Carica papaya extract in dengue: a systematic review and meta-analysis, BMC complementary and alternative medicine, 2019", "url": "https://pubmed.ncbi.nlm.nih.gov/31601215/"},
+    {"label": "Berkman N, Michaeli Y, Or R et al: EDTA-dependent pseudothrombocytopenia: a clinical study of 18 patients and a review of the literature, American journal of hematology, 1991", "url": "https://pubmed.ncbi.nlm.nih.gov/1899964/"},
+    {"label": "Holbro A, Volken T, Buser A et al: Iron deficiency and thrombocytosis, Vox sanguinis, 2017", "url": "https://pubmed.ncbi.nlm.nih.gov/27870058/"},
+    {"label": "World Health Organization: Dengue and severe dengue fact sheet", "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"}
+  ],
+  "content": {
+    "ar": {
+      "title": "الصفائح الدموية الطبيعي: جدول القيم وأسباب النقص والارتفاع",
+      "desc": "المعدل الطبيعي للصفائح الدموية PLT من 150 إلى 450 ألف، مع جدول يشرح معنى رقمك، وأسباب النقص والارتفاع، والنتيجة الكاذبة، ومتى يصبح النقص طارئا.",
+      "keywords": "تحليل الصفائح الدموية, الصفائح الدموية الطبيعي, نسبة الصفائح الدموية الطبيعية, نقص الصفائح الدموية, ارتفاع الصفائح الدموية, الصفيحات الدموية, PLT في تحليل الدم, نقص الصفائح مع حمى الضنك, ورق البابايا والصفائح, Platelet count",
+      "h1": "تحليل الصفائح الدموية (PLT): ما الرقم الطبيعي، ولماذا تنقص أو ترتفع، ومتى يجب أن تقلق؟",
+      "takeaways": [
+        "المعدل الطبيعي للصفائح الدموية عند البالغين من 150 إلى 450 ألف في الميكرولتر، أي 150 إلى 450 بوحدة 10⁹/L.",
+        "النقص الخفيف بين 100 و150 ألفا شائع وغالبا عابر، ويكفي فيه عادة إعادة التحليل مع مراجعة الطبيب.",
+        "قد يكون الرقم المنخفض كاذبا بسبب تكتل الصفائح داخل أنبوب EDTA، فلا تبدأ أي علاج قبل التأكد بإعادة التحليل.",
+        "في حمى الضنك تنخفض الصفائح بشكل متوقع، وأخطر مرحلة تأتي غالبا عند انخفاض الحرارة لا في ذروتها.",
+        "نزف لا يتوقف، أو بقع حمراء دقيقة تنتشر على الجلد، أو دم في البول أو البراز مع صفائح منخفضة، يعني التوجه إلى الطوارئ."
+      ],
+      "sections": [
+        {
+          "h2": "ما هو المعدل الطبيعي للصفائح الدموية؟",
+          "paras": [
+            "المعدل الطبيعي للصفائح الدموية (Platelets) عند معظم البالغين يقع بين 150 ألفا و450 ألفا في كل ميكرولتر من الدم. على ورقة التحليل ستجد هذا الرقم غالبا بجانب الاختصار PLT، وقد يُكتب بطريقة مختصرة مثل 250 مع وحدة 10³/µL أو 10⁹/L، وكلتاهما تعنيان الشيء نفسه. فإذا كان رقمك 250 فهذا يعني 250 ألف صفيحة في الميكرولتر، وهو رقم طبيعي تماما.",
+            "الصفائح الدموية خلايا صغيرة جدا بلا نواة، يصنعها نخاع العظم، وتعيش في الدم نحو أسبوع إلى عشرة أيام. وظيفتها الأساسية أن تسد أي جرح في جدار الوعاء الدموي بسرعة، فتتجمع في مكان النزف وتشكل سدادة أولى قبل أن تكتمل الجلطة. لذلك فإن نقصها الشديد يجعل النزف أسهل وأطول، وارتفاعها الشديد قد يرتبط أحيانا بميل إلى التجلط.",
+            "يأتي رقم الصفائح عادة ضمن تحليل صورة الدم الكاملة، أي CBC، مع الهيموغلوبين وكريات الدم البيضاء. والمهم أن تقرأ رقم الصفائح في سياق بقية الأرقام لا وحده. فنقص الصفائح مع هيموغلوبين وكريات بيضاء طبيعية له أسباب مختلفة تماما عن نقصها مع انخفاض الخلايا الأخرى، والطبيب يقرأ الصورة كاملة قبل أن يحكم.",
+            "تختلف الحدود قليلا من مختبر إلى آخر ومن بلد إلى آخر. ففي دراسة نشرت عام 2025 على 253 بالغا سليما في شمال السودان، تراوح المعدل الطبيعي للصفائح بين نحو 155 ألفا و454 ألفا، وكانت قيم النساء أعلى قليلا من قيم الرجال. لهذا اعتمد دائما المعدل المطبوع بجانب رقمك في ورقة مختبرك."
+          ],
+          "visual": {"type": "range-scale", "title": "أين يقع رقم صفائحك", "label": "PLT", "unit": "10⁹/L", "min": 0, "max": 600,
+            "zones": [{"to": 50, "tone": "bad", "label": "نقص شديد"}, {"to": 150, "tone": "warn", "label": "منخفض"}, {"to": 450, "tone": "good", "label": "طبيعي"}, {"to": 600, "tone": "warn", "label": "مرتفع"}],
+            "marker": {"value": 128, "label": "مثال: نقص خفيف"},
+            "source": "MedlinePlus: Platelet Tests", "source_url": "https://medlineplus.gov/lab-tests/platelet-tests/"}
+        },
+        {
+          "h2": "جدول نسبة الصفائح الدموية: ماذا يعني رقمك؟",
+          "paras": [
+            "أكثر سؤال يصلنا هو: رقمي أقل من الطبيعي قليلا، هل هذا خطير؟ الجواب في أغلب الأحيان لا. الخطر الحقيقي للنزف لا يرتبط بالخروج البسيط عن المعدل، بل بالانخفاض الكبير. فالإنسان الذي صفائحه 120 ألفا يعيش حياته عادة دون أن يلاحظ شيئا، بينما يبدأ خطر النزف بالارتفاع الواضح عندما تنزل الصفائح تحت 50 ألفا، ويصبح النزف التلقائي ممكنا تحت 20 ألفا تقريبا.",
+            "الجدول التالي يلخص كيف يفكر الأطباء عادة في كل شريحة من الأرقام. هو دليل عام لفهم ورقتك وليس تشخيصا، لأن الطبيب يأخذ في الحسبان الأعراض والأدوية وسرعة تغير الرقم بين تحليل وآخر. فرقم 90 ألفا ثابت منذ سنوات أقل إقلاقا من رقم 90 ألفا كان قبل أسبوع 250 ألفا.",
+            "انتبه أيضا إلى أن المختبرات الصغيرة قد تكتب الرقم بطرق مختلفة: بعضها يكتب 150000 كاملا، وبعضها يكتب 150 فقط مع الوحدة. قبل أن تقلق من رقم يبدو صغيرا جدا، تأكد من الوحدة المكتوبة بجانبه."
+          ],
+          "visual": {"type": "table", "title": "قراءة رقم الصفائح الدموية عند البالغين",
+            "head": ["الرقم (ألف في الميكرولتر)", "المعنى المعتاد", "الخطوة المناسبة"],
+            "rows": [
+              ["أعلى من 450", "ارتفاع، غالبا تفاعلي", "البحث عن السبب مثل نقص الحديد أو التهاب"],
+              ["150 إلى 450", "طبيعي", "لا شيء"],
+              ["100 إلى 149", "نقص خفيف", "إعادة التحليل ومراجعة الطبيب"],
+              ["50 إلى 99", "نقص متوسط", "مراجعة الطبيب خلال أيام قليلة"],
+              ["20 إلى 49", "نقص واضح، النزف أسهل مع الجروح", "مراجعة الطبيب في اليوم نفسه"],
+              ["أقل من 20", "خطر نزف تلقائي", "تقييم عاجل في المستشفى"]
+            ]}
+        },
+        {
+          "h2": "أسباب نقص الصفائح الدموية الأكثر شيوعا",
+          "paras": [
+            "نقص الصفائح الدموية (Thrombocytopenia) يحدث لأحد ثلاثة أسباب: نخاع العظم لا يصنع ما يكفي، أو الجسم يستهلك الصفائح أو يدمرها أسرع من المعتاد، أو الطحال المتضخم يحتجز عددا منها. وفي الحياة اليومية في بلادنا، أكثر ما نراه هو النقص العابر بعد العدوى الفيروسية مثل الإنفلونزا ونزلات المعدة الفيروسية، وهو نقص يعود عادة إلى الطبيعي خلال أسابيع قليلة دون علاج.",
+            "من الأسباب المهمة أيضا بعض الأدوية، مثل بعض المضادات الحيوية وأدوية الصرع ومدرات البول والهيبارين، إضافة إلى الإفراط في شرب الكحول. ومن الأسباب الغذائية نقص فيتامين B12 أو حمض الفوليك، وهو شائع عند من يتبعون نظاما غذائيا فقيرا باللحوم أو عند كبار السن. أما أمراض الكبد المزمنة، كالتهاب الكبد B وC، فتسبب نقص الصفائح لأن الطحال يتضخم ويحتجزها.",
+            "هناك سبب مناعي يسمى نقص الصفائح المناعي (ITP)، يهاجم فيه الجهاز المناعي صفائح الجسم نفسه. عند الأطفال يأتي غالبا بعد عدوى فيروسية ويشفى وحده في معظم الحالات، وعند البالغين قد يستمر ويحتاج إلى متابعة عند طبيب أمراض الدم. وفي الحمل يحدث انخفاض خفيف وطبيعي في آخر أشهره، لكن أي نقص في الحمل يحتاج إلى أن يراه الطبيب لاستبعاد أسباب أخرى.",
+            "وأخيرا، في مناطق الخليج واليمن والسودان، تبقى حمى الضنك والملاريا سببين لا يجوز نسيانهما عند كل من لديه حمى مع صفائح منخفضة. هذا ما سنفصله في قسم مستقل لأهميته."
+          ]
+        },
+        {
+          "h2": "هل يمكن أن يكون نقص الصفائح نتيجة كاذبة؟",
+          "paras": [
+            "نعم، وهذه من أكثر المعلومات التي تغيب عن الناس. يُسحب دم تحليل CBC في أنبوب ذي غطاء بنفسجي يحتوي مادة مانعة للتجلط اسمها EDTA. عند نسبة صغيرة من الناس، تجعل هذه المادة الصفائح تتكتل بعضها مع بعض داخل الأنبوب، فيعدها الجهاز الآلي كتلة واحدة أو لا يعدها أصلا، فيظهر رقم منخفض جدا رغم أن الصفائح في الجسم طبيعية تماما. يسمى ذلك نقص الصفائح الكاذب (Pseudothrombocytopenia).",
+            "وصفت دراسة نشرت في المجلة الأمريكية لأمراض الدم عام 1991 حالات 18 مريضا بهذه الظاهرة، ونبهت إلى أنها كثيرا ما تُشخص خطأ على أنها نقص حقيقي فتُعالج دون داع. ومن العلامات التي ذكرتها أن حجم الصفيحة الوسطي (MPV) يبقى طبيعيا في النقص الكاذب. كما يساعد على الشك غياب أي نزف أو كدمات رغم رقم يبدو خطيرا على الورق.",
+            "إذا جاءت نتيجتك منخفضة جدا وأنت بصحة جيدة ولا ترى أي نزف، فاطلب من الطبيب أو المختبر فحص لطاخة الدم تحت المجهر، أو إعادة السحب في أنبوب سيترات بغطاء أزرق. الخطوات أدناه هي ما يفعله المختبر الجيد عادة قبل أن يعتمد الرقم."
+          ],
+          "visual": {"type": "steps", "title": "كيف يتأكد المختبر من أن النقص حقيقي",
+            "items": [
+              "مراجعة الجهاز لعلامة تحذير تشير إلى تكتل الصفائح",
+              "فحص لطاخة الدم تحت المجهر للبحث عن كتل الصفائح",
+              "إعادة سحب الدم في أنبوب سيترات بغطاء أزرق بدل أنبوب EDTA",
+              "قياس العينة بسرعة بعد السحب لتقليل وقت التكتل",
+              "مقارنة النتيجة الجديدة بالأولى قبل أي قرار علاجي"
+            ]}
+        },
+        {
+          "h2": "نقص الصفائح مع حمى الضنك: ما الذي يجب أن تعرفه؟",
+          "paras": [
+            "حمى الضنك منتشرة في جدة وجازان ومكة، وفي اليمن والسودان، وتصل حالات منها إلى بلدان الخليج الأخرى. ومن أبرز علاماتها في التحليل نقص الصفائح مع نقص كريات الدم البيضاء. ففي دراسة أجريت في مستشفى بجدة على 567 مريضا بالضنك بين 2010 و2014، كان نقص الصفائح ونقص الكريات البيضاء من السمات المعتادة للمرض، وأصيب نحو 4.1 بالمئة من البالغين و7.1 بالمئة من الأطفال بالشكل النزفي، بينما تعافى 98 بالمئة من البالغين تماما.",
+            "النقطة التي يجهلها كثيرون أن أخطر مرحلة في الضنك تأتي غالبا عندما تبدأ الحرارة بالانخفاض، عادة بين اليوم الثالث والسابع. في هذه المرحلة قد تتسرب السوائل من الأوعية الدموية وتنخفض الصفائح إلى أدنى مستوياتها، فيظن المريض أنه تحسن بينما يحتاج إلى متابعة دقيقة. لذلك يطلب الأطباء تكرار تحليل الصفائح والهيماتوكريت يوميا أحيانا في هذه الأيام.",
+            "رقم الصفائح وحده لا يحدد خطورة الضنك. علامات الإنذار التي تذكرها منظمة الصحة العالمية مثل ألم البطن الشديد، والقيء المستمر، ونزف اللثة، والخمول الشديد أهم من الرقم. ولا تتناول الأسبرين أو الإيبوبروفين أو غيرهما من مضادات الالتهاب إذا كانت لديك حمى قد تكون ضنكا، لأنها تزيد خطر النزف. ولمزيد من التفاصيل اقرأ دليلنا عن حمى الضنك في الخليج."
+          ],
+          "visual": {"type": "stats", "title": "الضنك في مستشفى بجدة: 567 مريضا",
+            "items": [
+              {"value": "567", "label": "مريضا شملتهم الدراسة", "tone": "info"},
+              {"value": "4.1%", "label": "من البالغين أصيبوا بالشكل النزفي", "tone": "warn"},
+              {"value": "98%", "label": "من البالغين تعافوا تماما", "tone": "good"}
+            ],
+            "source": "Badreddine وآخرون، Saudi Medical Journal، 2017", "source_url": "https://pubmed.ncbi.nlm.nih.gov/28917067/"}
+        },
+        {
+          "h2": "هل ورق البابايا يرفع الصفائح الدموية فعلا؟",
+          "paras": [
+            "في كل موسم ضنك تنتشر في مجموعات الواتساب وصفة عصير ورق البابايا لرفع الصفائح، وتباع كبسولاته في الصيدليات ومحلات الأعشاب. السؤال المشروع: ماذا تقول الأبحاث؟ راجعت دراسة منهجية وتحليل تجميعي نشر عام 2019 تسع دراسات أجريت في الهند وباكستان وإندونيسيا وماليزيا، فوجدت أن معظمها أظهر ارتفاعا في رقم الصفائح عند من تناولوا خلاصة البابايا.",
+            "لكن الباحثين أنفسهم وصفوا جودة هذه الأدلة بأنها منخفضة، وقالوا إن الأدلة الحالية غير كافية للحكم على دور البابايا في علاج الضنك. فارتفاع رقم الصفائح على الورق لا يعني بالضرورة أن المريض أصبح أكثر أمانا، إذ لم تثبت الدراسات أن البابايا تمنع تسرب السوائل أو المضاعفات الخطيرة أو الوفاة، وهي الأمور التي تهم فعلا. والصفائح في الضنك ترتفع وحدها عادة مع التعافي، مما يصعب الحكم على أثر أي علاج.",
+            "الخلاصة الصادقة: ورق البابايا ليس علاجا مثبتا للضنك، وليس بديلا عن المتابعة الطبية والسوائل. الخطر الحقيقي ليس في العصير نفسه، بل في أن يطمئن المريض أو أهله إليه فيتأخرون في الذهاب إلى المستشفى عند ظهور علامات الإنذار. وإذا أردت تجربته فأخبر طبيبك، ولا تؤخر بسببه أي فحص أو مراجعة."
+          ]
+        },
+        {
+          "h2": "أسباب ارتفاع الصفائح الدموية",
+          "paras": [
+            "ارتفاع الصفائح الدموية (Thrombocytosis) فوق 450 ألفا يكون في معظم الحالات تفاعليا، أي أن نخاع العظم يصنع صفائح أكثر استجابة لحالة أخرى في الجسم. وأشهر هذه الحالات في منطقتنا نقص الحديد، خاصة عند النساء في سن الإنجاب وعند الأطفال. لكن هذه العلاقة تظهر غالبا مع فقر الدم الواضح لا مع النقص الخفيف، فدراسة سويسرية نشرت عام 2017 على أكثر من 22 ألف متبرع بالدم أصحاء لم تجد علاقة تذكر بين انخفاض الفيريتين البسيط ورقم الصفائح. وعندما يكون نقص الحديد هو السبب، يتحسن الرقم غالبا بعد تعويضه.",
+            "لذلك إذا وجدت صفائحك مرتفعة مع هيموغلوبين منخفض أو حجم كريات حمراء صغير (MCV منخفض)، فمن المنطقي أن يطلب الطبيب تحليل الفيريتين لقياس مخزون الحديد. ومن الأسباب التفاعلية الأخرى الالتهابات والعدوى، حيث ترتفع معها غالبا مؤشرات مثل CRP، إضافة إلى أمراض المفاصل الالتهابية، والنزف الحديث، والجراحة، وبعد استئصال الطحال.",
+            "نادرا ما يكون الارتفاع ناتجا عن مرض في نخاع العظم نفسه، مثل كثرة الصفيحات الأساسية (Essential thrombocythaemia). ويشك الطبيب في ذلك عندما يكون الارتفاع كبيرا ومستمرا لأشهر دون سبب تفاعلي واضح، فيحول المريض إلى طبيب أمراض الدم. أما ارتفاع خفيف عابر مع نزلة برد أو بعد إصابة، فلا يستدعي القلق ويكفي فيه عادة إعادة التحليل بعد زوال السبب."
+          ]
+        },
+        {
+          "h2": "متى يكون نقص الصفائح حالة طارئة؟",
+          "paras": [
+            "معظم حالات نقص الصفائح لا تحتاج إلى طوارئ، لكن بعض العلامات لا تحتمل الانتظار. أهمها ظهور بقع حمراء أو بنفسجية دقيقة بحجم رأس الدبوس على الجلد لا تختفي عند الضغط عليها، وتسمى النمشات (Petechiae)، أو كدمات كبيرة تظهر دون صدمة. هذه علامات على أن الصفائح منخفضة بما يكفي لتسبب نزفا تحت الجلد.",
+            "ويزداد الأمر إلحاحا إذا ترافق نقص الصفائح مع حمى، أو صداع شديد مفاجئ، أو اضطراب في الوعي، أو اصفرار في الجلد والعينين. فهذه قد تشير إلى حالات أخطر تحتاج إلى تقييم في اليوم نفسه. وفي حالة الحمى المشتبه بأنها ضنك، فإن علامات الإنذار في القائمة أدناه تعني الذهاب إلى المستشفى فورا حتى لو بدت الحرارة في انخفاض.",
+            "إذا كنت تتناول مميعات الدم مثل الوارفارين أو الأسبرين اليومي، وظهرت لديك صفائح منخفضة، فلا توقف الدواء من نفسك، بل اتصل بطبيبك فورا ليقرر ما يلزم، لأن الجمع بين المميع ونقص الصفائح يزيد خطر النزف."
+          ],
+          "visual": {"type": "callout", "tone": "bad", "title": "اذهب إلى الطوارئ فورا إذا ظهر مع نقص الصفائح",
+            "items": [
+              "نزف من الأنف أو اللثة لا يتوقف بعد 10 دقائق من الضغط",
+              "بقع حمراء دقيقة تنتشر على الجلد أو كدمات كبيرة دون سبب",
+              "دم في البول، أو براز أسود، أو قيء فيه دم",
+              "صداع شديد مفاجئ أو اضطراب في الوعي",
+              "مع حمى محتملة للضنك: ألم بطن شديد، أو قيء مستمر، أو خمول شديد، أو برودة الأطراف",
+              "نزف دورة شهرية غزير غير معتاد يملأ فوطة كل ساعة"
+            ]}
+        },
+        {
+          "h2": "كيف تستعد للتحليل وتعيده بطريقة صحيحة؟",
+          "paras": [
+            "تحليل الصفائح لا يحتاج إلى صيام، ويمكن إجراؤه في أي وقت من اليوم. لكن لكي تكون النتيجة موثوقة، أخبر المختبر بالأدوية التي تتناولها، بما فيها الأعشاب والمكملات، وأخبره إذا سبق أن قيل لك إن صفائحك تتكتل. وإذا كنت قد أصبت بعدوى فيروسية حديثا، فقد يطلب الطبيب إعادة التحليل بعد أسبوعين إلى أربعة أسابيع ليرى هل عاد الرقم وحده إلى الطبيعي.",
+            "حاول أن تعيد التحليل في المختبر نفسه كلما أمكن، لأن الأجهزة والمعدلات المرجعية تختلف قليلا من مختبر إلى آخر. وإذا كان المختبر صغيرا وغير معتمد، وجاءت النتيجة غريبة لا تتفق مع حالتك، فلا بأس أن تطلب إعادتها في مختبر أكبر قبل أي قرار. وراجع مع طبيبك بقية أرقام صورة الدم، لأن نقص الصفائح المعزول يختلف عن نقص الخلايا كلها.",
+            "احتفظ بنسخ من تحاليلك السابقة مع تواريخها. فالطبيب يستفيد كثيرا من معرفة هل الرقم ثابت منذ سنوات أم انخفض فجأة، وهذه المعلومة وحدها قد توفر عليك تحاليل كثيرة ومخاوف لا داعي لها."
+          ]
+        }
+      ],
+      "tie": "مع تطبيق صحتك يمكنك تصوير ورقة تحليل صورة الدم ليحفظ ماسح المختبر رقم الصفائح مع تاريخه، ويعرض لك تغيره بين التحاليل، واسأل المساعد الذكي عن معنى ما في ورقتك قبل موعدك. يبقى ذلك أداة مساعدة، وأي نزف لا يتوقف أو بقع منتشرة على الجلد يعني التوجه إلى الطوارئ لا إلى التطبيق.",
+      "faqs": [
+        {"q": "كم المعدل الطبيعي للصفائح الدموية؟", "a": "المعدل الطبيعي عند معظم البالغين من 150 ألفا إلى 450 ألفا في الميكرولتر، ويكتب غالبا 150 إلى 450 مع وحدة 10⁹/L. تختلف الحدود قليلا بين المختبرات، فاعتمد المعدل المطبوع في ورقتك."},
+        {"q": "هل نقص الصفائح الدموية خطير؟", "a": "النقص الخفيف بين 100 و150 ألفا غالبا غير خطير وعابر، ويكفي فيه إعادة التحليل ومراجعة الطبيب. يرتفع خطر النزف بوضوح تحت 50 ألفا، ويصبح النزف التلقائي ممكنا تحت 20 ألفا تقريبا."},
+        {"q": "لماذا جاء تحليل الصفائح منخفضا وأنا لا أشكو من شيء؟", "a": "قد يكون السبب تكتل الصفائح داخل أنبوب EDTA، فيعطي الجهاز رقما منخفضا كاذبا. اطلب فحص لطاخة الدم تحت المجهر أو إعادة السحب في أنبوب سيترات قبل أي علاج."},
+        {"q": "هل ورق البابايا يرفع الصفائح في حمى الضنك؟", "a": "بعض الدراسات أظهرت ارتفاعا في رقم الصفائح، لكن تحليلا تجميعيا عام 2019 وصف الأدلة بأنها منخفضة الجودة وغير كافية. لم يثبت أن البابايا تمنع مضاعفات الضنك، فلا تجعلها سببا لتأخير الذهاب إلى المستشفى."},
+        {"q": "ما سبب ارتفاع الصفائح الدموية؟", "a": "أغلب الارتفاعات تفاعلية، وأشهر أسبابها نقص الحديد والالتهابات والعدوى والنزف الحديث. نادرا ما يكون السبب مرضا في نخاع العظم، ويشك فيه الطبيب عندما يكون الارتفاع كبيرا ومستمرا دون سبب واضح."},
+        {"q": "هل يحتاج تحليل الصفائح الدموية إلى صيام؟", "a": "لا، يمكن إجراؤه في أي وقت دون صيام. أخبر المختبر بأدويتك ومكملاتك، وإذا طلب معه تحليل يحتاج صياما فاتبع تعليمات ذلك التحليل."},
+        {"q": "كم تحتاج الصفائح لتعود إلى الطبيعي بعد عدوى فيروسية؟", "a": "تعود غالبا خلال أسبوعين إلى أربعة أسابيع بعد زوال العدوى. إذا بقي الرقم منخفضا بعد ذلك، أو ظهر نزف أو كدمات، فراجع الطبيب لاستكمال الفحوص."}
+      ]
+    },
+    "en": {
+      "title": "Platelet Count Normal Range: Table, Low and High Causes",
+      "desc": "A normal platelet count is 150 to 450 x10⁹/L. See what your number means, why it drops or rises, the common false low result, and when low platelets are urgent.",
+      "keywords": "platelet count normal range, low platelet count, high platelet count, PLT blood test, thrombocytopenia causes, thrombocytosis, pseudothrombocytopenia EDTA, dengue low platelets, papaya leaf platelets",
+      "h1": "Platelet count (PLT): what is normal, why it goes low or high, and when to worry",
+      "takeaways": [
+        "A normal adult platelet count is 150,000 to 450,000 per microlitre, written as 150 to 450 x10⁹/L.",
+        "A mild drop between 100 and 150 is common and usually temporary, and a repeat test with your doctor is often all it needs.",
+        "A very low result can be false, caused by platelets clumping in the EDTA tube, so confirm it before any treatment.",
+        "In dengue, platelets fall as expected, and the riskiest phase usually comes as the fever settles, not at its peak.",
+        "Bleeding that will not stop, a spreading pinpoint rash, or blood in urine or stool with low platelets means going to the emergency department."
+      ],
+      "sections": [
+        {
+          "h2": "What is a normal platelet count?",
+          "paras": [
+            "A normal platelet count for most adults is between 150,000 and 450,000 platelets per microlitre of blood. On your lab report it usually appears next to the abbreviation PLT, often shortened to a number like 250 with the unit 10³/µL or 10⁹/L, and both units mean the same thing. So a result of 250 means 250,000 platelets per microlitre, which is a perfectly normal count.",
+            "Platelets are tiny cell fragments with no nucleus, made in the bone marrow, and they live in the blood for about seven to ten days. Their job is to plug any break in a blood vessel wall quickly, gathering at the site of bleeding to form a first seal before the full clot forms. That is why a very low count makes bleeding easier and longer, and why a very high count is sometimes linked with a tendency to clot.",
+            "The platelet count normally comes as part of a complete blood count, or CBC, alongside haemoglobin and white cells. It matters that you read the platelet number in the context of the rest of the report rather than on its own. Low platelets with normal haemoglobin and white cells point to quite different causes than low platelets with every cell line down, and your doctor reads the whole picture before drawing a conclusion.",
+            "The limits vary slightly between laboratories and countries. A 2025 study of 253 healthy adults in Northern Sudan found a normal platelet range of roughly 155 to 454 x10⁹/L, with women running slightly higher than men. That is why you should always use the reference range printed next to your own result."
+          ],
+          "visual": {"type": "range-scale", "title": "Where your platelet count sits", "label": "PLT", "unit": "10⁹/L", "min": 0, "max": 600,
+            "zones": [{"to": 50, "tone": "bad", "label": "Very low"}, {"to": 150, "tone": "warn", "label": "Low"}, {"to": 450, "tone": "good", "label": "Normal"}, {"to": 600, "tone": "warn", "label": "High"}],
+            "marker": {"value": 128, "label": "Example: mildly low"},
+            "source": "MedlinePlus: Platelet Tests", "source_url": "https://medlineplus.gov/lab-tests/platelet-tests/"}
+        },
+        {
+          "h2": "Platelet count chart: what does your number mean?",
+          "paras": [
+            "The question we hear most is: my number is slightly below normal, is that dangerous? In most cases the answer is no. The real bleeding risk is not tied to a small step outside the range but to a large fall. Someone with a count of 120 usually lives normally without noticing anything, while bleeding risk rises clearly below about 50, and spontaneous bleeding becomes possible below roughly 20.",
+            "The table below summarises how doctors usually think about each band of results. It is a general guide to understanding your report, not a diagnosis, because your doctor also weighs your symptoms, your medicines, and how fast the number is changing between tests. A count of 90 that has been stable for years is far less worrying than a count of 90 that was 250 a week ago.",
+            "Be aware too that smaller labs write the number in different ways. Some print 150000 in full, others print just 150 with the unit. Before you worry about a number that looks alarmingly small or large, check the unit written beside it."
+          ],
+          "visual": {"type": "table", "title": "Reading an adult platelet count",
+            "head": ["Count (x10⁹/L)", "Usual meaning", "Sensible next step"],
+            "rows": [
+              ["Above 450", "High, usually reactive", "Look for a cause such as iron deficiency or inflammation"],
+              ["150 to 450", "Normal", "Nothing needed"],
+              ["100 to 149", "Mildly low", "Repeat the test and see your doctor"],
+              ["50 to 99", "Moderately low", "See a doctor within a few days"],
+              ["20 to 49", "Clearly low, bleeds more after injury", "See a doctor the same day"],
+              ["Below 20", "Risk of spontaneous bleeding", "Urgent hospital assessment"]
+            ]}
+        },
+        {
+          "h2": "What causes a low platelet count?",
+          "paras": [
+            "A low platelet count, called thrombocytopenia, happens for one of three reasons: the bone marrow does not make enough, the body uses up or destroys platelets faster than usual, or an enlarged spleen holds on to too many of them. In everyday practice across the region, the most common picture is a temporary dip after a viral infection such as flu or a stomach bug, which usually recovers on its own within a few weeks.",
+            "Some medicines can lower platelets too, including certain antibiotics, anti-epileptic drugs, diuretics and heparin, as can heavy alcohol use. Nutritional causes include low vitamin B12 or folate, which is more common in people who eat little meat and in older adults. Chronic liver disease, such as hepatitis B or C, lowers platelets because the spleen enlarges and traps them.",
+            "There is also an immune cause called immune thrombocytopenia, or ITP, in which the immune system attacks the body's own platelets. In children it often follows a viral infection and settles by itself in most cases, while in adults it may persist and need follow-up with a haematologist. In pregnancy a mild, normal fall happens late on, but any low count in pregnancy should still be seen by a doctor to rule out other causes.",
+            "Finally, in the Gulf, Yemen and Sudan, dengue and malaria must never be forgotten in anyone with a fever and low platelets. We cover dengue in its own section below because it matters so much."
+          ]
+        },
+        {
+          "h2": "Can a low platelet result be false?",
+          "paras": [
+            "Yes, and it is one of the least known facts about this test. Blood for a CBC goes into a purple-topped tube that contains an anticoagulant called EDTA. In a small number of people, EDTA makes platelets stick together inside the tube, so the analyser counts a clump as one particle or misses it entirely. The result is a very low number even though the platelets in the body are completely normal. This is called pseudothrombocytopenia.",
+            "A 1991 study in the American Journal of Hematology described 18 patients with this effect and warned that it is frequently misdiagnosed as a true low count and treated without need. One clue it reported is that the mean platelet volume, or MPV, stays normal in the false form. Another clue is the absence of any bleeding or bruising despite a number that looks dangerous on paper.",
+            "If your result is very low but you feel well and have no bleeding, ask your doctor or the lab to examine a blood film under the microscope, or to repeat the sample in a blue-topped citrate tube. The steps below are what a good lab usually does before trusting the number."
+          ],
+          "visual": {"type": "steps", "title": "How a lab confirms a low count is real",
+            "items": [
+              "Check the analyser for a flag suggesting platelet clumps",
+              "Examine a blood film under the microscope for clumped platelets",
+              "Redraw the blood into a blue-topped citrate tube instead of EDTA",
+              "Run the new sample promptly to limit clumping time",
+              "Compare the new count with the first before any treatment decision"
+            ]}
+        },
+        {
+          "h2": "Low platelets with dengue fever: what you need to know",
+          "paras": [
+            "Dengue is common in Jeddah, Jazan and Makkah, in Yemen and Sudan, and cases reach other Gulf countries too. One of its hallmark lab findings is low platelets alongside low white cells. In a Jeddah hospital study of 567 dengue patients treated between 2010 and 2014, low platelets and low white cells were typical features, around 4.1 percent of adults and 7.1 percent of children developed the haemorrhagic form, and 98 percent of adults made a full recovery.",
+            "What many people do not realise is that the most dangerous phase of dengue usually comes as the fever starts to fall, typically between day three and day seven. In this phase fluid can leak out of the blood vessels and platelets reach their lowest point, so a patient may feel better while actually needing close monitoring. That is why doctors sometimes repeat platelet and haematocrit tests daily during these days.",
+            "The platelet number alone does not decide how serious dengue is. The warning signs listed by the World Health Organization, such as severe abdominal pain, persistent vomiting, bleeding gums and marked drowsiness, matter more than the count. Avoid aspirin, ibuprofen and other anti-inflammatory painkillers if you have a fever that could be dengue, because they raise bleeding risk. Our guide to dengue in the Gulf covers the illness in more depth."
+          ],
+          "visual": {"type": "stats", "title": "Dengue in a Jeddah hospital: 567 patients",
+            "items": [
+              {"value": "567", "label": "patients in the study", "tone": "info"},
+              {"value": "4.1%", "label": "of adults developed the haemorrhagic form", "tone": "warn"},
+              {"value": "98%", "label": "of adults recovered fully", "tone": "good"}
+            ],
+            "source": "Badreddine et al, Saudi Medical Journal, 2017", "source_url": "https://pubmed.ncbi.nlm.nih.gov/28917067/"}
+        },
+        {
+          "h2": "Does papaya leaf really raise platelets?",
+          "paras": [
+            "Every dengue season, papaya leaf juice recipes spread through WhatsApp groups as a way to raise platelets, and papaya capsules are sold in pharmacies and herbal shops. The fair question is what the research shows. A 2019 systematic review and meta-analysis looked at nine studies from India, Pakistan, Indonesia and Malaysia and found that most showed a rise in platelet count in people given papaya extract.",
+            "The same researchers, however, rated the evidence as low quality and concluded that current evidence is insufficient to judge papaya's role in treating dengue. A higher number on paper does not necessarily mean a safer patient, because no study showed that papaya prevents fluid leakage, serious complications or death, which are the outcomes that actually matter. Platelets in dengue also tend to recover by themselves as the illness passes, which makes any treatment effect hard to judge.",
+            "The honest bottom line is that papaya leaf is not a proven treatment for dengue and is no substitute for medical monitoring and fluids. The real danger is not the juice itself but the false reassurance it can give, leading a patient or family to delay going to hospital when warning signs appear. If you want to try it, tell your doctor, and never let it delay a test or a visit."
+          ]
+        },
+        {
+          "h2": "What causes a high platelet count?",
+          "paras": [
+            "A high platelet count above 450, called thrombocytosis, is reactive in most cases, meaning the bone marrow is making more platelets in response to something else going on in the body. The most common trigger in the region is iron deficiency, especially in women of childbearing age and in children. The link shows up mainly with clear anaemia rather than mild deficiency, though: a 2017 Swiss study of more than 22,000 healthy blood donors found no meaningful relationship between a mildly low ferritin and the platelet count. When iron deficiency is the cause, the count usually improves once iron is replaced.",
+            "So if your platelets are high alongside low haemoglobin or small red cells, a low MCV, it makes sense for your doctor to check ferritin to measure your iron stores. Other reactive causes include infection and inflammation, where markers such as CRP often rise too, as well as inflammatory joint disease, recent bleeding, surgery, and life after spleen removal.",
+            "Rarely, a high count comes from a disease of the bone marrow itself, such as essential thrombocythaemia. Doctors suspect this when the rise is large and persists for months with no reactive cause, and they refer the patient to a haematologist. A mild, short-lived rise during a cold or after an injury is no cause for worry, and a repeat test once the trigger has passed is usually enough."
+          ]
+        },
+        {
+          "h2": "When are low platelets an emergency?",
+          "paras": [
+            "Most low platelet counts do not need the emergency department, but some signs cannot wait. The most important is a rash of tiny red or purple dots, the size of a pinhead, that do not fade when you press on them, called petechiae, or large bruises appearing without any knock. These show that platelets are low enough to cause bleeding under the skin.",
+            "It becomes more urgent still if low platelets come with fever, a sudden severe headache, confusion, or yellowing of the skin and eyes. These may point to more serious conditions that need assessment the same day. With a fever that could be dengue, the warning signs in the list below mean going to hospital at once, even if the fever seems to be easing.",
+            "If you take a blood thinner such as warfarin or daily aspirin and your platelets come back low, do not stop the medicine yourself. Call your doctor promptly so they can decide what to do, because the combination of a blood thinner and low platelets raises the risk of bleeding."
+          ],
+          "visual": {"type": "callout", "tone": "bad", "title": "Go to the emergency department now if low platelets come with",
+            "items": [
+              "A nosebleed or bleeding gums that do not stop after 10 minutes of pressure",
+              "A spreading rash of pinpoint red dots or large unexplained bruises",
+              "Blood in urine, black stools, or vomiting blood",
+              "A sudden severe headache or confusion",
+              "With a possible dengue fever: severe abdominal pain, persistent vomiting, marked drowsiness, or cold hands and feet",
+              "Unusually heavy period bleeding that soaks a pad every hour"
+            ]}
+        },
+        {
+          "h2": "How to prepare for the test and repeat it properly",
+          "paras": [
+            "A platelet count does not need fasting and can be done at any time of day. To get a result you can trust, tell the lab about any medicines you take, including herbs and supplements, and mention if you have ever been told your platelets clump. If you have had a recent viral illness, your doctor may ask you to repeat the test after two to four weeks to see whether the count has recovered by itself.",
+            "Try to repeat the test at the same lab where possible, because analysers and reference ranges differ slightly between laboratories. If the lab is small and unaccredited and the result looks odd and does not fit how you feel, it is reasonable to repeat it at a larger lab before any decision. Go through the rest of the blood count with your doctor too, because an isolated low platelet count means something different from every cell line being low.",
+            "Keep copies of your previous results with their dates. Your doctor gains a great deal from knowing whether the number has been stable for years or has dropped suddenly, and that single fact can save you many tests and a lot of needless worry."
+          ]
+        }
+      ],
+      "tie": "With the Sihtak app you can photograph your blood count report so the lab scanner saves your platelet number with its date and shows how it changes between tests, and you can ask the AI assistant what your report means before your appointment. It is a helping tool only: bleeding that will not stop or a spreading rash means the emergency department, not the app.",
+      "faqs": [
+        {"q": "What is a normal platelet count?", "a": "For most adults a normal count is 150,000 to 450,000 per microlitre, usually written as 150 to 450 x10⁹/L. Limits vary slightly between labs, so use the range printed on your report."},
+        {"q": "Is a low platelet count dangerous?", "a": "A mild drop between 100 and 150 is usually harmless and temporary, and a repeat test with your doctor is often enough. Bleeding risk rises clearly below about 50, and spontaneous bleeding becomes possible below roughly 20."},
+        {"q": "Why did my platelets come back low when I feel fine?", "a": "Platelets can clump in the EDTA tube, giving a falsely low result on the analyser. Ask for a blood film under the microscope or a repeat sample in a citrate tube before any treatment."},
+        {"q": "Does papaya leaf raise platelets in dengue?", "a": "Some studies showed a rise in the count, but a 2019 meta-analysis rated the evidence as low quality and insufficient. Papaya has not been shown to prevent dengue complications, so never let it delay going to hospital."},
+        {"q": "What causes high platelets?", "a": "Most high counts are reactive, most often due to iron deficiency, infection, inflammation or recent bleeding. A bone marrow cause is rare and is suspected when the count stays high for months with no clear trigger."},
+        {"q": "Do I need to fast for a platelet count?", "a": "No, it can be done at any time without fasting. Tell the lab about your medicines and supplements, and follow fasting rules only if another test on the same sample needs them."},
+        {"q": "How long do platelets take to recover after a viral infection?", "a": "They usually return to normal within two to four weeks after the infection clears. If the count stays low after that, or you notice bleeding or bruising, see your doctor for further tests."}
+      ]
+    }
+  }
+}

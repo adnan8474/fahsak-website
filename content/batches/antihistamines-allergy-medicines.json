@@ -1,0 +1,643 @@
+{
+  "slug": "antihistamines-allergy-medicines",
+  "category": "medicines",
+  "chip_ar": "الأدوية",
+  "chip_en": "Medicines",
+  "date_iso": "2026-12-03",
+  "sources": [
+    {
+      "label": "Aburiziza A, Almatrafi MA, Alonazi AS et al: The Prevalence, Clinical Picture, and Triggers of Allergic Rhinitis in Saudi Population: A Systematic Review and Meta-Analysis, Journal of asthma and allergy, 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36582219/"
+    },
+    {
+      "label": "Weiler JM, Bloomfield JR, Woodworth GG et al: Effects of fexofenadine, diphenhydramine, and alcohol on driving performance. A randomized, placebo-controlled trial in the Iowa driving simulator, Annals of internal medicine, 2000",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10691585/"
+    },
+    {
+      "label": "Walker S, Khan-Wasti S, Fletcher M et al: Seasonal allergic rhinitis is associated with a detrimental effect on examination performance in United Kingdom teenagers: case-control study, The Journal of allergy and clinical immunology, 2007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17560637/"
+    },
+    {
+      "label": "Weiner JM, Abramson MJ, Puy RM et al: Intranasal corticosteroids versus oral H1 receptor antagonists in allergic rhinitis: systematic review of randomised controlled trials, BMJ (Clinical research ed.), 1998",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9848901/"
+    },
+    {
+      "label": "NHS: Antihistamines",
+      "url": "https://www.nhs.uk/conditions/antihistamines/"
+    },
+    {
+      "label": "NHS: Anaphylaxis",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/"
+    }
+  ],
+  "content": {
+    "ar": {
+      "title": "حبوب الحساسية: أيها لا يسبب النعاس وأيها أنسب لك",
+      "desc": "أدوية الحساسية ليست سواء. جدول يقارن لوراتادين وسيتريزين وفيكسوفينادين وغيرها حسب النعاس، ومتى يكون بخاخ الأنف أفضل، وما يناسب الأطفال والحامل، ومتى تكون الحساسية طارئة.",
+      "keywords": "دواء الحساسية, حبوب الحساسية, حبوب الحساسية التي لا تسبب النعاس, لوراتادين, كلاريتين, سيتريزين, زيرتك, تلفاست, فيكسوفينادين, دواء الحساسية للأطفال, حساسية الربيع, حساسية الغبار, مضادات الهيستامين",
+      "h1": "أدوية الحساسية (مضادات الهيستامين): أيها يسبب النعاس، وأيها أكثر أمانا، ومتى لا تكفي الحبوب",
+      "takeaways": [
+        "حبوب الحساسية الحديثة مثل لوراتادين وفيكسوفينادين وسيتريزين أقل تسببا في النعاس بكثير من الأدوية القديمة مثل كلورفينيرامين وبروميثازين وديفينهيدرامين.",
+        "في تجربة على محاكي قيادة، كان أداء السائقين بعد ديفينهيدرامين أسوأ من أدائهم بعد كمية من الكحول، بينما لم يختلف فيكسوفينادين عن الدواء الوهمي.",
+        "إذا كان انسداد الأنف هو مشكلتك الأساسية، فبخاخ الأنف الستيرويدي يتفوق عادة على الحبوب، لكنه يحتاج أياما ليصل إلى أفضل مفعول.",
+        "الأشربة المنومة القديمة لا تناسب الرضع وصغار الأطفال، واسأل الصيدلي أو الطبيب دائما قبل إعطاء أي دواء حساسية لطفل.",
+        "تورم الحلق أو صعوبة التنفس بعد طعام أو لسعة أو دواء حالة طوارئ، وعلاجها الأول حقنة الأدرينالين لا حبة الحساسية."
+      ],
+      "sections": [
+        {
+          "h2": "ما هي حبوب الحساسية التي لا تسبب النعاس؟",
+          "paras": [
+            "إذا كنت تبحث عن دواء حساسية لا يجعلك تنام في العمل أو أثناء الدراسة، فاختر من مضادات الهيستامين من الجيل الثاني: لوراتادين (Loratadine) ويباع غالبا باسم كلاريتين، وديسلوراتادين (Desloratadine) ويعرف باسم إيريوس، وفيكسوفينادين (Fexofenadine) ويعرف باسم تلفاست أو أليجرا، وسيتريزين (Cetirizine) ويعرف باسم زيرتك، وليفوسيتريزين (Levocetirizine) ويعرف باسم زيزال. هذه الأدوية لا تعبر إلى الدماغ إلا قليلا، ولذلك تخفف العطاس والحكة وسيلان الأنف دون أن تثقل رأسك في معظم الأحوال.",
+            "أقلها تسببا في النعاس عادة فيكسوفينادين ولوراتادين. أما سيتريزين وليفوسيتريزين فهما سريعان وفعالان، لكن نسبة من الناس تشعر معهما ببعض النعاس. وتقول هيئة الخدمات الصحية البريطانية (NHS) إنه لا يوجد مضاد هيستامين أفضل بوضوح من غيره في تخفيف الأعراض، فقد تحتاج إلى تجربة أكثر من نوع حتى تجد ما يناسبك.",
+            "في المقابل، أدوية الجيل الأول القديمة تسبب النعاس بوضوح، ومنها كلورفينيرامين (Chlorphenamine) الموجود في كثير من أدوية الزكام المركبة، وبروميثازين (Promethazine) المعروف باسم فينرغان، وديفينهيدرامين (Diphenhydramine) الموجود في بعض أشربة الكحة، وهيدروكسيزين (Hydroxyzine) المعروف باسم أتاراكس. هذه الأدوية ليست ممنوعة، لكن يجب أن تعرف أنك تأخذها، لأنها كثيرا ما تختبئ داخل علبة اسمها لا يوحي بأنها دواء حساسية.",
+            "وهناك تفاصيل صغيرة تصنع فرقا. فيكسوفينادين يقل امتصاصه إذا أخذ مع عصير الجريب فروت أو البرتقال أو التفاح، لذلك يفضل أخذه مع الماء. وإذا كنت تأخذ دواء للمعدة يحتوي على الألمنيوم أو المغنيسيوم فافصل بينهما بوقت كما تقول النشرة. ومعظم حبوب الجيل الثاني تؤخذ مرة واحدة في اليوم، ومضاعفتها من تلقاء نفسك لا تضاعف الفائدة بل تزيد النعاس عند بعض الناس."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "مضادات الهيستامين الشائعة ودرجة النعاس",
+            "head": [
+              "المادة الفعالة",
+              "أسماء شائعة في المنطقة",
+              "الجيل",
+              "النعاس"
+            ],
+            "rows": [
+              [
+                "فيكسوفينادين",
+                "تلفاست، أليجرا",
+                "الثاني",
+                "نادر"
+              ],
+              [
+                "لوراتادين",
+                "كلاريتين، لورانو",
+                "الثاني",
+                "نادر"
+              ],
+              [
+                "ديسلوراتادين",
+                "إيريوس",
+                "الثاني",
+                "نادر"
+              ],
+              [
+                "سيتريزين",
+                "زيرتك",
+                "الثاني",
+                "خفيف عند بعض الناس"
+              ],
+              [
+                "ليفوسيتريزين",
+                "زيزال",
+                "الثاني",
+                "خفيف عند بعض الناس"
+              ],
+              [
+                "كلورفينيرامين",
+                "داخل أدوية زكام كثيرة",
+                "الأول",
+                "واضح"
+              ],
+              [
+                "ديفينهيدرامين",
+                "داخل بعض أشربة الكحة",
+                "الأول",
+                "واضح جدا"
+              ],
+              [
+                "بروميثازين",
+                "فينرغان",
+                "الأول",
+                "واضح جدا"
+              ],
+              [
+                "هيدروكسيزين",
+                "أتاراكس",
+                "الأول",
+                "واضح جدا"
+              ]
+            ],
+            "source": "NHS: Antihistamines",
+            "source_url": "https://www.nhs.uk/conditions/antihistamines/"
+          }
+        },
+        {
+          "h2": "حساسية الربيع والغبار في منطقتنا: لماذا تتكرر كل موسم؟",
+          "paras": [
+            "التهاب الأنف التحسسي (Allergic rhinitis) شائع جدا في بلادنا. مراجعة منهجية جمعت 16 دراسة سعودية شملت نحو 32 ألف شخص ونشرت عام 2022 قدرت انتشاره بنحو 21.2%، وكان أعلى بوضوح في المدن منه في الأرياف. وكانت أكثر المحفزات التي ذكرها المرضى العطور والبخور، ثم الغبار، ثم هواء المكيفات، ثم تقلب الطقس.",
+            "هذه القائمة تشبه حياتنا اليومية: البخور في المجالس، والعطور القوية، والمكيفات التي تعمل أغلب العام، والعواصف الترابية التي تملأ البيوت بالغبار في الربيع. وفي بلاد الشام والعراق يضاف إليها غبار طلع الأشجار والأعشاب في آذار ونيسان، وعث الغبار المنزلي في السجاد والوسائد طوال السنة.",
+            "معرفة محفزك تساعدك أكثر من أي حبة. أغلق النوافذ في أيام الغبار، واغسل وجهك وأنفك بالماء والملح بعد الخروج، واغسل أغطية الوسائد بماء ساخن، وخفف البخور في الغرف المغلقة. وإذا كانت لديك أعراض صدرية مع الحساسية، مثل الصفير أو ضيق النفس ليلا، فتحدث مع طبيبك عن الربو، لأن الاثنين كثيرا ما يجتمعان.",
+            "ومن المفيد أن تعرف الفرق بين حساسية الأنف والزكام، لأن العلاج مختلف. الزكام يأتي عادة مع حرارة خفيفة وألم في الحلق ويزول خلال أسبوع إلى عشرة أيام، أما الحساسية فتتكرر مع المحفز نفسه، وتسبب حكة في الأنف والعينين وعطاسا متتاليا وسيلانا مائيا شفافا، وقد تستمر أسابيع ما دام المحفز موجودا. المضاد الحيوي لا ينفع في أي منهما."
+          ],
+          "visual": {
+            "type": "bar",
+            "title": "أكثر محفزات التهاب الأنف التحسسي في السعودية",
+            "unit": "%",
+            "items": [
+              {
+                "label": "العطور",
+                "value": 36.8,
+                "tone": "bad"
+              },
+              {
+                "label": "الغبار",
+                "value": 27.3,
+                "tone": "warn",
+                "highlight": true
+              },
+              {
+                "label": "هواء المكيفات",
+                "value": 23.4,
+                "tone": "warn"
+              },
+              {
+                "label": "تقلب الطقس",
+                "value": 17.8
+              },
+              {
+                "label": "تلوث الهواء",
+                "value": 14.5
+              }
+            ],
+            "source": "Aburiziza et al, Journal of Asthma and Allergy, 2022",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/36582219/"
+          }
+        },
+        {
+          "h2": "حبوب الحساسية والقيادة: هل يمكن أن تقود بعد أخذها؟",
+          "paras": [
+            "أخطر ما في أدوية الجيل الأول أنك قد لا تشعر بالنعاس ومع ذلك تكون ردود أفعالك أبطأ. في تجربة عشوائية نشرت عام 2000 في مجلة Annals of Internal Medicine، قاد 40 شخصا مصابا بحساسية الربيع ساعة كاملة في محاكي قيادة بعد أخذ فيكسوفينادين، أو ديفينهيدرامين، أو كمية من الكحول تقارب الحد القانوني، أو دواء وهمي. كان الأداء بعد ديفينهيدرامين هو الأسوأ، وأسوأ حتى من الأداء بعد الكحول، بينما كان الأداء بعد فيكسوفينادين مماثلا للدواء الوهمي.",
+            "والأهم أن الباحثين وجدوا أن شعور السائق بالنعاس لم يكن مؤشرا جيدا على مدى تأثر قيادته. أي أن عبارة أنا بخير لا أشعر بالنعاس لا تكفي بعد حبة من الجيل الأول.",
+            "لذلك إن كنت تقود سيارة أو حافلة أو تعمل على آلات، فاختر دواء من الجيل الثاني، وتجنب أدوية الزكام المركبة التي تحتوي على كلورفينيرامين في النهار. وإن كان الطبيب قد وصف لك دواء منوما من الجيل الأول لسبب محدد، مثل حكة ليلية شديدة، فخذه قبل النوم ولا تقد في صباح اليوم التالي إن شعرت بأي ثقل."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "warn",
+            "title": "قبل أن تقود أو تدخل الامتحان",
+            "items": [
+              "اقرأ المادة الفعالة على العلبة، لا الاسم التجاري فقط",
+              "ابحث عن كلورفينيرامين أو ديفينهيدرامين أو بروميثازين في أدوية الزكام",
+              "عدم الشعور بالنعاس لا يعني أن تركيزك سليم",
+              "جرب الدواء الجديد أول مرة في يوم إجازة لا في يوم امتحان",
+              "لا تجمع دواء الحساسية مع منومات أو مهدئات دون سؤال الطبيب"
+            ]
+          }
+        },
+        {
+          "h2": "حساسية الأنف وموسم الامتحانات: الحساسية نفسها تضر والدواء الخطأ أيضا",
+          "paras": [
+            "في كثير من بلادنا تتزامن امتحانات نهاية العام مع موسم الطلع والغبار. دراسة بريطانية كبيرة نشرت عام 2007 تابعت 1834 طالبا بين 15 و17 عاما في امتحاناتهم الوطنية، فوجدت أن 38% إلى 43% منهم كانت لديهم أعراض حساسية الأنف في يوم الامتحان. وكان الطلاب الذين تراجعوا درجة أو أكثر أكثر احتمالا أن تكون لديهم أعراض في يوم الامتحان، وأن يكونوا قد أخذوا مضادا منوما للهيستامين.",
+            "الرسالة هنا ذات وجهين. الأعراض غير المعالجة نفسها تفسد النوم والتركيز، فلا تترك ابنك يعطس ويحك عينيه طوال موسم الامتحانات. وفي الوقت نفسه، الدواء المنوم القديم قد يزيد الطين بلة.",
+            "الحل العملي أن يبدأ الطالب علاجا غير منوم قبل موسم الحساسية بأيام، وأن يستشير الطبيب في بخاخ أنف ستيرويدي إذا كان الانسداد شديدا، وأن تبقى نوافذ غرفة المذاكرة مغلقة في أيام الغبار."
+          ],
+          "visual": {
+            "type": "stats",
+            "title": "حساسية الأنف وأداء الطلاب في الامتحانات",
+            "items": [
+              {
+                "value": "1834",
+                "label": "طالبا في الدراسة",
+                "tone": "info"
+              },
+              {
+                "value": "38 إلى 43%",
+                "label": "لديهم أعراض في يوم الامتحان",
+                "tone": "warn"
+              },
+              {
+                "value": "1.7",
+                "label": "نسبة أرجحية تراجع الدرجة مع مضاد منوم",
+                "tone": "bad"
+              }
+            ],
+            "source": "Walker et al, Journal of Allergy and Clinical Immunology, 2007",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/17560637/"
+          }
+        },
+        {
+          "h2": "بخاخ الأنف أم حبوب الحساسية: أيهما أفضل؟",
+          "paras": [
+            "كثيرون يأخذون حبوب الحساسية شهرا بعد شهر وأنوفهم ما زالت مسدودة، ولا يعرفون أن هناك خيارا أقوى لهذه المشكلة تحديدا. مراجعة منهجية نشرت عام 1998 في المجلة الطبية البريطانية BMJ جمعت التجارب العشوائية التي قارنت بخاخات الأنف الستيرويدية بحبوب مضادات الهيستامين، فوجدت أن البخاخات خففت انسداد الأنف والسيلان والعطاس والحكة أكثر من الحبوب، بينما تقارب الاثنان في أعراض العين.",
+            "من هذه البخاخات فلوتيكازون (Fluticasone) وموميتازون (Mometasone) وبوديزونيد (Budesonide). كمية الستيرويد التي تصل إلى الجسم منها قليلة جدا، لكنها لا تعمل فورا مثل حبة الحساسية، بل تحتاج عادة أياما من الاستعمال المنتظم لتصل إلى أفضل مفعول. لذلك يخطئ من يجربها يوما واحدا ثم يقول إنها لم تنفع. وطريقة الاستعمال تهم: وجه البخاخ نحو الجهة الخارجية من الأنف بعيدا عن الحاجز الأوسط، واسأل الصيدلي أن يريك الطريقة.",
+            "احذر الخلط بينها وبين بخاخات إزالة الاحتقان مثل أوكسيميتازولين (Oxymetazoline) وزايلوميتازولين (Xylometazoline)، المعروفة باسم أوتريفين وغيره. هذه تفتح الأنف خلال دقائق، لكن استعمالها أكثر من أيام قليلة متتالية يسبب احتقانا ارتداديا يجعل الأنف أكثر انسدادا كلما توقفت، فيدخل الشخص في دائرة يصعب الخروج منها."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "أي علاج يناسب أي عرض؟",
+            "head": [
+              "العرض الأساسي",
+              "الخيار الأنسب عادة",
+              "ملاحظة"
+            ],
+            "rows": [
+              [
+                "عطاس وحكة وسيلان",
+                "حبة حساسية من الجيل الثاني",
+                "تعمل خلال ساعة تقريبا"
+              ],
+              [
+                "أنف مسدود طوال الموسم",
+                "بخاخ أنف ستيرويدي",
+                "يحتاج أياما من الاستعمال المنتظم"
+              ],
+              [
+                "عيون حمراء تحك",
+                "حبة حساسية أو قطرة عين مضادة للحساسية",
+                "اسأل الصيدلي عن القطرة المناسبة"
+              ],
+              [
+                "انسداد مفاجئ لليلة أو ليلتين",
+                "بخاخ مزيل احتقان",
+                "لا يستعمل أكثر من أيام قليلة"
+              ],
+              [
+                "أعراض طوال السنة لا تتحسن",
+                "مراجعة الطبيب",
+                "قد تحتاج فحص حساسية أو علاجا آخر"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "دواء الحساسية للأطفال: ما الآمن وما يجب تجنبه؟",
+          "paras": [
+            "في كثير من البيوت العربية ما زال شراب الحساسية القديم المنوم يعطى للطفل لكي ينام، أو ضمن أشربة الكحة والزكام. هذا خطأ شائع وخطير. الجهات الرقابية في بريطانيا والولايات المتحدة نصحت بعدم إعطاء أدوية الكحة والزكام التي تحتوي على مضادات الهيستامين للأطفال الصغار، ولا يعطى بروميثازين للأطفال دون سنتين لخطر تثبيط التنفس. وقد يسبب ديفينهيدرامين عند بعض الأطفال عكس المتوقع، أي هياجا وأرقا بدل النوم.",
+            "ومن العادات المنتشرة في منطقتنا إعطاء شراب سيبروهيبتادين (Cyproheptadine) المعروف باسم بيرياكتين لفتح شهية الطفل. هذا الدواء مضاد هيستامين منوم من الجيل الأول، وزيادة الوزن معه أثر جانبي لا علاج لسبب ضعف الشهية. إذا كان طفلك لا يأكل جيدا أو لا يزداد وزنه، فالأولى أن يفحصه الطبيب بحثا عن فقر الدم أو مشكلة أخرى.",
+            "ويشبه ذلك شراب الكيتوتيفين (Ketotifen) المعروف باسم زاديتين، الذي يوصف في بعض بلادنا للأطفال الذين يكثر عندهم السعال أو الصفير. هو أيضا مضاد هيستامين يسبب النعاس وزيادة الشهية، وليس بديلا عن تقييم الربو عند الطفل. فإذا كان طفلك يسعل ليلا أو يصفر صدره مع كل زكام، فاسأل الطبيب عن الربو عند الأطفال وعن العلاج الذي يتحكم به فعلا.",
+            "لعلاج حساسية الأنف أو الشرى عند الطفل توجد أشربة من الجيل الثاني مثل لوراتادين وسيتريزين وديسلوراتادين، ولكل منها عمر أدنى مسموح به مكتوب في النشرة. الجرعة تحسب حسب العمر أو الوزن، ويحددها الطبيب أو الصيدلي، ولا تعطه حبة البالغين مقسومة. وإذا كان الطفل دون السنتين فاستشر الطبيب قبل أي دواء حساسية."
+          ]
+        },
+        {
+          "h2": "حبوب الحساسية أثناء الحمل والرضاعة",
+          "paras": [
+            "حساسية الأنف تسوء عند بعض النساء أثناء الحمل، ويضاف إليها احتقان الأنف الذي يسببه الحمل نفسه. تقول NHS إن لوراتادين هو الخيار الذي يوصى به عادة إذا احتاجت الحامل إلى مضاد هيستامين، وإن لوراتادين أو سيتريزين يعدان مقبولين عادة أثناء الرضاعة. لكن هذا لا يغني عن سؤال الطبيبة أو الصيدلي، خاصة في الأشهر الثلاثة الأولى.",
+            "قبل الحبوب، جربي الوسائل البسيطة: غسول الأنف بالماء والملح، ورفع الوسادة قليلا عند النوم، وتجنب البخور والعطور القوية في البيت. وتجنبي أدوية الزكام المركبة التي تحتوي على مزيلات احتقان فموية مثل السودوإيفيدرين أثناء الحمل ما لم يصفها الطبيب.",
+            "وإذا كانت لديك حساسية مع ربو، فلا توقفي بخاخات الربو التي وصفها طبيبك بسبب الحمل، لأن نوبة الربو غير المسيطر عليها أخطر على الجنين من الدواء. تحدثي مع طبيبك عن خطة الحمل كلها."
+          ]
+        },
+        {
+          "h2": "متى تكون الحساسية حالة طارئة؟",
+          "paras": [
+            "التأق (Anaphylaxis) رد تحسسي شديد يحدث خلال دقائق من التعرض لمادة يتحسس منها الشخص، مثل الفول السوداني أو السمسم أو المأكولات البحرية، أو لسعة نحلة أو دبور، أو دواء مثل البنسلين أو بعض المسكنات. هذه حالة تهدد الحياة، وحبة الحساسية وحدها لا توقفها. العلاج الأول هو حقنة الأدرينالين (Adrenaline) في العضل، ثم الإسعاف.",
+            "إن كان لدى الشخص قلم أدرينالين (مثل EpiPen) فاستعمله فورا كما في تعليماته، واتصل بالإسعاف. تقول NHS: اجعل المصاب يستلقي ويرفع ساقيه، أو يجلس ببطء إن كان التنفس صعبا، ولا يقف أو يمشي حتى لو شعر بتحسن. وإن لم تتحسن الأعراض بعد خمس دقائق تعطى حقنة ثانية إن وجدت.",
+            "في كثير من بلادنا لا يتوفر قلم الأدرينالين بسهولة في الصيدليات، أو سعره مرتفع. إن كنت أنت أو طفلك قد أصبتم بتأق سابق، فاسأل طبيبك عن كيفية الحصول عليه، واحمله دائما، وعلّم من حولك في البيت والمدرسة متى وكيف يستعمل."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "bad",
+            "title": "اتصل بالإسعاف فورا إذا ظهر بعد طعام أو لسعة أو دواء",
+            "items": [
+              "تورم في الحلق أو اللسان أو الشفتين",
+              "صعوبة في التنفس أو صفير أو بحة مفاجئة",
+              "صعوبة في البلع أو شعور بانقباض الحلق",
+              "دوخة شديدة أو إغماء أو تشوش",
+              "جلد أو شفاه زرقاء أو رمادية أو شاحبة",
+              "طفل رخو أو لا يستجيب كعادته"
+            ],
+            "source": "NHS: Anaphylaxis",
+            "source_url": "https://www.nhs.uk/conditions/anaphylaxis/"
+          }
+        }
+      ],
+      "tie": "في تطبيق صحتك يمكنك تسجيل نوبات الحساسية وما سبقها من غبار أو عطور أو طعام، فتكتشف محفزاتك مع الوقت. ويمكنك حفظ أدويتك وتذكيرات بخاخ الأنف اليومي، وتدوين أي حساسية دوائية أو غذائية في ملفك الصحي لتكون جاهزة عند الطبيب.",
+      "faqs": [
+        {
+          "q": "ما هي حبوب الحساسية التي لا تسبب النعاس؟",
+          "a": "مضادات الهيستامين من الجيل الثاني مثل فيكسوفينادين ولوراتادين وديسلوراتادين هي الأقل تسببا في النعاس. سيتريزين وليفوسيتريزين فعالان أيضا لكن بعض الناس يشعرون معهما بنعاس خفيف. الأدوية القديمة مثل كلورفينيرامين وبروميثازين تسبب النعاس بوضوح."
+        },
+        {
+          "q": "ما الفرق بين لوراتادين وسيتريزين؟",
+          "a": "كلاهما من الجيل الثاني ويخففان العطاس والحكة والسيلان. سيتريزين يعمل بسرعة لكنه يسبب النعاس عند نسبة أكبر من الناس، ولوراتادين أقل تسببا في النعاس. لا يوجد واحد أفضل بوضوح للجميع، فقد تحتاج إلى تجربة الاثنين."
+        },
+        {
+          "q": "هل يمكنني القيادة بعد أخذ حبة الحساسية؟",
+          "a": "مع أدوية الجيل الثاني مثل فيكسوفينادين ولوراتادين يستطيع معظم الناس القيادة بأمان. أما أدوية الجيل الأول مثل ديفينهيدرامين فقد أضعفت القيادة في تجربة أكثر من الكحول، حتى عند من لم يشعروا بالنعاس. اقرأ المادة الفعالة قبل أن تقود."
+        },
+        {
+          "q": "ما أفضل دواء لحساسية الغبار؟",
+          "a": "لا يوجد دواء واحد أفضل للجميع. للعطاس والحكة تكفي غالبا حبة من الجيل الثاني، وإذا كان الأنف مسدودا طوال الموسم فبخاخ الأنف الستيرويدي يتفوق عادة على الحبوب. ويبقى تقليل التعرض للغبار وغسل الأنف بالماء والملح جزءا أساسيا من العلاج."
+        },
+        {
+          "q": "هل يوجد دواء حساسية آمن للأطفال؟",
+          "a": "توجد أشربة من الجيل الثاني مثل لوراتادين وسيتريزين، ولكل منها عمر أدنى مكتوب في النشرة، والجرعة يحددها الطبيب أو الصيدلي حسب العمر أو الوزن. تجنب الأشربة القديمة المنومة لصغار الأطفال، ولا يعطى بروميثازين لمن هم دون سنتين. واستشر الطبيب قبل أي دواء حساسية لطفل دون السنتين."
+        },
+        {
+          "q": "هل بخاخ الأنف للحساسية يسبب الإدمان؟",
+          "a": "بخاخات الأنف الستيرويدية مثل فلوتيكازون وموميتازون لا تسبب الإدمان ويمكن استعمالها لفترات طويلة حسب توجيه الطبيب. الذي يسبب الاحتقان الارتدادي هو بخاخات إزالة الاحتقان مثل أوكسيميتازولين إذا استعملت أكثر من أيام قليلة. لا تخلط بين النوعين."
+        },
+        {
+          "q": "ما أنسب دواء حساسية للحامل؟",
+          "a": "تقول NHS إن لوراتادين هو الخيار الذي يوصى به عادة إذا احتاجت الحامل إلى مضاد هيستامين. ومع ذلك يجب سؤال الطبيبة أو الصيدلي قبل أخذ أي دواء، خاصة في الأشهر الأولى. وتنفع الوسائل البسيطة مثل غسول الأنف بالماء والملح قبل اللجوء إلى الحبوب."
+        },
+        {
+          "q": "هل تكفي حبة الحساسية في حالة التورم وضيق التنفس؟",
+          "a": "لا. تورم الحلق أو صعوبة التنفس أو الإغماء بعد طعام أو لسعة أو دواء قد يكون تأقا يهدد الحياة. العلاج الأول هو حقنة الأدرينالين ثم الإسعاف فورا، وحبة الحساسية لا تغني عنهما."
+        }
+      ]
+    },
+    "en": {
+      "title": "Allergy Tablets: Which Antihistamines Won't Make You Drowsy",
+      "desc": "Not all allergy medicines are alike. Compare loratadine, cetirizine and fexofenadine by drowsiness, see when a nasal spray beats tablets, and what suits children.",
+      "keywords": "non drowsy antihistamine, allergy tablets, allergy medicine, loratadine, cetirizine, fexofenadine, claritin, zyrtec, telfast, allergy medicine for children, hay fever, dust allergy, antihistamine pregnancy",
+      "h1": "Allergy medicines (antihistamines): which cause drowsiness, which are safer, and when tablets are not enough",
+      "takeaways": [
+        "Newer allergy tablets such as loratadine, fexofenadine and cetirizine cause far less drowsiness than older ones such as chlorphenamine, promethazine and diphenhydramine.",
+        "In a driving simulator trial, drivers performed worse after diphenhydramine than after alcohol, while fexofenadine was no different from a placebo.",
+        "If a blocked nose is your main problem, a steroid nasal spray usually works better than tablets, but it takes several days to reach its full effect.",
+        "Old sedating syrups are not suitable for babies and young children, so always ask a pharmacist or doctor before giving any allergy medicine to a child.",
+        "Throat swelling or breathing difficulty after a food, sting or medicine is an emergency, and the first treatment is adrenaline, not an allergy tablet."
+      ],
+      "sections": [
+        {
+          "h2": "Which allergy tablets do not cause drowsiness?",
+          "paras": [
+            "If you want an allergy medicine that will not make you sleepy at work or while studying, choose a second-generation antihistamine: loratadine, often sold as Claritin; desloratadine, known as Aerius; fexofenadine, known as Telfast or Allegra; cetirizine, known as Zyrtec; or levocetirizine, known as Xyzal. These medicines barely cross into the brain, so they ease sneezing, itching and a runny nose without clouding your head for most people.",
+            "Fexofenadine and loratadine are usually the least likely to cause drowsiness. Cetirizine and levocetirizine are fast and effective, but some people do feel a little sleepy on them. The NHS notes that no antihistamine is clearly more effective than the others, so you may need to try more than one to find what suits you.",
+            "The older first-generation antihistamines, by contrast, cause obvious drowsiness. They include chlorphenamine, found in many combination cold remedies; promethazine, known as Phenergan; diphenhydramine, found in some cough syrups; and hydroxyzine, known as Atarax. These medicines are not banned, but you should know when you are taking one, because they often hide inside a box whose name gives no hint that it contains an antihistamine.",
+            "Small details make a difference. Fexofenadine is absorbed less well when taken with grapefruit, orange or apple juice, so it is best taken with water. If you take an indigestion remedy containing aluminium or magnesium, leave a gap between the two as the leaflet says. Most second-generation tablets are taken once a day, and doubling up on your own does not double the benefit, but it can bring on drowsiness in some people."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Common antihistamines and how drowsy they make you",
+            "head": [
+              "Active ingredient",
+              "Common names in the region",
+              "Generation",
+              "Drowsiness"
+            ],
+            "rows": [
+              [
+                "Fexofenadine",
+                "Telfast, Allegra",
+                "Second",
+                "Rare"
+              ],
+              [
+                "Loratadine",
+                "Claritin, Lorano",
+                "Second",
+                "Rare"
+              ],
+              [
+                "Desloratadine",
+                "Aerius",
+                "Second",
+                "Rare"
+              ],
+              [
+                "Cetirizine",
+                "Zyrtec",
+                "Second",
+                "Mild in some people"
+              ],
+              [
+                "Levocetirizine",
+                "Xyzal",
+                "Second",
+                "Mild in some people"
+              ],
+              [
+                "Chlorphenamine",
+                "Inside many cold remedies",
+                "First",
+                "Clear"
+              ],
+              [
+                "Diphenhydramine",
+                "Inside some cough syrups",
+                "First",
+                "Marked"
+              ],
+              [
+                "Promethazine",
+                "Phenergan",
+                "First",
+                "Marked"
+              ],
+              [
+                "Hydroxyzine",
+                "Atarax",
+                "First",
+                "Marked"
+              ]
+            ],
+            "source": "NHS: Antihistamines",
+            "source_url": "https://www.nhs.uk/conditions/antihistamines/"
+          }
+        },
+        {
+          "h2": "Spring and dust allergies in the region: why they come back every season",
+          "paras": [
+            "Allergic rhinitis, often called hay fever, is very common in our part of the world. A systematic review that pooled 16 Saudi studies covering about 32,000 people, published in 2022, estimated its prevalence at about 21.2%, and it was clearly higher in cities than in rural areas. The triggers people named most often were perfume and incense, then dust, then air conditioning, then changes in the weather.",
+            "That list looks like everyday life here: incense in the sitting room, strong perfumes, air conditioning running most of the year, and dust storms that fill homes with fine dust in spring. In the Levant and Iraq, tree and grass pollen add to it in March and April, and house dust mites live in carpets and pillows all year round.",
+            "Knowing your trigger helps more than any tablet. Close the windows on dusty days, rinse your face and nose with salt water after being outside, wash pillowcases in hot water, and cut down on incense in closed rooms. If you have chest symptoms with your allergy, such as wheezing or breathlessness at night, talk to your doctor about asthma, because the two often go together.",
+            "It helps to know the difference between hay fever and a cold, because the treatment differs. A cold usually comes with a mild temperature and a sore throat and clears within a week to ten days. An allergy comes back with the same trigger, brings itching in the nose and eyes, bouts of sneezing and a clear watery discharge, and can last for weeks as long as the trigger is around. An antibiotic does nothing for either."
+          ],
+          "visual": {
+            "type": "bar",
+            "title": "Most common allergic rhinitis triggers in Saudi Arabia",
+            "unit": "%",
+            "items": [
+              {
+                "label": "Perfume",
+                "value": 36.8,
+                "tone": "bad"
+              },
+              {
+                "label": "Dust",
+                "value": 27.3,
+                "tone": "warn",
+                "highlight": true
+              },
+              {
+                "label": "Air conditioning",
+                "value": 23.4,
+                "tone": "warn"
+              },
+              {
+                "label": "Weather changes",
+                "value": 17.8
+              },
+              {
+                "label": "Air pollution",
+                "value": 14.5
+              }
+            ],
+            "source": "Aburiziza et al, Journal of Asthma and Allergy, 2022",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/36582219/"
+          }
+        },
+        {
+          "h2": "Can you drive after taking an allergy tablet?",
+          "paras": [
+            "The most dangerous thing about first-generation antihistamines is that you may not feel sleepy and still react more slowly. In a randomised trial published in Annals of Internal Medicine in 2000, 40 people with hay fever drove for an hour in a driving simulator after taking fexofenadine, diphenhydramine, alcohol at roughly the legal driving limit, or a placebo. Driving was worst after diphenhydramine, worse even than after alcohol, while driving after fexofenadine was the same as after placebo.",
+            "Just as important, the researchers found that how drowsy drivers felt was not a good guide to how impaired their driving was. In other words, telling yourself you feel fine and are not sleepy is not enough after a first-generation tablet.",
+            "So if you drive a car or a bus or operate machinery, choose a second-generation medicine, and avoid daytime combination cold remedies that contain chlorphenamine. If a doctor has prescribed a sedating antihistamine for a specific reason, such as severe itching at night, take it at bedtime and do not drive the next morning if you feel at all heavy."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Before you drive or sit an exam",
+            "items": [
+              "Read the active ingredient on the box, not just the brand name",
+              "Look for chlorphenamine, diphenhydramine or promethazine in cold remedies",
+              "Not feeling sleepy does not mean your concentration is intact",
+              "Try a new medicine for the first time on a day off, not on exam day",
+              "Do not combine an allergy medicine with sleeping tablets or sedatives without asking a doctor"
+            ]
+          }
+        },
+        {
+          "h2": "Hay fever during exams: the allergy hurts, and so can the wrong medicine",
+          "paras": [
+            "In much of the region, end-of-year exams fall right in the pollen and dust season. A large British study published in 2007 followed 1,834 students aged 15 to 17 through their national exams and found that 38% to 43% had hay fever symptoms on any one exam day. Students who dropped one or more grades were more likely to have had symptoms on exam day, and more likely to have taken a sedating antihistamine.",
+            "The message cuts both ways. Untreated symptoms themselves ruin sleep and concentration, so do not leave your teenager sneezing and rubbing their eyes through the exam season. At the same time, an old sedating medicine can make things worse.",
+            "The practical answer is for the student to start a non-sedating treatment a few days before the allergy season, to ask a doctor about a steroid nasal spray if the blockage is severe, and to keep the study room windows shut on dusty days."
+          ],
+          "visual": {
+            "type": "stats",
+            "title": "Hay fever and exam results",
+            "items": [
+              {
+                "value": "1,834",
+                "label": "students in the study",
+                "tone": "info"
+              },
+              {
+                "value": "38 to 43%",
+                "label": "had symptoms on an exam day",
+                "tone": "warn"
+              },
+              {
+                "value": "1.7",
+                "label": "odds ratio for a dropped grade with a sedating antihistamine",
+                "tone": "bad"
+              }
+            ],
+            "source": "Walker et al, Journal of Allergy and Clinical Immunology, 2007",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/17560637/"
+          }
+        },
+        {
+          "h2": "Nasal spray or allergy tablets: which works better?",
+          "paras": [
+            "Many people take allergy tablets month after month with a nose that is still blocked, not knowing there is a stronger option for that exact problem. A systematic review published in the BMJ in 1998 pooled randomised trials comparing steroid nasal sprays with antihistamine tablets. The sprays relieved a blocked nose, runny nose, sneezing and nasal itch more than the tablets did, while the two were similar for eye symptoms.",
+            "These sprays include fluticasone, mometasone and budesonide. Very little of the steroid reaches the rest of the body, but they do not work instantly like a tablet. They usually need several days of regular use to reach their best effect, which is why people who try them for one day and say they did nothing are mistaken. Technique matters too: aim the nozzle towards the outer side of the nostril, away from the middle wall, and ask your pharmacist to show you how.",
+            "Do not confuse them with decongestant sprays such as oxymetazoline and xylometazoline, sold as Otrivin and other names. These open the nose within minutes, but using them for more than a few days in a row causes rebound congestion that makes the nose more blocked every time you stop, and people get caught in a cycle that is hard to break."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Which treatment fits which symptom?",
+            "head": [
+              "Main symptom",
+              "Usually the best fit",
+              "Note"
+            ],
+            "rows": [
+              [
+                "Sneezing, itching, runny nose",
+                "Second-generation tablet",
+                "Works within about an hour"
+              ],
+              [
+                "Blocked nose all season",
+                "Steroid nasal spray",
+                "Needs several days of regular use"
+              ],
+              [
+                "Red, itchy eyes",
+                "Tablet or antiallergy eye drops",
+                "Ask the pharmacist which drops"
+              ],
+              [
+                "Sudden blockage for a night or two",
+                "Decongestant spray",
+                "Not for more than a few days"
+              ],
+              [
+                "Year-round symptoms not improving",
+                "See a doctor",
+                "May need allergy testing or other treatment"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Allergy medicine for children: what is safe and what to avoid",
+          "paras": [
+            "In many Arab homes the old sedating allergy syrup is still given to children to help them sleep, or as part of cough and cold syrups. This is a common and dangerous mistake. Regulators in the UK and the US have advised against giving cough and cold medicines containing antihistamines to young children, and promethazine must not be given to children under two because of the risk of slowed breathing. Diphenhydramine can also do the opposite of what parents expect in some children, causing agitation and sleeplessness instead of sleep.",
+            "Another habit that is widespread in our region is giving cyproheptadine syrup, known as Periactin, to boost a child's appetite. This is a sedating first-generation antihistamine, and the weight gain it causes is a side effect, not a treatment for whatever is behind the poor appetite. If your child is not eating well or not gaining weight, a doctor should check them for anaemia or another cause first.",
+            "Ketotifen syrup, known as Zaditen, is similar. It is prescribed in some countries in the region for children who cough or wheeze a lot, and it is also an antihistamine that causes drowsiness and increased appetite. It is not a substitute for assessing a child for asthma. If your child coughs at night or wheezes with every cold, ask the doctor about childhood asthma and the treatment that actually controls it.",
+            "For hay fever or hives in a child, there are second-generation syrups such as loratadine, cetirizine and desloratadine, and each has a minimum age written in its leaflet. The dose is worked out by age or weight and set by the doctor or pharmacist, so never give a child a split adult tablet. If your child is under two, check with a doctor before giving any allergy medicine."
+          ]
+        },
+        {
+          "h2": "Allergy tablets in pregnancy and breastfeeding",
+          "paras": [
+            "Hay fever gets worse in pregnancy for some women, on top of the nasal congestion that pregnancy itself causes. The NHS says loratadine is usually recommended if an antihistamine is needed during pregnancy, and that loratadine or cetirizine are usually considered acceptable while breastfeeding. That does not replace asking your doctor or pharmacist, especially in the first three months.",
+            "Before reaching for tablets, try the simple measures: salt water nasal rinses, raising your pillow a little at night, and avoiding incense and strong perfumes at home. Avoid combination cold remedies that contain oral decongestants such as pseudoephedrine during pregnancy unless your doctor prescribes them.",
+            "If you have asthma alongside your allergy, do not stop the inhalers your doctor prescribed because you are pregnant. Uncontrolled asthma is more dangerous to the baby than the medicine. Talk to your doctor about your plan for the whole pregnancy."
+          ]
+        },
+        {
+          "h2": "When is an allergy an emergency?",
+          "paras": [
+            "Anaphylaxis is a severe allergic reaction that comes on within minutes of contact with something a person is allergic to, such as peanuts, sesame or seafood, a bee or wasp sting, or a medicine such as penicillin or some painkillers. It is life threatening, and an allergy tablet alone will not stop it. The first treatment is an adrenaline injection into the muscle, followed by an ambulance.",
+            "If the person has an adrenaline auto-injector, such as an EpiPen, use it straight away as its instructions say and call an ambulance. The NHS advises lying the person down with their legs raised, or sitting them up slowly if breathing is hard, and not letting them stand or walk even if they feel better. If symptoms have not improved after five minutes, a second injection is given if one is available.",
+            "In many countries in the region adrenaline auto-injectors are hard to find in pharmacies or expensive. If you or your child have had anaphylaxis before, ask your doctor how to get one, carry it at all times, and teach the people around you at home and at school when and how to use it."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "bad",
+            "title": "Call an ambulance straight away if, after a food, sting or medicine, there is",
+            "items": [
+              "Swelling of the throat, tongue or lips",
+              "Difficulty breathing, wheezing or a sudden hoarse voice",
+              "Trouble swallowing or a tight throat",
+              "Severe dizziness, fainting or confusion",
+              "Blue, grey or pale skin or lips",
+              "A child who is floppy or not responding as usual"
+            ],
+            "source": "NHS: Anaphylaxis",
+            "source_url": "https://www.nhs.uk/conditions/anaphylaxis/"
+          }
+        }
+      ],
+      "tie": "In the Sihtak app you can log allergy flare-ups and what came before them, such as dust, perfume or a food, so your triggers become clear over time. You can also save your medicines and set reminders for a daily nasal spray, and record any drug or food allergy in your health profile so it is ready when you see a doctor.",
+      "faqs": [
+        {
+          "q": "Which allergy tablets do not cause drowsiness?",
+          "a": "Second-generation antihistamines such as fexofenadine, loratadine and desloratadine are the least likely to cause drowsiness. Cetirizine and levocetirizine also work well, but some people feel mildly sleepy on them. Older medicines such as chlorphenamine and promethazine clearly cause drowsiness."
+        },
+        {
+          "q": "What is the difference between loratadine and cetirizine?",
+          "a": "Both are second-generation antihistamines that ease sneezing, itching and a runny nose. Cetirizine works quickly but makes a larger share of people drowsy, while loratadine is less sedating. Neither is clearly better for everyone, so you may need to try both."
+        },
+        {
+          "q": "Can I drive after taking an allergy tablet?",
+          "a": "With second-generation medicines such as fexofenadine and loratadine, most people can drive safely. First-generation medicines such as diphenhydramine impaired driving more than alcohol in one trial, even in people who did not feel sleepy. Check the active ingredient before you drive."
+        },
+        {
+          "q": "What is the best medicine for a dust allergy?",
+          "a": "No single medicine is best for everyone. A second-generation tablet usually handles sneezing and itching, and if your nose is blocked all season a steroid nasal spray usually works better than tablets. Cutting down on dust exposure and rinsing the nose with salt water remain a core part of treatment."
+        },
+        {
+          "q": "Is there a safe allergy medicine for children?",
+          "a": "There are second-generation syrups such as loratadine and cetirizine, each with a minimum age stated in its leaflet, and the dose is set by a doctor or pharmacist by age or weight. Avoid old sedating syrups in young children, and promethazine must not be given under two. Check with a doctor before giving any allergy medicine to a child under two."
+        },
+        {
+          "q": "Are allergy nasal sprays addictive?",
+          "a": "Steroid nasal sprays such as fluticasone and mometasone are not addictive and can be used long term as your doctor advises. The sprays that cause rebound congestion are decongestants such as oxymetazoline when used for more than a few days. Do not confuse the two types."
+        },
+        {
+          "q": "Which allergy medicine is best in pregnancy?",
+          "a": "The NHS says loratadine is usually recommended if an antihistamine is needed during pregnancy. Even so, ask your doctor or pharmacist before taking any medicine, especially in the early months. Simple measures such as salt water nasal rinses are worth trying before tablets."
+        },
+        {
+          "q": "Is an allergy tablet enough for swelling and breathing difficulty?",
+          "a": "No. Throat swelling, difficulty breathing or fainting after a food, sting or medicine may be anaphylaxis, which is life threatening. The first treatment is an adrenaline injection and an ambulance straight away, and an allergy tablet does not replace either."
+        }
+      ]
+    }
+  }
+}

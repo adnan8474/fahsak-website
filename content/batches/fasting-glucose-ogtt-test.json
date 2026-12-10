@@ -1,0 +1,523 @@
+{
+  "slug": "fasting-glucose-ogtt-test",
+  "category": "lab-tests",
+  "chip_ar": "فهم التحاليل",
+  "chip_en": "Understanding Lab Tests",
+  "date_iso": "2026-12-03",
+  "sources": [
+    {
+      "label": "American Diabetes Association Professional Practice Committee: 2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2025, Diabetes care, 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39651986/"
+    },
+    {
+      "label": "Pinelli NR, Jantz AS, Martin ET et al: Sensitivity and specificity of glycated hemoglobin as a diagnostic test for diabetes and prediabetes in Arabs, The Journal of clinical endocrinology and metabolism, 2011",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21849526/"
+    },
+    {
+      "label": "Alkandari A, Longenecker JC, Barengo NC et al: The prevalence of pre-diabetes and diabetes in the Kuwaiti adult population in 2014, Diabetes research and clinical practice, 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30179683/"
+    },
+    {
+      "label": "Crowe SM, Mastrobattista JM, Monga M et al: Oral glucose tolerance test and the preparatory diet, American journal of obstetrics and gynecology, 2000",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10819825/"
+    },
+    {
+      "label": "Bonetti G, Cancelli V, Coccoli G et al: Which sample tube should be used for routine glucose determination?, Primary care diabetes, 2016",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26657574/"
+    },
+    {
+      "label": "Bergman M, Manco M, Satman I et al: International Diabetes Federation Position Statement on the 1-hour post-load plasma glucose for the diagnosis of intermediate hyperglycaemia and type 2 diabetes, Diabetes research and clinical practice, 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38458916/"
+    },
+    {
+      "label": "World Health Organization: Diabetes fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes"
+    }
+  ],
+  "content": {
+    "ar": {
+      "title": "تحليل السكر الصائم والفاطر ومنحنى السكر: جدول المعدل الطبيعي",
+      "desc": "السكر الصائم الطبيعي أقل من 100 mg/dL (5.6 mmol/L)، وبعد ساعتين من منحنى السكر أقل من 140. جدول بالوحدتين، وكيف تستعد للتحليل، وأخطاء ترفع النتيجة كذبا.",
+      "keywords": "تحليل السكر الصائم, السكر الصايم, معدل السكر الطبيعي, السكر الفاطر, السكر العشوائي, منحنى السكر, اختبار تحمل الجلوكوز, السكر بعد الأكل بساعتين, FBS, OGTT",
+      "h1": "تحليل السكر الصائم والفاطر ومنحنى السكر: المعدلات الطبيعية بالوحدتين، وكيف تستعد حتى لا تخدعك النتيجة",
+      "takeaways": [
+        "السكر الصائم الطبيعي من 70 إلى 99 mg/dL، ومن 100 إلى 125 ما قبل السكري، و126 فأكثر في تحليلين يعني السكري.",
+        "في منحنى السكر، القراءة بعد ساعتين أقل من 140 mg/dL طبيعية، ومن 140 إلى 199 ضعف تحمل للجلوكوز، و200 فأكثر سكري.",
+        "مختبرات الخليج تكتب النتيجة غالبا بالـ mmol/L، ولتحويلها إلى mg/dL اضرب الرقم في 18.",
+        "صم 8 إلى 12 ساعة واشرب الماء، ولا تتبع حمية قاسية قبل منحنى السكر، ولا تمشِ أو تدخن أثناء الانتظار.",
+        "قراءة مرتفعة واحدة ليست تشخيصا، فالسكري يتأكد بتحليل ثان إلا عند وجود أعراض واضحة."
+      ],
+      "sections": [
+        {
+          "h2": "كم معدل السكر الطبيعي في الدم؟",
+          "paras": [
+            "معدل السكر الصائم الطبيعي بين 70 و99 mg/dL، أي من 3.9 إلى 5.5 mmol/L. إذا كانت نتيجتك بين 100 و125 mg/dL فهذا يسمى ضعف السكر الصائم أو مرحلة ما قبل السكري، وإذا كانت 126 mg/dL (7.0 mmol/L) أو أكثر في تحليلين منفصلين فهذا يعني السكري. أما السكر الفاطر أو العشوائي، أي المأخوذ في أي وقت دون صيام، فلا يُشخّص به السكري إلا إذا بلغ 200 mg/dL أو أكثر مع أعراض واضحة.",
+            "أول ما تنظر إليه في ورقة التحليل هو الوحدة. مختبرات مصر وسوريا ولبنان والأردن والعراق تكتب السكر غالبا بالـ mg/dL، فيظهر رقم مثل 95. أما مختبرات السعودية والإمارات والكويت وقطر فكثيرا ما تكتبه بالـ mmol/L، فيظهر الرقم نفسه على شكل 5.3. للتحويل اضرب رقم الـ mmol/L في 18 تقريبا، أو اقسم رقم الـ mg/dL على 18.",
+            "قد تجد في بعض المصادر أن حد السكر الصائم الطبيعي هو 110 لا 100. هذا ليس خطأ، بل اختلاف بين الجهات: منظمة الصحة العالمية تعتبر ضعف السكر الصائم من 110 mg/dL (6.1 mmol/L)، بينما تبدأ الجمعية الأمريكية للسكري من 100. لذلك إذا كانت نتيجتك 104 فقد يكتب مختبر بجانبها طبيعي ويكتب آخر مرتفع، والأهم أن تتعامل معها كإشارة مبكرة تستحق الانتباه. المسح الوطني الكويتي عام 2014 مثلا استخدم حد منظمة الصحة العالمية 6.1 mmol/L، ومع ذلك وجد أن 19.4% من البالغين في مرحلة ما قبل السكري، وأن 41.5% من المصابين بالسكري لم يكونوا يعلمون بإصابتهم."
+          ],
+          "visual": {
+            "type": "range-scale",
+            "title": "أين يقع سكر الصائم عندك؟",
+            "label": "سكر الصائم",
+            "unit": "mg/dL",
+            "min": 40,
+            "max": 200,
+            "zones": [
+              {
+                "to": 70,
+                "tone": "warn",
+                "label": "منخفض"
+              },
+              {
+                "to": 100,
+                "tone": "good",
+                "label": "طبيعي"
+              },
+              {
+                "to": 126,
+                "tone": "warn",
+                "label": "ما قبل السكري"
+              },
+              {
+                "to": 200,
+                "tone": "bad",
+                "label": "سكري"
+              }
+            ],
+            "marker": {
+              "value": 108,
+              "label": "مثال: 108"
+            },
+            "source": "الجمعية الأمريكية للسكري، معايير الرعاية 2025",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/39651986/"
+          }
+        },
+        {
+          "h2": "جدول السكر الطبيعي: الصائم والفاطر وبعد الأكل ومنحنى السكر",
+          "paras": [
+            "هناك أربعة تحاليل يخلط الناس بينها كثيرا. سكر الصائم (FBS أو FPG) يؤخذ بعد صيام 8 ساعات على الأقل. السكر العشوائي (RBS) يؤخذ في أي وقت. السكر بعد الأكل بساعتين (2hPP) يؤخذ بعد وجبة عادية، وهو تحليل غير موحد لأن الوجبات تختلف. أما منحنى السكر أو اختبار تحمل الجلوكوز الفموي (OGTT) فهو الوحيد الذي يعطيك كمية سكر ثابتة هي 75 غراما، ولذلك هو المعتمد للتشخيص.",
+            "الجدول التالي يجمع الحدود المعتمدة بالوحدتين. لاحظ أن السكر بعد الأكل بساعتين يُستخدم أكثر لمتابعة مريض السكري، والهدف الشائع لمعظم المرضى أن يبقى أقل من 180 mg/dL بعد الوجبة، بينما يكون عند الشخص السليم غالبا أقل من 140.",
+            "إذا كانت أرقامك في عمودين مختلفين، كأن يكون الصائم طبيعيا والقراءة بعد ساعتين مرتفعة، فهذا وارد جدا وله معنى. بعض الناس يبدأ عندهم الخلل بعد الأكل قبل أن يظهر في الصيام بسنوات، وهؤلاء لا يكشفهم إلا منحنى السكر."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "حدود السكر الطبيعي وما قبل السكري والسكري",
+            "head": [
+              "التحليل",
+              "طبيعي",
+              "ما قبل السكري",
+              "سكري"
+            ],
+            "rows": [
+              [
+                "سكر الصائم",
+                "أقل من 100 mg/dL (5.6 mmol/L)",
+                "100 إلى 125 (5.6 إلى 6.9)",
+                "126 فأكثر (7.0)"
+              ],
+              [
+                "منحنى السكر بعد ساعتين",
+                "أقل من 140 mg/dL (7.8 mmol/L)",
+                "140 إلى 199 (7.8 إلى 11.0)",
+                "200 فأكثر (11.1)"
+              ],
+              [
+                "السكر العشوائي",
+                "لا يوجد حد للتشخيص",
+                "لا يوجد حد",
+                "200 فأكثر مع أعراض"
+              ],
+              [
+                "HbA1c",
+                "أقل من 5.7%",
+                "5.7% إلى 6.4%",
+                "6.5% فأكثر"
+              ]
+            ],
+            "source": "الجمعية الأمريكية للسكري، معايير الرعاية 2025",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/39651986/"
+          }
+        },
+        {
+          "h2": "كم ساعة صيام قبل تحليل السكر؟ وهل يسمح بالماء؟",
+          "paras": [
+            "الصيام المطلوب 8 ساعات على الأقل، والأفضل بين 8 و12 ساعة. الصيام أطول من 14 ساعة قد يربك النتيجة بدلا من أن يحسنها، لأن الجسم يبدأ بإطلاق هرمونات ترفع السكر من مخازن الكبد. لذلك فإن أنسب ترتيب لمعظم الناس عشاء خفيف في الثامنة أو التاسعة مساء، ثم التحليل بين السابعة والعاشرة صباحا.",
+            "الماء العادي مسموح، بل مفيد لأنه يسهل سحب الدم. أما الشاي والقهوة، حتى بلا سكر، والعصير والعلكة والنعناع والسجائر والأرجيلة، فكلها ممنوعة قبل تحليل الصائم. القهوة السوداء قد ترفع السكر قليلا عند بعض الناس، والتدخين يرفعه بوضوح، وقطعة علكة محلاة تكفي لإفساد التحليل.",
+            "إذا كنت تتناول أدوية للسكري أو الإنسولين، فلا تأخذ جرعة الصباح ثم تصوم، لأن ذلك قد يسبب هبوطا خطيرا. اسأل طبيبك مسبقا عن الطريقة، وخذ أدويتك معك لتتناولها بعد سحب العينة مع الإفطار. أما الأدوية الأخرى كأدوية الضغط والغدة فتؤخذ عادة بقليل من الماء، إلا إذا قال الطبيب غير ذلك."
+          ]
+        },
+        {
+          "h2": "منحنى السكر: كيف يُجرى وكيف تستعد له؟",
+          "paras": [
+            "يبدأ منحنى السكر بسحب عينة صائمة، ثم تشرب محلولا يحتوي 75 غراما من الجلوكوز خلال خمس دقائق، ثم تُسحب عينة بعد ساعتين، وأحيانا بعد ساعة أيضا. المحلول حلو جدا، وقد يسبب غثيانا خفيفا. إذا تقيأت خلال الاختبار فأخبر الممرض، لأن الاختبار يصبح غير صالح ويجب إعادته في يوم آخر. وفي عام 2024 اقترح الاتحاد الدولي للسكري أن قراءة الساعة الأولى، إذا بلغت 155 mg/dL (8.6 mmol/L) أو أكثر، تكشف الخلل مبكرا، ولذلك قد ترى في بعض المختبرات عينة الساعة مكتوبة في التقرير.",
+            "أشيع خطأ في المنطقة أن يتبع الشخص حمية قاسية أو يقطع الخبز والأرز قبل التحليل بأيام أملا في نتيجة أفضل. هذا يعطي العكس، لأن الجسم الذي حُرم من النشويات يتعامل مع جرعة السكر المفاجئة بصعوبة فترتفع القراءة كذبا. المطلوب أن تأكل طعامك المعتاد بما فيه من نشويات في الأيام الثلاثة السابقة. وقد وجدت دراسة أمريكية صغيرة على حوامل عام 2000 أن إضافة حمية خاصة غنية بالنشويات لمن يأكلن طبيعيا لم تغير النتيجة، أي أن الأكل المعتاد يكفي.",
+            "أثناء الساعتين اجلس في المختبر. لا تخرج للمشي، ولا تصعد الدرج، ولا تدخن، ولا تأكل أو تشرب غير رشفات ماء. المشي يحرق السكر فيخفض القراءة، والتدخين والتوتر يرفعانها. خذ معك كتابا أو هاتفا مشحونا، ولا تحدد موعد الاختبار في يوم عمل مزدحم."
+          ],
+          "visual": {
+            "type": "steps",
+            "title": "خطوات الاستعداد لمنحنى السكر",
+            "items": [
+              "كل طعامك المعتاد بنشوياته في الأيام الثلاثة السابقة، بلا حمية قاسية",
+              "تناول عشاء خفيفا ثم صم 8 إلى 12 ساعة، والماء مسموح",
+              "أجّل التحليل إذا كنت مصابا بحمى أو التهاب حاد أو إسهال",
+              "أخبر المختبر بأدويتك، خاصة الكورتيزون ومدرات البول",
+              "اشرب المحلول خلال 5 دقائق ثم اجلس ساعتين دون مشي أو تدخين أو أكل",
+              "إذا تقيأت أثناء الاختبار فأخبرهم، ويعاد في يوم آخر"
+            ]
+          }
+        },
+        {
+          "h2": "أخطاء ترفع نتيجة تحليل السكر أو تخفضها كذبا",
+          "paras": [
+            "المرض الحاد يرفع السكر مؤقتا. الحمى والالتهابات والإسهال وحتى جراحة حديثة تجعل الجسم يفرز هرمونات التوتر، فترتفع القراءة عند شخص سليم. كذلك أدوية الكورتيزون، سواء حبوبا أو حقنا، وبعض مدرات البول وبعض أدوية الأمراض النفسية. إذا أُجري تحليلك في هذه الظروف، فأعده بعد التعافي قبل أن تبني عليه أي قرار.",
+            "هناك خطأ معاكس يحدث في المختبر نفسه. خلايا الدم تستمر في استهلاك السكر بعد سحب العينة، فإذا بقيت العينة ساعات دون فصل أو دون أنبوب حافظ، تنخفض القراءة كذبا. لهذا تستخدم المختبرات الجيدة أنبوبا خاصا للسكر يحتوي مادة الفلورايد، وقد قارنت دراسة إيطالية عام 2016 أنواع الأنابيب لهذا السبب تحديدا. إذا سحبت العينة في عيادة وأرسلت إلى مختبر بعيد، فاسأل عن نوع الأنبوب ووقت الوصول.",
+            "وأخيرا، توقيت الصباح مهم. هرمونات الفجر ترفع السكر طبيعيا في الساعات الأولى من الصباح، والتحليل في الظهيرة بعد صيام طويل ليس كالتحليل في الصباح الباكر. النوم السيئ ليلة التحليل والتوتر الشديد قد يرفعان الرقم قليلا أيضا، فإن استطعت فاختر صباحا هادئا."
+          ]
+        },
+        {
+          "h2": "لماذا لا تكفي قراءة مرتفعة واحدة لتشخيص السكري؟",
+          "paras": [
+            "تحليل السكر صورة للحظة واحدة، وكل ما سبق من مرض أو دواء أو خطأ في العينة قد يغيرها. لهذا تشترط الإرشادات أن يتأكد التشخيص بتحليلين غير طبيعيين، إما التحليل نفسه مكررا في يوم آخر، أو تحليلين مختلفين مثل سكر صائم مرتفع وسكر تراكمي مرتفع. الاستثناء الوحيد هو وجود أعراض واضحة كالعطش والتبول ونقص الوزن مع سكر عشوائي 200 mg/dL أو أكثر.",
+            "وفي الاتجاه الآخر، نتيجة طبيعية واحدة لا تنفي الخلل تماما. في دراسة على 482 بالغا من أصول عربية في الولايات المتحدة نشرت عام 2011، أُجري لكل منهم سكر صائم ومنحنى سكر وسكر تراكمي. وجد الباحثون أن السكر التراكمي عند حد 6.5% لم يكشف إلا 19% ممن شُخّصوا بالسكري عن طريق تحاليل الجلوكوز. أي أن منحنى السكر يلتقط حالات كثيرة يفوتها غيره عند العرب تحديدا.",
+            "الخلاصة العملية: إذا كانت لديك عوامل خطر قوية، مثل زيادة الوزن أو أب أو أم مصاب أو سكري حمل سابق أو تكيس مبايض، وكان سكرك الصائم حدوديا، فاسأل طبيبك عن منحنى السكر بدلا من الاكتفاء بتحليل واحد."
+          ]
+        },
+        {
+          "h2": "جهاز قياس السكر المنزلي أم تحليل المختبر؟",
+          "paras": [
+            "جهاز القياس المنزلي يقيس السكر في دم الإصبع، والمختبر يقيسه في البلازما من دم الوريد. الأجهزة الحديثة معايرة لتقارب قراءة البلازما، لكن المعيار الدولي ISO 15197 يسمح لها بهامش خطأ يصل إلى 15 mg/dL عندما يكون السكر أقل من 100، وإلى 15% عندما يكون أعلى. أي أن قراءة 120 على الجهاز قد تعني فعليا أي رقم بين 102 و138 تقريبا.",
+            "لهذا السبب لا يُشخّص السكري بجهاز منزلي ولا بجهاز صيدلية. الجهاز ممتاز لمتابعة من شُخّص فعلا، ولمعرفة أثر وجبة معينة أو نشاط معين على سكرك، لكنه ليس أداة تشخيص. وإذا كان جهازك يعطي قراءات غريبة، فتحقق من تاريخ صلاحية الشرائط، ومن نظافة الإصبع وجفافه قبل الوخز، فبقايا التمر أو الفاكهة على الإصبع ترفع القراءة كثيرا.",
+            "إذا أردت مقارنة جهازك بالمختبر، فقِس بإصبعك في المختبر نفسه خلال دقائق من سحب الدم، ثم قارن. فرق 10% أو أقل مقبول تماما. ولمن يتابع سكره بانتظام، قد تكون أجهزة المراقبة المستمرة اللاصقة متاحة في بعض الدول، لكن كلفتها مرتفعة ولا تغطيها كل التأمينات."
+          ]
+        },
+        {
+          "h2": "منحنى السكر للحامل وقيمه المختلفة",
+          "paras": [
+            "تحليل سكري الحمل يُجرى عادة بين الأسبوع 24 و28، وحدوده أدق من حدود غير الحامل لأن ارتفاعا بسيطا يؤثر على الجنين. في الطريقة الأكثر استخداما تشرب الحامل 75 غراما من الجلوكوز، وتؤخذ ثلاث عينات: صائمة، وبعد ساعة، وبعد ساعتين، ويكفي أن تتجاوز قراءة واحدة حدها للتشخيص.",
+            "بعض المستشفيات في المنطقة ما زالت تستخدم طريقة الخطوتين، أي تحليل تحدٍّ بخمسين غراما دون صيام أولا، ثم منحنى بمئة غرام لمن تكون نتيجتها مرتفعة. الطريقتان معتمدتان، ولا داعي للقلق إذا اختلفت طريقة مختبرك عما قرأته، المهم أن تُقرأ النتيجة على الحدود الخاصة بالطريقة المستخدمة.",
+            "إذا كانت لديك عوامل خطر عالية، كسكري حمل سابق أو وزن مرتفع أو مولود سابق كبير الحجم، فقد يطلب الطبيب الفحص في بداية الحمل أيضا. وتفاصيل سكري الحمل ومتابعته في مقالنا الخاص به."
+          ],
+          "visuals": [
+            {
+              "type": "table",
+              "title": "حدود منحنى السكر للحامل (75 غراما)",
+              "head": [
+                "التوقيت",
+                "mg/dL",
+                "mmol/L"
+              ],
+              "rows": [
+                [
+                  "صائم",
+                  "92 فأكثر",
+                  "5.1 فأكثر"
+                ],
+                [
+                  "بعد ساعة",
+                  "180 فأكثر",
+                  "10.0 فأكثر"
+                ],
+                [
+                  "بعد ساعتين",
+                  "153 فأكثر",
+                  "8.5 فأكثر"
+                ]
+              ],
+              "source": "الجمعية الأمريكية للسكري، معايير الرعاية 2025",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/39651986/"
+            },
+            {
+              "type": "callout",
+              "tone": "bad",
+              "title": "اطلب مساعدة عاجلة إذا",
+              "items": [
+                "قرأ الجهاز أقل من 70 mg/dL مع تعرق ورجفة وتشوش لا تتحسن بعد سكر سريع",
+                "فقد شخص مصاب بالسكري وعيه أو أصيب بنوبة تشنج",
+                "قراءة أعلى من 300 mg/dL مع قيء أو ألم بطن أو تنفس سريع",
+                "عطش شديد وتبول كثير ونقص وزن سريع عند طفل",
+                "دوخة أو إغماء أثناء منحنى السكر"
+              ]
+            }
+          ]
+        }
+      ],
+      "tie": "في تطبيق صحتك يمكنك تصوير ورقة تحليل السكر بماسح المختبر، فيحفظ الرقم ويحوّله بين mg/dL و mmol/L تلقائيا، ويرسم قراءات جهازك المنزلي إلى جانب تحاليل المختبر لترى الصورة كاملة. واسأل المساعد الذكي عن معنى نتيجتك قبل زيارة الطبيب. يبقى ذلك عونا لك، لا بديلا عن طبيبك.",
+      "faqs": [
+        {
+          "q": "كم معدل السكر الطبيعي للصائم؟",
+          "a": "من 70 إلى 99 mg/dL، أي من 3.9 إلى 5.5 mmol/L. القراءة من 100 إلى 125 تعني مرحلة ما قبل السكري، و126 فأكثر في تحليلين تعني السكري."
+        },
+        {
+          "q": "كم معدل السكر الطبيعي بعد الأكل بساعتين؟",
+          "a": "عند الشخص السليم يكون غالبا أقل من 140 mg/dL (7.8 mmol/L). ولمريض السكري يكون الهدف الشائع أقل من 180 mg/dL بعد الوجبة، حسب ما يحدده الطبيب."
+        },
+        {
+          "q": "هل يجوز شرب الماء قبل تحليل السكر الصائم؟",
+          "a": "نعم، الماء العادي مسموح ومفيد. الممنوع هو الشاي والقهوة والعصير والعلكة والتدخين، لأنها قد ترفع السكر أو تحفز الجسم فتفسد النتيجة."
+        },
+        {
+          "q": "هل الصيام 14 ساعة أفضل لتحليل السكر؟",
+          "a": "لا. الصيام المطلوب من 8 إلى 12 ساعة. الصيام الأطول من 14 ساعة قد يدفع الكبد لإطلاق السكر من مخازنه، فتختلط الصورة بدلا من أن تتضح."
+        },
+        {
+          "q": "ما الفرق بين السكر الفاطر والسكر العشوائي؟",
+          "a": "في الاستعمال الشائع يقصد بالسكر الفاطر سكرا يؤخذ دون صيام، وهو قريب من السكر العشوائي. لا يشخص به السكري إلا إذا بلغ 200 mg/dL أو أكثر مع أعراض واضحة."
+        },
+        {
+          "q": "هل أتبع حمية قبل منحنى السكر؟",
+          "a": "لا. كل طعامك المعتاد بما فيه من خبز وأرز في الأيام الثلاثة السابقة. الحمية القاسية قبل الاختبار قد ترفع القراءة كذبا لأن الجسم يتعامل مع جرعة السكر المفاجئة بصعوبة."
+        },
+        {
+          "q": "كيف أحول السكر من mmol/L إلى mg/dL؟",
+          "a": "اضرب رقم الـ mmol/L في 18 تقريبا. مثلا 7.0 mmol/L تساوي نحو 126 mg/dL. وللعكس اقسم رقم الـ mg/dL على 18."
+        },
+        {
+          "q": "هل قراءة جهاز السكر المنزلي دقيقة؟",
+          "a": "دقيقة بما يكفي للمتابعة اليومية، لكن المعيار الدولي يسمح لها بهامش خطأ يصل إلى 15%. لذلك لا يشخص السكري بجهاز منزلي، بل بتحليل في المختبر."
+        }
+      ]
+    },
+    "en": {
+      "title": "Fasting, Random and 2-Hour Glucose Test: Normal Values",
+      "desc": "Normal fasting glucose is below 100 mg/dL (5.6 mmol/L), and below 140 two hours into a glucose tolerance test. Values in both units, how to prepare, and mistakes to avoid.",
+      "keywords": "fasting blood sugar test, fasting glucose normal range, random blood sugar, oral glucose tolerance test, ogtt normal values, 2 hour postprandial glucose, fbs test, glucose mmol/l to mg/dl, how long to fast for glucose test",
+      "h1": "Fasting, random and 2-hour glucose tests: normal values in both units, and how to prepare so the result does not mislead you",
+      "takeaways": [
+        "Normal fasting glucose is 70 to 99 mg/dL, 100 to 125 is prediabetes, and 126 or more on two tests means diabetes.",
+        "In a glucose tolerance test, a 2-hour reading below 140 mg/dL is normal, 140 to 199 is impaired tolerance, and 200 or more is diabetes.",
+        "Gulf labs often report glucose in mmol/L. Multiply by 18 to convert to mg/dL.",
+        "Fast for 8 to 12 hours with water allowed, do not crash diet before a glucose tolerance test, and do not walk or smoke while you wait.",
+        "One high reading is not a diagnosis. Diabetes is confirmed with a second test unless you have clear symptoms."
+      ],
+      "sections": [
+        {
+          "h2": "What is a normal blood sugar level?",
+          "paras": [
+            "A normal fasting glucose is between 70 and 99 mg/dL, or 3.9 to 5.5 mmol/L. A result between 100 and 125 mg/dL is called impaired fasting glucose, or prediabetes, and 126 mg/dL (7.0 mmol/L) or more on two separate tests means diabetes. A random glucose, taken at any time without fasting, only diagnoses diabetes when it reaches 200 mg/dL or more together with clear symptoms.",
+            "The first thing to check on your report is the unit. Labs in Egypt, Syria, Lebanon, Jordan and Iraq usually report glucose in mg/dL, so you see a number like 95. Labs in Saudi Arabia, the UAE, Kuwait and Qatar often use mmol/L, so the same result appears as 5.3. To convert, multiply the mmol/L figure by about 18, or divide the mg/dL figure by 18.",
+            "Some sources give the upper limit of normal fasting glucose as 110 rather than 100. That is not a mistake but a difference between bodies: the World Health Organization starts impaired fasting glucose at 110 mg/dL (6.1 mmol/L), while the American Diabetes Association starts at 100. So a result of 104 may be marked normal by one lab and high by another. What matters is treating it as an early signal worth attention. Kuwait's 2014 national survey, for example, used the WHO threshold of 6.1 mmol/L and still found 19.4% of adults in the prediabetes range, while 41.5% of those with diabetes did not know they had it."
+          ],
+          "visual": {
+            "type": "range-scale",
+            "title": "Where your fasting glucose sits",
+            "label": "Fasting glucose",
+            "unit": "mg/dL",
+            "min": 40,
+            "max": 200,
+            "zones": [
+              {
+                "to": 70,
+                "tone": "warn",
+                "label": "Low"
+              },
+              {
+                "to": 100,
+                "tone": "good",
+                "label": "Normal"
+              },
+              {
+                "to": 126,
+                "tone": "warn",
+                "label": "Prediabetes"
+              },
+              {
+                "to": 200,
+                "tone": "bad",
+                "label": "Diabetes"
+              }
+            ],
+            "marker": {
+              "value": 108,
+              "label": "Example: 108"
+            },
+            "source": "American Diabetes Association, Standards of Care 2025",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/39651986/"
+          }
+        },
+        {
+          "h2": "Normal blood sugar chart: fasting, random, after meals and OGTT",
+          "paras": [
+            "There are four tests people mix up all the time. Fasting glucose (FBS or FPG) is taken after at least 8 hours without food. Random glucose (RBS) is taken at any time. The 2-hour postprandial glucose (2hPP) is taken two hours after an ordinary meal, and it is not standardised because meals differ. The oral glucose tolerance test (OGTT) is the only one that gives everyone the same fixed dose of 75 grams of glucose, which is why it is the one used for diagnosis.",
+            "The table below brings the accepted thresholds together in both units. Note that the 2-hour after-meal reading is mostly used to monitor people who already have diabetes, and the usual target for most patients is below 180 mg/dL after a meal, while in a healthy person it is usually below 140.",
+            "If your numbers land in different columns, for example a normal fasting result and a high 2-hour result, that is very common and it means something. In some people the problem begins after meals years before it shows up in the fasting test, and only a glucose tolerance test will find them."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Normal, prediabetes and diabetes thresholds",
+            "head": [
+              "Test",
+              "Normal",
+              "Prediabetes",
+              "Diabetes"
+            ],
+            "rows": [
+              [
+                "Fasting glucose",
+                "Below 100 mg/dL (5.6 mmol/L)",
+                "100 to 125 (5.6 to 6.9)",
+                "126 or more (7.0)"
+              ],
+              [
+                "OGTT at 2 hours",
+                "Below 140 mg/dL (7.8 mmol/L)",
+                "140 to 199 (7.8 to 11.0)",
+                "200 or more (11.1)"
+              ],
+              [
+                "Random glucose",
+                "No diagnostic cut-off",
+                "No cut-off",
+                "200 or more with symptoms"
+              ],
+              [
+                "HbA1c",
+                "Below 5.7%",
+                "5.7% to 6.4%",
+                "6.5% or more"
+              ]
+            ],
+            "source": "American Diabetes Association, Standards of Care 2025",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/39651986/"
+          }
+        },
+        {
+          "h2": "How many hours should I fast before a glucose test, and is water allowed?",
+          "paras": [
+            "You need to fast for at least 8 hours, and ideally between 8 and 12. Fasting for longer than 14 hours can muddy the result rather than improve it, because the body starts releasing hormones that push glucose out of the liver's stores. For most people the best arrangement is a light dinner at eight or nine in the evening, then the test between seven and ten in the morning.",
+            "Plain water is allowed, and it actually helps because it makes the blood draw easier. Tea and coffee, even without sugar, juice, chewing gum, mints, cigarettes and shisha are all off limits before a fasting test. Black coffee can nudge glucose up in some people, smoking raises it clearly, and a single piece of sweetened gum is enough to spoil the test.",
+            "If you take diabetes tablets or insulin, do not take your morning dose and then keep fasting, because that can cause a dangerous low. Ask your doctor in advance how to handle it, and bring your medicines with you to take with breakfast after the sample is drawn. Other medicines, such as blood pressure or thyroid tablets, are usually taken with a little water unless your doctor says otherwise."
+          ]
+        },
+        {
+          "h2": "Glucose tolerance test: how it works and how to prepare",
+          "paras": [
+            "The test starts with a fasting blood sample. You then drink a solution containing 75 grams of glucose within five minutes, and another sample is taken two hours later, sometimes at one hour as well. The drink is very sweet and can cause mild nausea. If you vomit during the test, tell the nurse, because the test is no longer valid and has to be repeated on another day. In 2024 the International Diabetes Federation proposed that a 1-hour reading of 155 mg/dL (8.6 mmol/L) or more already signals early trouble, so some labs now print the 1-hour sample on the report as well.",
+            "The most common mistake in our region is going on a strict diet, or cutting out bread and rice, for several days before the test in the hope of a better result. It does the opposite. A body deprived of carbohydrate handles the sudden sugar load poorly, and the reading comes out falsely high. What you need is to eat your usual food, carbohydrates included, for the three days beforehand. A small American study in pregnant women published in 2000 found that adding a special high-carbohydrate diet in women who were already eating normally did not change the result, so your ordinary diet is enough.",
+            "During the two hours, stay seated at the lab. Do not go out for a walk, do not climb stairs, do not smoke, and do not eat or drink anything but sips of water. Walking burns glucose and lowers the reading, while smoking and stress raise it. Bring a book or a charged phone, and do not book the test on a busy working day."
+          ],
+          "visual": {
+            "type": "steps",
+            "title": "Preparing for a glucose tolerance test",
+            "items": [
+              "Eat your normal diet, carbohydrates included, for three days. No crash diets",
+              "Have a light dinner, then fast for 8 to 12 hours. Water is allowed",
+              "Postpone the test if you have a fever, an acute infection or diarrhoea",
+              "Tell the lab about your medicines, especially steroids and diuretics",
+              "Drink the solution within 5 minutes, then sit for two hours without walking, smoking or eating",
+              "If you vomit during the test, tell the staff. It will be repeated another day"
+            ]
+          }
+        },
+        {
+          "h2": "Mistakes that make a glucose result falsely high or low",
+          "paras": [
+            "Acute illness raises glucose temporarily. Fever, infections, diarrhoea and even recent surgery make the body release stress hormones, and the reading goes up in someone who is otherwise healthy. Steroid medicines do the same, whether tablets or injections, as do some diuretics and some psychiatric medicines. If your test was done in these circumstances, repeat it after you recover before you base any decision on it.",
+            "There is an opposite error that happens inside the lab. Blood cells keep using up glucose after the sample is drawn, so if a tube sits for hours without being separated or without a preservative, the reading drops falsely. That is why good labs use a dedicated glucose tube containing fluoride, and an Italian study in 2016 compared tube types for exactly this reason. If your blood is drawn at a clinic and sent to a distant lab, ask what tube is used and how long it takes to arrive.",
+            "Finally, morning timing matters. Hormones released around dawn naturally raise glucose in the early morning hours, and a test taken at midday after a very long fast is not the same as one taken early. A poor night's sleep before the test and severe stress can also push the number up slightly, so choose a calm morning if you can."
+          ]
+        },
+        {
+          "h2": "Why one high reading is not enough to diagnose diabetes",
+          "paras": [
+            "A glucose test is a snapshot of one moment, and illness, medicines or a sample error can all change it. That is why guidelines require two abnormal results to confirm a diagnosis, either the same test repeated on another day, or two different tests such as a high fasting glucose and a high HbA1c. The only exception is clear symptoms such as thirst, frequent urination and weight loss together with a random glucose of 200 mg/dL or more.",
+            "In the other direction, one normal result does not fully rule out a problem. In a 2011 study of 482 adults of Arab origin living in the United States, everyone had a fasting glucose, a glucose tolerance test and an HbA1c. The researchers found that HbA1c at the 6.5% cut-off detected only 19% of the people diagnosed with diabetes by the glucose tests. In other words, the glucose tolerance test catches many cases that other tests miss, and this applies to Arab populations in particular.",
+            "The practical lesson: if you have strong risk factors, such as excess weight, a parent with diabetes, previous gestational diabetes or polycystic ovary syndrome, and your fasting glucose is borderline, ask your doctor about a glucose tolerance test rather than relying on a single result."
+          ]
+        },
+        {
+          "h2": "Home glucose meter or lab test?",
+          "paras": [
+            "A home meter measures glucose in a drop of finger blood, while the lab measures it in plasma from a vein. Modern meters are calibrated to approximate the plasma value, but the international standard ISO 15197 allows them a margin of error of up to 15 mg/dL when glucose is below 100, and up to 15% above that. A meter reading of 120 could therefore mean anything from about 102 to 138.",
+            "That is why diabetes is never diagnosed with a home or pharmacy meter. A meter is excellent for monitoring someone already diagnosed, and for seeing how a particular meal or activity affects your glucose, but it is not a diagnostic tool. If your meter gives strange readings, check the expiry date on the strips and make sure your finger is clean and dry before you prick it, because traces of dates or fruit on the skin push the reading up sharply.",
+            "If you want to compare your meter with the lab, test a finger at the lab within minutes of the blood draw and compare the two. A difference of 10% or less is perfectly acceptable. For people who monitor regularly, continuous glucose sensors are available in some countries, but they are expensive and not every insurer covers them."
+          ]
+        },
+        {
+          "h2": "Glucose tolerance test in pregnancy and its different cut-offs",
+          "paras": [
+            "The test for gestational diabetes is usually done between weeks 24 and 28, and its cut-offs are tighter than outside pregnancy because even a modest rise affects the baby. In the most widely used method, the mother drinks 75 grams of glucose and three samples are taken: fasting, at one hour and at two hours. A single reading above its threshold is enough for the diagnosis.",
+            "Some hospitals in the region still use a two-step method, starting with a 50 gram challenge test without fasting, followed by a 100 gram tolerance test for women whose first result is high. Both methods are accepted, so there is no need to worry if your lab's method differs from what you have read. What matters is that the result is read against the cut-offs for the method actually used.",
+            "If you have high risk factors, such as previous gestational diabetes, a high body weight or a previous large baby, your doctor may also test early in pregnancy. Our guide to gestational diabetes covers diagnosis and follow-up in detail."
+          ],
+          "visuals": [
+            {
+              "type": "table",
+              "title": "Pregnancy glucose tolerance test cut-offs (75 g)",
+              "head": [
+                "Timing",
+                "mg/dL",
+                "mmol/L"
+              ],
+              "rows": [
+                [
+                  "Fasting",
+                  "92 or more",
+                  "5.1 or more"
+                ],
+                [
+                  "At 1 hour",
+                  "180 or more",
+                  "10.0 or more"
+                ],
+                [
+                  "At 2 hours",
+                  "153 or more",
+                  "8.5 or more"
+                ]
+              ],
+              "source": "American Diabetes Association, Standards of Care 2025",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/39651986/"
+            },
+            {
+              "type": "callout",
+              "tone": "bad",
+              "title": "Get urgent help if",
+              "items": [
+                "A meter reads below 70 mg/dL with sweating, shaking and confusion that do not improve after fast sugar",
+                "Someone with diabetes loses consciousness or has a seizure",
+                "A reading above 300 mg/dL comes with vomiting, abdominal pain or fast breathing",
+                "A child has intense thirst, heavy urination and rapid weight loss",
+                "You feel faint or collapse during a glucose tolerance test"
+              ]
+            }
+          ]
+        }
+      ],
+      "tie": "In the Sihtak app you can photograph your glucose report with the lab scanner. It saves the number, converts between mg/dL and mmol/L automatically, and charts your home meter readings alongside your lab results so you see the whole picture. Ask the AI assistant what your result means before your appointment. It is there to help you, not to replace your doctor.",
+      "faqs": [
+        {
+          "q": "What is a normal fasting blood sugar?",
+          "a": "Between 70 and 99 mg/dL, or 3.9 to 5.5 mmol/L. A reading from 100 to 125 means prediabetes, and 126 or more on two tests means diabetes."
+        },
+        {
+          "q": "What is a normal blood sugar two hours after eating?",
+          "a": "In a healthy person it is usually below 140 mg/dL (7.8 mmol/L). For people with diabetes, the usual target is below 180 mg/dL after a meal, as agreed with their doctor."
+        },
+        {
+          "q": "Can I drink water before a fasting glucose test?",
+          "a": "Yes, plain water is allowed and helpful. What is not allowed is tea, coffee, juice, chewing gum and smoking, because they can raise glucose or stimulate the body and spoil the result."
+        },
+        {
+          "q": "Is a 14-hour fast better for a glucose test?",
+          "a": "No. The recommended fast is 8 to 12 hours. Fasting beyond 14 hours can make the liver release stored glucose, which blurs the picture rather than clarifying it."
+        },
+        {
+          "q": "What is a random blood sugar test?",
+          "a": "It is a glucose test taken at any time without fasting. It only diagnoses diabetes when it reaches 200 mg/dL or more together with clear symptoms such as thirst and weight loss."
+        },
+        {
+          "q": "Should I diet before a glucose tolerance test?",
+          "a": "No. Eat your normal food, including bread and rice, for the three days before. A strict diet before the test can make the reading falsely high because the body handles the sudden sugar load poorly."
+        },
+        {
+          "q": "How do I convert glucose from mmol/L to mg/dL?",
+          "a": "Multiply the mmol/L figure by about 18. For example, 7.0 mmol/L is about 126 mg/dL. To go the other way, divide the mg/dL figure by 18."
+        },
+        {
+          "q": "Are home glucose meters accurate?",
+          "a": "Accurate enough for daily monitoring, but the international standard allows a margin of error of up to 15%. That is why diabetes is diagnosed with a lab test, not a home meter."
+        }
+      ]
+    }
+  }
+}

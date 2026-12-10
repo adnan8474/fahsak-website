@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JGTTBKMM4G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JGTTBKMM4G');
+  </script>
+  <script src="/analytics.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insulin Resistance Test (HOMA-IR) | Sihtak</title>
+  <meta name="description" content="How to calculate HOMA-IR from fasting insulin and glucose with a worked example, why there is no single agreed normal value, and what genuinely improves insulin">
+  <meta name="keywords" content="insulin resistance test, homa-ir, homa-ir normal range, homa ir calculator, fasting insulin test, fasting insulin normal range, insulin resistance pcos, insulin resistance treatment, how to calculate homa-ir">
+  <meta name="author" content="Adnan Alrefai">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://www.sihtak.com/en/articles/insulin-resistance-homa-ir/">
+  <link rel="alternate" hreflang="ar" href="https://www.sihtak.com/articles/insulin-resistance-homa-ir/">
+  <link rel="alternate" hreflang="en" href="https://www.sihtak.com/en/articles/insulin-resistance-homa-ir/">
+  <link rel="alternate" hreflang="x-default" href="https://www.sihtak.com/articles/insulin-resistance-homa-ir/">
+  <meta property="og:title" content="Insulin Resistance Test (HOMA-IR): Normal Range and Formula">
+  <meta property="og:description" content="How to calculate HOMA-IR from fasting insulin and glucose with a worked example, why there is no single agreed normal value, and what genuinely improves insulin resistance.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.sihtak.com/en/articles/insulin-resistance-homa-ir/">
+  <meta property="og:image" content="https://www.sihtak.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Sihtak">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@sihtak_app">
+  <meta name="twitter:image" content="https://www.sihtak.com/og-image.png">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#ffffff" id="meta-theme-color">
+  <link rel="icon" type="image/png" href="/icon.png">
+  <link rel="apple-touch-icon" href="/icon.png">
+  <link rel="alternate" type="application/rss+xml" title="Sihtak" href="/articles/feed.xml">
+  <link rel="stylesheet" href="/style.css?v=2026121001">
+  <link rel="stylesheet" href="/articles/article.css?v=2026121001">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.sihtak.com/#org", "name": "Sihtak", "alternateName": "صحتك", "url": "https://www.sihtak.com", "logo": {"@type": "ImageObject", "url": "https://www.sihtak.com/icon.png"}, "sameAs": ["https://instagram.com/sihtak_app"], "parentOrganization": {"@type": "Organization", "name": "POCTIFY LTD", "url": "https://poctify.com"}}, {"@type": "Person", "@id": "https://www.sihtak.com/#adnan", "name": "Adnan Alrefai", "url": "https://www.sihtak.com/author/", "jobTitle": "Founder, Sihtak", "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "MSc Clinical Biochemistry"}, "knowsAbout": ["clinical biochemistry", "point-of-care testing", "laboratory information systems", "health informatics", "HL7", "medical laboratory diagnostics"], "memberOf": [{"@type": "Organization", "name": "Institute of Biomedical Science", "url": "https://www.ibms.org"}, {"@type": "Organization", "name": "Syrian Scientific Council", "alternateName": "المجلس العلمي السوري"}], "worksFor": {"@id": "https://www.sihtak.com/#org"}, "sameAs": ["https://www.adnanalrefai.net/", "https://www.wikidata.org/wiki/Q140467467", "https://orcid.org/0009-0004-1559-075X", "https://www.linkedin.com/in/adnan-alrefai-69a53842"]}, {"@type": "WebSite", "@id": "https://www.sihtak.com/#website", "url": "https://www.sihtak.com", "name": "Sihtak", "publisher": {"@id": "https://www.sihtak.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://www.sihtak.com/en/articles/insulin-resistance-homa-ir/#page", "url": "https://www.sihtak.com/en/articles/insulin-resistance-homa-ir/", "name": "The insulin resistance test (HOMA-IR): how to calculate it, what your number means, and what actually helps", "headline": "The insulin resistance test (HOMA-IR): how to calculate it, what your number means, and what actually helps", "description": "How to calculate HOMA-IR from fasting insulin and glucose with a worked example, why there is no single agreed normal value, and what genuinely improves insulin resistance.", "inLanguage": "en", "datePublished": "2026-11-29", "dateModified": "2026-11-29", "lastReviewed": "2026-11-29", "image": {"@type": "ImageObject", "url": "https://www.sihtak.com/og-image.png", "width": 1200, "height": 630}, "author": {"@id": "https://www.sihtak.com/#adnan"}, "publisher": {"@id": "https://www.sihtak.com/#org"}, "isPartOf": {"@id": "https://www.sihtak.com/#website"}, "audience": {"@type": "Patient"}, "isAccessibleForFree": true, "about": {"@type": "Thing", "name": "Understanding Lab Tests"}, "citation": [{"@type": "CreativeWork", "name": "Matthews DR, Hosker JP, Rudenski AS et al: Homeostasis model assessment: insulin resistance and beta-cell function from fasting plasma glucose and insulin concentrations in man, Diabetologia, 1985", "url": "https://pubmed.ncbi.nlm.nih.gov/3899825/"}, {"@type": "CreativeWork", "name": "Ghasemi A, Tohidi M, Derakhshan A et al: Cut-off points of homeostasis model assessment of insulin resistance, beta-cell function, and fasting serum insulin to identify future type 2 diabetes: Tehran Lipid and Glucose Study, Acta diabetologica, 2015", "url": "https://pubmed.ncbi.nlm.nih.gov/25794879/"}, {"@type": "CreativeWork", "name": "Tohidi M, Arbab P, Ghasemi A et al: Assay-dependent variability of serum insulin concentrations: a comparison of eight assays, Scandinavian journal of clinical and laboratory investigation, 2017", "url": "https://pubmed.ncbi.nlm.nih.gov/28150502/"}, {"@type": "CreativeWork", "name": "Bahijri SM, Alissa EM, Akbar DH et al: Estimation of insulin resistance in non-diabetic normotensive Saudi adults by QUICKI, HOMA-IR and modified QUICKI: a comparative study, Annals of Saudi medicine, 2010", "url": "https://pubmed.ncbi.nlm.nih.gov/20622341/"}, {"@type": "CreativeWork", "name": "Al-Jefout M, Alnawaiseh N, Al-Qtaitat A et al: Insulin resistance and obesity among infertile women with different polycystic ovary syndrome phenotypes, Scientific reports, 2017", "url": "https://pubmed.ncbi.nlm.nih.gov/28706269/"}, {"@type": "CreativeWork", "name": "Zuraikat FM, Laferrère B, Cheng B et al: Chronic Insufficient Sleep in Women Impairs Insulin Sensitivity Independent of Adiposity Changes: Results of a Randomized Trial, Diabetes care, 2024", "url": "https://pubmed.ncbi.nlm.nih.gov/37955852/"}, {"@type": "CreativeWork", "name": "Zarezadeh M, Musazadeh V, Foroumandi E et al: The effect of cinnamon supplementation on glycemic control in patients with type 2 diabetes or with polycystic ovary syndrome: an umbrella meta-analysis on interventional meta-analyses, Diabetology & metabolic syndrome, 2023", "url": "https://pubmed.ncbi.nlm.nih.gov/37316893/"}]}, {"@type": "FAQPage", "@id": "https://www.sihtak.com/en/articles/insulin-resistance-homa-ir/#faq", "mainEntity": [{"@type": "Question", "name": "What is a normal HOMA-IR?", "acceptedAnswer": {"@type": "Answer", "text": "There is no single agreed number. Below 2 is usually reassuring, above 3 usually points to insulin resistance, and the range between is a grey zone. Studies in different populations have set cut-offs from roughly 1.8 to 3."}}, {"@type": "Question", "name": "How do I calculate insulin resistance from my results?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply fasting insulin in µIU/mL by fasting glucose in mg/dL, then divide by 405. If glucose is in mmol/L, divide by 22.5 instead."}}, {"@type": "Question", "name": "What is a normal fasting insulin level?", "acceptedAnswer": {"@type": "Answer", "text": "The range printed by most labs runs from about 2 to 25 µIU/mL, but it differs between machines. On its own the number is of limited use, and it is best read together with fasting glucose to calculate HOMA-IR."}}, {"@type": "Question", "name": "Do I need to fast for an insulin resistance test?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for 8 to 12 hours, with water only. Insulin rises quickly after any food or sweet drink, which would make the result falsely high."}}, {"@type": "Question", "name": "Can insulin resistance be reversed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for many people it improves clearly with weight loss, exercise and enough sleep. Improvement can show in blood tests within three to six months, but the habits need to continue for it to last."}}, {"@type": "Question", "name": "Does insulin resistance mean I have diabetes?", "acceptedAnswer": {"@type": "Answer", "text": "No. Insulin resistance means your body needs more insulin to keep glucose normal. It does raise your risk of diabetes later, so regular fasting glucose and HbA1c checks are worthwhile."}}, {"@type": "Question", "name": "Does inositol treat insulin resistance?", "acceptedAnswer": {"@type": "Answer", "text": "Trials suggest a modest benefit in women with PCOS, but it does not replace weight loss and exercise. Discuss it with your doctor, and buy from a reliable source if you decide to use it."}}, {"@type": "Question", "name": "Can I have insulin resistance at a normal weight?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Belly fat matters more than total weight, so your weight can look fine while your waist is above 80 cm for women or 94 cm for men. Genetics, inactivity and short sleep also play a part."}}]}, {"@type": "BreadcrumbList", "@id": "https://www.sihtak.com/en/articles/insulin-resistance-homa-ir/#crumbs", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.sihtak.com/"}, {"@type": "ListItem", "position": 2, "name": "Articles", "item": "https://www.sihtak.com/en/articles/"}, {"@type": "ListItem", "position": 3, "name": "Understanding Lab Tests", "item": "https://www.sihtak.com/en/articles/c/lab-tests/"}, {"@type": "ListItem", "position": 4, "name": "The insulin resistance test (HOMA-IR): how to calculate it, what your number means, and what actually helps", "item": "https://www.sihtak.com/en/articles/insulin-resistance-homa-ir/"}]}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <script>(function(){var t=localStorage.getItem('sihtak-theme');if(t!=='dark'){document.documentElement.setAttribute('data-theme','light');}})();</script>
+</head>
+<body>
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/" class="nav-brand" aria-label="Sihtak Home">
+        <img src="/images/app-icon-112.webp" alt="" class="nav-logo" width="36" height="36">
+        <span class="nav-name">Sihtak</span>
+      </a>
+      <div class="nav-actions">
+        <a href="/en/articles/" class="art-nav-link">Articles</a>
+        <a href="/en/tools/" class="art-nav-link">Tools</a>
+        <button class="theme-btn" onclick="toggleTheme()" aria-label="Toggle light/dark mode"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-sun"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-moon" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+        <a class="lang-btn" href="/articles/insulin-resistance-homa-ir/" aria-label="Switch language">عربي</a>
+        <a href="https://play.google.com/store/apps/details?id=com.sihhati.app" class="btn btn-primary btn-sm" target="_blank" rel="noopener"><span>Download</span></a>
+      </div>
+    </div>
+  </nav>
+  <main class="art-page">
+    <nav class="art-crumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/en/articles/">Articles</a></li>
+        <li><a href="/en/articles/c/lab-tests/">Understanding Lab Tests</a></li>
+        <li><span aria-current="page">The insulin resistance test (HOMA-IR): how to calculate it, what your number means, and what actually helps</span></li>
+      </ol>
+    </nav>
+    <header class="art-hero">
+      <img src="/images/dna-helix.svg" alt="" class="hero-deco" aria-hidden="true" width="200" height="600">
+      <div class="art-hero-inner reveal">
+        <div class="art-hero-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg></div>
+        <a class="art-chip" href="/en/articles/c/lab-tests/">Understanding Lab Tests</a>
+        <h1>The insulin resistance test (HOMA-IR): how to calculate it, what your number means, and what actually helps</h1>
+        <p class="art-meta">By <bdi><strong>Adnan Alrefai</strong></bdi> · 29 November 2026 · 8 min read</p>
+      </div>
+    </header>
+    <article class="art-body">
+      <aside class="art-takeaways reveal">
+        <h2>In short</h2>
+        <ul>
+          <li>HOMA-IR is calculated by multiplying fasting insulin by fasting glucose in mg/dL, then dividing by 405.</li>
+          <li>There is no single agreed normal value, and published cut-offs range from roughly 1.8 to 3 depending on the population and the lab.</li>
+          <li>The insulin test itself varies between machines, so do not compare two numbers from two different labs.</li>
+          <li>Waist size, dark skin patches on the neck and polycystic ovary syndrome tell you more than one number.</li>
+          <li>Weight loss, exercise and enough sleep improve insulin resistance. Supplements have small effects at best.</li>
+        </ul>
+      </aside>
+      <aside class="art-app reveal">
+        <img src="/images/app-icon-112.webp" alt="" width="40" height="40" loading="lazy">
+        <p><b>Sihtak is a free app.</b> Photograph your lab report and Sihtak writes out every result with its status and a plain explanation.</p>
+        <div class="art-app-btns"><a href="https://play.google.com/store/apps/details?id=com.sihhati.app" target="_blank" rel="noopener" data-cta="article-strip-play">Google Play</a><a href="https://apps.apple.com/us/app/sihtak-%D8%B5%D8%AD%D8%AA%D9%83/id6764330989" target="_blank" rel="noopener" data-cta="article-strip-ios">App Store</a></div>
+      </aside>
+      <details class="art-toc reveal" open>
+        <summary>What this article covers</summary>
+        <ol>
+          <li><a href="#s1">What is the HOMA-IR insulin resistance test, and what is normal?</a></li>
+          <li><a href="#s2">How do I calculate HOMA-IR myself? A worked example</a></li>
+          <li><a href="#s3">Why do HOMA-IR cut-offs differ between labs and countries?</a></li>
+          <li><a href="#s4">How should I prepare for a fasting insulin test?</a></li>
+          <li><a href="#s5">Signs of insulin resistance you can see before any test</a></li>
+          <li><a href="#s6">Insulin resistance and polycystic ovary syndrome</a></li>
+          <li><a href="#s7">Treating insulin resistance: what actually works?</a></li>
+          <li><a href="#s8">Insulin resistance supplements: are they worth the money?</a></li>
+        </ol>
+      </details>
+      <section class="reveal">
+        <h2 id="s1">What is the HOMA-IR insulin resistance test, and what is normal?</h2>
+        <p>The <a class="art-ilink" href="/en/articles/prediabetes-reversing-it/">insulin resistance</a> test is not one test but a number calculated from two results taken from a single fasting blood sample: fasting insulin and fasting glucose. The result is called HOMA-IR, short for homeostatic model assessment of insulin resistance. The higher the number, the more insulin your body needs to keep glucose within its normal range.</p>
+        <p>The honest answer to what is normal is that there is no single agreed number. Many labs and websites state that below 2.5 is normal, but studies that set cut-offs in different populations have landed anywhere from about 1.8 to 3. The fairest reading is that a number below 2 is usually reassuring, a number above 3 usually points to insulin resistance, and the space in between is a grey zone that has to be read alongside the rest of the picture.</p>
+        <p>This point is missing from most Arabic pages, which present one cut-off as settled medical fact. The result is that many women read 2.6 on their report and assume they are ill, or read 2.3 and feel reassured even though their waist size and family history are telling a different story.</p>
+      <figure class="viz viz--range-scale reveal">
+        <h3 class="viz-title">A rough guide to HOMA-IR (not a universal standard)</h3>
+        <div class="viz-range">
+          <div class="viz-range-head"><span class="viz-range-label">HOMA-IR</span></div>
+          <div class="viz-range-track">
+            <div class="viz-zone viz-zone--good" style="flex:0 0 33.3333%"><span class="viz-zone-label">Reassuring</span></div>
+            <div class="viz-zone viz-zone--warn" style="flex:0 0 16.6667%"><span class="viz-zone-label">Grey zone</span></div>
+            <div class="viz-zone viz-zone--bad" style="flex:0 0 50.0000%"><span class="viz-zone-label">High</span></div>
+            <div class="viz-marker" style="inset-inline-start:61.6667%">
+              <span class="viz-marker-flag">Worked example: 3.7 3.7</span>
+            </div>
+          </div>
+          <div class="viz-range-axis">
+            <span class="viz-tick viz-tick--start">0</span>
+            <span class="viz-tick" style="inset-inline-start:33.3333%">2</span>
+            <span class="viz-tick" style="inset-inline-start:50.0000%">3</span>
+            <span class="viz-tick viz-tick--end">6</span>
+          </div>
+        </div>
+        <p class="viz-source">Source: <a href="https://pubmed.ncbi.nlm.nih.gov/25794879/" target="_blank" rel="noopener nofollow">Ghasemi et al, Acta Diabetologica, 2015, and Matthews et al, Diabetologia, 1985</a></p>
+      </figure>
+      </section>
+      <section class="reveal">
+        <h2 id="s2">How do I calculate HOMA-IR myself? A worked example</h2>
+        <p>The formula was published by researchers in Oxford in 1985, and it is simple: multiply fasting <a class="art-ilink" href="/en/articles/insulin-types-explained/">insulin</a> in µIU/mL by fasting glucose in mg/dL, then divide by 405. If your glucose is reported in mmol/L, as it is in many Gulf labs, multiply the two numbers and divide by 22.5 instead. Both routes give the same answer.</p>
+        <p>An example: a woman of thirty has a <a class="art-ilink" href="/en/articles/fasting-glucose-ogtt-test/">fasting glucose</a> of 99 mg/dL, which is normal, and a fasting insulin of 15 µIU/mL. The calculation is 15 times 99, which is 1,485, divided by 405, which gives about 3.7. Her glucose is normal on paper, but her body is producing a lot of insulin to keep it that way. That is exactly what HOMA-IR reveals and what glucose alone cannot.</p>
+        <p>Watch the insulin unit. Some labs report insulin in pmol/L, which produces a large number such as 90. In that case divide by about 6 to convert it to µIU/mL before using the formula, otherwise you will get an inflated result that frightens you for no reason.</p>
+        <p>Now a contrasting example: a man with a fasting glucose of 90 mg/dL and an insulin of 8 µIU/mL. The calculation is 8 times 90, which is 720, divided by 405, which gives about 1.8, a reassuring number. Notice that the difference between the two people was not in their glucose, which was normal in both, but in how much insulin their bodies needed. That is why a glucose test alone is not enough when your doctor is specifically looking for insulin resistance.</p>
+      <figure class="viz viz--steps reveal">
+        <h3 class="viz-title">Calculate your number in four steps</h3>
+        <ol class="viz-steps">
+          <li><span class="viz-step-n">1</span><span class="viz-step-t">Make sure the sample was taken after an 8 to 12 hour fast</span></li>
+          <li><span class="viz-step-n">2</span><span class="viz-step-t">Write insulin in µIU/mL. If it is in pmol/L, divide by 6</span></li>
+          <li><span class="viz-step-n">3</span><span class="viz-step-t">Multiply insulin by glucose in mg/dL and divide by 405, or by glucose in mmol/L and divide by 22.5</span></li>
+          <li><span class="viz-step-n">4</span><span class="viz-step-t">Example: 15 × 99 ÷ 405 = about 3.7</span></li>
+        </ol>
+      </figure>
+      </section>
+      <aside class="art-tool reveal">
+        <p class="art-tool-h">A free tool for this</p>
+        <ul><li><a href="/en/tools/lab-unit-converter/">Medical Lab Unit Converter</a></li></ul>
+      </aside>
+      <section class="reveal">
+        <h2 id="s3">Why do HOMA-IR cut-offs differ between labs and countries?</h2>
+        <p>The first reason is that the insulin test itself is not standardised. There is no international reference method for measuring insulin, and an Iranian study published in 2017 compared eight commercial assays on 165 blood samples and found clear differences between them on the very same samples. Your insulin could read 12 in one lab and 16 in another without anything changing in your body.</p>
+        <p>The second reason is that the cut-off depends on the population and on what the study was trying to predict. In the Tehran Lipid and Glucose Study, which followed 4,942 adults for more than nine years, the best cut-off for predicting <a class="art-ilink" href="/en/articles/type-2-diabetes-complete-guide/">diabetes</a> was 1.85 in women and 2.17 in men, both lower than the popular 2.5. Studies in other populations have arrived at higher figures.</p>
+        <p>The third reason is that the choice of index changes the verdict. In a 2010 study of 209 healthy adults in Jeddah, only 25 people were classed as insulin resistant using HOMA-IR, while 135 were classed that way by another index called QUICKI, and 97 by a modified version of it, all from the same blood samples. The one thing shared by those found resistant by every method was a higher level of body fat.</p>
+      <figure class="viz viz--bar reveal">
+        <h3 class="viz-title">Same people, different verdicts: how many of 209 adults in Jeddah were classed as insulin resistant</h3>
+        <div class="viz-bars">
+            <div class="viz-bar-row">
+              <span class="viz-bar-label">QUICKI</span>
+              <span class="viz-bar-track">
+                <span class="viz-bar-fill viz-bar-fill--good" style="width:100.000%"></span>
+              </span>
+              <span class="viz-bar-value">135</span>
+            </div>
+            <div class="viz-bar-row">
+              <span class="viz-bar-label">M-QUICKI</span>
+              <span class="viz-bar-track">
+                <span class="viz-bar-fill viz-bar-fill--good" style="width:71.852%"></span>
+              </span>
+              <span class="viz-bar-value">97</span>
+            </div>
+            <div class="viz-bar-row viz-bar-row--hl">
+              <span class="viz-bar-label">HOMA-IR</span>
+              <span class="viz-bar-track">
+                <span class="viz-bar-fill viz-bar-fill--good" style="width:18.519%"></span>
+              </span>
+              <span class="viz-bar-value">25</span>
+            </div>
+        </div>
+        <p class="viz-source">Source: <a href="https://pubmed.ncbi.nlm.nih.gov/20622341/" target="_blank" rel="noopener nofollow">Bahijri et al, Annals of Saudi Medicine, 2010</a></p>
+      </figure>
+      </section>
+      <section class="reveal">
+        <h2 id="s4">How should I prepare for a fasting insulin test?</h2>
+        <p>Insulin responds to food even more than glucose does, so a single bite or a cup of sweet tea before the test can double the result. Fast for 8 to 12 hours, drink only water, and go to the lab in the morning between seven and ten. Avoid hard exercise that same morning, and do not have the test while you have a fever or after a sleepless night.</p>
+        <p>Some medicines change the result. Steroids raise both insulin and glucose, the <a class="art-ilink" href="/en/articles/contraception-options-compared/">contraceptive pill</a> can raise resistance slightly in some women, and diabetes medicines such as metformin lower it. Do not stop any prescribed medicine for the sake of the test. Tell your doctor what you take so the result can be read in context.</p>
+        <p>If you are tracking your number over time, use the same lab, under the same conditions, and for women at the same point in the <a class="art-ilink" href="/en/articles/irregular-periods-causes/">menstrual cycle</a> where possible. Comparing two results from two different labs can give you a false impression of improvement or decline.</p>
+      </section>
+      <section class="reveal">
+        <h2 id="s5">Signs of insulin resistance you can see before any test</h2>
+        <p>The clearest sign is your waist. The International Diabetes Federation uses 94 cm for men and 80 cm for women as the threshold for Arab and Middle Eastern populations. Measure at the level of your navel after breathing out. If you are over the line, insulin resistance is likely even if your overall weight looks acceptable.</p>
+        <p>The best known skin sign is acanthosis nigricans: dark, velvety patches on the back of the neck, in the armpits or between the thighs. Many people take it for dirt or sun damage and scrub at it with no effect. Its appearance, especially in a teenager, is reason enough to check glucose and insulin. Multiple small skin tags on the neck carry a similar message.</p>
+        <p>Other blood tests can show indirect signs: high triglycerides with low HDL cholesterol, raised liver enzymes from a fatty liver, a fasting glucose at the top of the normal range, or an HbA1c between 5.7% and 6.4%. Several of these together matter far more than a HOMA-IR number on its own.</p>
+        <p>There is also a cheaper alternative some doctors and researchers use, the triglyceride glucose index (TyG), calculated from two routine tests without measuring insulin at all. It is useful in small labs that do not offer an insulin test, or where the cost is a burden. Like HOMA-IR, though, it is not a diagnosis in itself but a marker to read alongside waist size, blood pressure and other results.</p>
+      <figure class="viz viz--table reveal">
+        <h3 class="viz-title">Signs worth paying attention to</h3>
+        <div class="viz-table-wrap" tabindex="0" role="region">
+          <table class="viz-table">
+            <thead>
+            <tr>
+              <th scope="col">Sign</th>
+              <th scope="col">How to recognise it</th>
+              <th scope="col">Why it matters</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <th scope="row">Waist size</th>
+              <td data-label="How to recognise it">94 cm or more in men, 80 cm or more in women</td>
+              <td data-label="Why it matters">Belly fat tracks resistance better than weight</td>
+            </tr>
+            <tr>
+              <th scope="row">Acanthosis nigricans</th>
+              <td data-label="How to recognise it">Dark velvety patches on the neck or armpits</td>
+              <td data-label="Why it matters">A direct skin sign of high insulin</td>
+            </tr>
+            <tr>
+              <th scope="row">Triglycerides</th>
+              <td data-label="How to recognise it">High, with low HDL cholesterol</td>
+              <td data-label="Why it matters">A lipid pattern linked to resistance</td>
+            </tr>
+            <tr>
+              <th scope="row">Liver enzyme ALT</th>
+              <td data-label="How to recognise it">Persistently mildly raised</td>
+              <td data-label="Why it matters">May point to fatty liver</td>
+            </tr>
+            <tr>
+              <th scope="row">Periods</th>
+              <td data-label="How to recognise it">Irregular, with acne or excess hair</td>
+              <td data-label="Why it matters">May point to polycystic ovary syndrome</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </figure>
+      </section>
+      <section class="reveal">
+        <h2 id="s6">Insulin resistance and polycystic ovary syndrome</h2>
+        <p>The link between polycystic ovary syndrome (PCOS) and insulin resistance runs strongly in both directions. High insulin drives the ovary to produce more male-type hormones, which disrupts periods and causes acne and excess hair, while the condition in turn makes weight harder to manage. In a Jordanian study published in 2017 of women attending infertility clinics, insulin resistance was found in 83.6% of those with PCOS, against 46.3% of those without it.</p>
+        <p>The second figure deserves attention too: close to half of the women without PCOS in that study had insulin resistance. It reflects a reality in our region, where central obesity and inactivity are widespread, and it confirms that the problem is not confined to PCOS.</p>
+        <p>Even so, international PCOS guidelines do not recommend routine insulin testing for every woman with the condition, because the result rarely changes the plan. Lifestyle is the foundation for almost everyone, and the doctor chooses medicine according to symptoms and goals, such as regulating periods or conceiving. What is recommended for every woman with PCOS is regular checking of fasting glucose, a glucose tolerance test or HbA1c.</p>
+      </section>
+      <section class="reveal">
+        <h2 id="s7">Treating insulin resistance: what actually works?</h2>
+        <p>Weight loss has the strongest effect. Losing 5 to 10% of your body weight, which is 4 to 8 kilograms for someone who weighs 80, clearly improves insulin sensitivity, especially when the fat comes off the belly. You do not need a harsh diet. Swapping white bread for wholemeal, eating less rice, pastries, sweets and sugary drinks, and eating more pulses and vegetables all make a genuine difference.</p>
+        <p>Exercise works even before the weight comes down. Working muscle pulls glucose out of the blood without needing much insulin, and the effect of a single session lasts for hours afterwards. The best combination is brisk walking or other aerobic activity on most days, plus resistance work such as weights or bodyweight exercises two or three times a week. Even ten minutes of walking after lunch and dinner flattens the rise in glucose after meals.</p>
+        <p>Sleep is the factor most people underrate. In a randomised trial published in Diabetes Care in 2024, 38 women had their sleep cut by about an hour and a third each night for six weeks, and their fasting insulin and HOMA-IR both rose, even though their weight did not change. The long late nights common in our cities, especially in Ramadan and summer, carry a real metabolic cost.</p>
+        <p>In some cases a doctor prescribes a medicine such as metformin, particularly with PCOS or for prediabetes in people at high risk. That is a medical decision based on your situation, and it should not be started on your own because of a high HOMA-IR, even where the medicine is sold over the counter.</p>
+      </section>
+      <section class="reveal">
+        <h2 id="s8">Insulin resistance supplements: are they worth the money?</h2>
+        <p>Pharmacies and online shops are full of products labelled for insulin resistance: inositol, chromium, cinnamon, berberine, apple cider vinegar and herbal blends. Some have genuine trials behind them, but the effect is small at best, and nowhere near what weight loss and activity achieve.</p>
+        <p>Cinnamon is a good example. An umbrella review published in 2023 pooled 11 earlier analyses of trials in people with diabetes or PCOS and found that cinnamon lowered HOMA-IR by about 0.6 points on average and HbA1c by only about 0.1%, a difference you would barely notice clinically. Cassia cinnamon, the type most common in our markets, also contains coumarin, which can harm the liver when taken in large amounts over long periods in capsule form.</p>
+        <p>Inositol has trials in women with PCOS suggesting a modest benefit on some hormonal and metabolic measures, and your doctor may discuss it as an add-on. Blends that promise to cure insulin resistance in a month have no evidence behind them, their quality is often unregulated, and they may contain ingredients not listed on the box. Before you buy, ask yourself whether the money would do more as a pair of walking shoes or a gym membership.</p>
+      <figure class="viz viz--table reveal">
+        <h3 class="viz-title">What improves insulin resistance, and how strong the evidence is</h3>
+        <div class="viz-table-wrap" tabindex="0" role="region">
+          <table class="viz-table">
+            <thead>
+            <tr>
+              <th scope="col">Approach</th>
+              <th scope="col">Strength of evidence</th>
+              <th scope="col">Note</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <th scope="row">Losing 5 to 10% of body weight</th>
+              <td data-label="Strength of evidence">Strong</td>
+              <td data-label="Note">Largest effect, especially on belly fat</td>
+            </tr>
+            <tr>
+              <th scope="row">Aerobic and resistance exercise</th>
+              <td data-label="Strength of evidence">Strong</td>
+              <td data-label="Note">Works even before weight falls</td>
+            </tr>
+            <tr>
+              <th scope="row">Sleeping 7 hours or more</th>
+              <td data-label="Strength of evidence">Moderate to strong</td>
+              <td data-label="Note">Short sleep raises HOMA-IR</td>
+            </tr>
+            <tr>
+              <th scope="row">Metformin on prescription</th>
+              <td data-label="Strength of evidence">Strong in specific groups</td>
+              <td data-label="Note">Your doctor's decision, not yours</td>
+            </tr>
+            <tr>
+              <th scope="row">Inositol</th>
+              <td data-label="Strength of evidence">Moderate, in PCOS</td>
+              <td data-label="Note">Modest benefit</td>
+            </tr>
+            <tr>
+              <th scope="row">Cinnamon, chromium, cider vinegar</th>
+              <td data-label="Strength of evidence">Weak</td>
+              <td data-label="Note">Small or inconsistent effect</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </figure>
+      <aside class="viz-callout viz-callout--bad reveal" role="note">
+        <div class="viz-callout-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        </div>
+        <div class="viz-callout-body">
+          <h3>See a doctor promptly if you notice</h3>
+          <ul>
+            <li>Intense thirst, frequent urination and unexplained weight loss</li>
+            <li>Fasting glucose of 126 mg/dL or more, or a random glucose of 200 or more</li>
+            <li>Dark skin patches spreading quickly, especially in someone who is not overweight</li>
+            <li>No period for more than three months without pregnancy</li>
+            <li>Pain or swelling over the liver with yellowing of the eyes</li>
+          </ul>
+        </div>
+      </aside>
+      </section>
+      <section class="art-tie reveal">
+        <p>In the Sihtak app you can photograph your insulin and fasting glucose report with the lab scanner, and it calculates HOMA-IR for you and saves it so you can follow the change after months of new eating and activity habits. Log your waist, weight and sleep in the same place, and ask the AI assistant what your numbers mean. It is there to help you, not to replace your doctor.</p>
+      </section>
+      <aside class="art-cta reveal">
+        <img src="/images/app-icon-112.webp" alt="Sihtak app icon" width="56" height="56">
+        <div class="art-cta-text">
+          <h3>Try Sihtak for free</h3>
+          <p>A smart health assistant that understands your labs and medications and looks after your family's health. Completely free, no ads.</p>
+        </div>
+        <div class="art-cta-btns">
+          <a href="https://play.google.com/store/apps/details?id=com.sihhati.app" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Get it on Google Play</a>
+          <a href="https://apps.apple.com/us/app/sihtak-%D8%B5%D8%AD%D8%AA%D9%83/id6764330989" class="btn btn-ghost btn-sm" target="_blank" rel="noopener">Download on the App Store</a>
+        </div>
+      </aside>
+      <section class="art-faq reveal">
+        <h2>Frequently asked questions</h2>
+        <details class="art-faq-item">
+          <summary>What is a normal HOMA-IR?</summary>
+          <p>There is no single agreed number. Below 2 is usually reassuring, above 3 usually points to insulin resistance, and the range between is a grey zone. Studies in different populations have set cut-offs from roughly 1.8 to 3.</p>
+        </details>
+        <details class="art-faq-item">
+          <summary>How do I calculate insulin resistance from my results?</summary>
+          <p>Multiply fasting insulin in µIU/mL by fasting glucose in mg/dL, then divide by 405. If glucose is in mmol/L, divide by 22.5 instead.</p>
+        </details>
+        <details class="art-faq-item">
+          <summary>What is a normal fasting insulin level?</summary>
+          <p>The range printed by most labs runs from about 2 to 25 µIU/mL, but it differs between machines. On its own the number is of limited use, and it is best read together with fasting glucose to calculate HOMA-IR.</p>
+        </details>
+        <details class="art-faq-item">
+          <summary>Do I need to fast for an insulin resistance test?</summary>
+          <p>Yes, for 8 to 12 hours, with water only. Insulin rises quickly after any food or sweet drink, which would make the result falsely high.</p>
+        </details>
+        <details class="art-faq-item">
+          <summary>Can insulin resistance be reversed?</summary>
+          <p>Yes, for many people it improves clearly with weight loss, exercise and enough sleep. Improvement can show in blood tests within three to six months, but the habits need to continue for it to last.</p>
+        </details>
+        <details class="art-faq-item">
+          <summary>Does insulin resistance mean I have diabetes?</summary>
+          <p>No. Insulin resistance means your body needs more insulin to keep glucose normal. It does raise your risk of diabetes later, so regular fasting glucose and HbA1c checks are worthwhile.</p>
+        </details>
+        <details class="art-faq-item">
+          <summary>Does inositol treat insulin resistance?</summary>
+          <p>Trials suggest a modest benefit in women with PCOS, but it does not replace weight loss and exercise. Discuss it with your doctor, and buy from a reliable source if you decide to use it.</p>
+        </details>
+        <details class="art-faq-item">
+          <summary>Can I have insulin resistance at a normal weight?</summary>
+          <p>Yes. Belly fat matters more than total weight, so your weight can look fine while your waist is above 80 cm for women or 94 cm for men. Genetics, inactivity and short sleep also play a part.</p>
+        </details>
+      </section>
+      <section class="reveal">
+        <h2>Sources</h2>
+        <ul class="art-list">
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/3899825/" target="_blank" rel="noopener nofollow">Matthews DR, Hosker JP, Rudenski AS et al: Homeostasis model assessment: insulin resistance and beta-cell function from fasting plasma glucose and insulin concentrations in man, Diabetologia, 1985</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/25794879/" target="_blank" rel="noopener nofollow">Ghasemi A, Tohidi M, Derakhshan A et al: Cut-off points of homeostasis model assessment of insulin resistance, beta-cell function, and fasting serum insulin to identify future type 2 diabetes: Tehran Lipid and Glucose Study, Acta diabetologica, 2015</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/28150502/" target="_blank" rel="noopener nofollow">Tohidi M, Arbab P, Ghasemi A et al: Assay-dependent variability of serum insulin concentrations: a comparison of eight assays, Scandinavian journal of clinical and laboratory investigation, 2017</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/20622341/" target="_blank" rel="noopener nofollow">Bahijri SM, Alissa EM, Akbar DH et al: Estimation of insulin resistance in non-diabetic normotensive Saudi adults by QUICKI, HOMA-IR and modified QUICKI: a comparative study, Annals of Saudi medicine, 2010</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/28706269/" target="_blank" rel="noopener nofollow">Al-Jefout M, Alnawaiseh N, Al-Qtaitat A et al: Insulin resistance and obesity among infertile women with different polycystic ovary syndrome phenotypes, Scientific reports, 2017</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/37955852/" target="_blank" rel="noopener nofollow">Zuraikat FM, Laferrère B, Cheng B et al: Chronic Insufficient Sleep in Women Impairs Insulin Sensitivity Independent of Adiposity Changes: Results of a Randomized Trial, Diabetes care, 2024</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/37316893/" target="_blank" rel="noopener nofollow">Zarezadeh M, Musazadeh V, Foroumandi E et al: The effect of cinnamon supplementation on glycemic control in patients with type 2 diabetes or with polycystic ovary syndrome: an umbrella meta-analysis on interventional meta-analyses, Diabetology &amp; metabolic syndrome, 2023</a></li>
+        </ul>
+      </section>
+      <p class="art-disclaimer">This content is for health education only and is not a substitute for medical advice. If you have symptoms that worry you, see your doctor.</p>
+      <aside class="art-author reveal">
+        <div class="art-author-avatar" aria-hidden="true">AA</div>
+        <div class="art-author-body">
+          <h3><a href="/en/author/">Adnan Alrefai</a></h3>
+          <p class="art-author-role">Founder of Sihtak · MSc Clinical Biochemistry · MIBMS</p>
+          <p class="art-author-bio">Adnan Alrefai is the founder of Sihtak and holds an MSc in Clinical Biochemistry. He is a member of the UK Institute of Biomedical Science (MIBMS) and of the Health Committee of the Syrian Scientific Council. He has spent years building systems that connect laboratory analysers to health records across the UK and the Middle East. These articles are written from published sources including the World Health Organization and national health bodies, and are health education rather than a substitute for your own doctor.</p>
+        </div>
+      </aside>
+    </article>
+    <section class="art-related">
+      <h2 class="reveal">More in Understanding Lab Tests</h2>
+      <div class="art-grid">
+        <a class="art-card reveal" href="/en/articles/amh-test-ovarian-reserve/" data-cat="lab-tests">
+          <div class="art-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg></div>
+          <span class="art-chip">Understanding Lab Tests</span>
+          <h3>AMH Test: What Your Egg Reserve Result Really Means</h3>
+          <p>AMH estimates how many eggs you have left, not their quality or your odds of conceiving naturally. See age-by-age values, unit conversion and when it helps.</p>
+          <span class="art-card-meta">24 September 2026 · 10 min read</span>
+        </a>
+        <a class="art-card reveal" href="/en/articles/fasting-glucose-ogtt-test/" data-cat="lab-tests">
+          <div class="art-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg></div>
+          <span class="art-chip">Understanding Lab Tests</span>
+          <h3>Fasting, Random and 2-Hour Glucose Test: Normal Values</h3>
+          <p>Normal fasting glucose is below 100 mg/dL (5.6 mmol/L), and below 140 two hours into a glucose tolerance test. Values in both units, how to prepare, and mistakes to avoid.</p>
+          <span class="art-card-meta">3 December 2026 · 8 min read</span>
+        </a>
+        <a class="art-card reveal" href="/en/articles/d-dimer-test/" data-cat="lab-tests">
+          <div class="art-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg></div>
+          <span class="art-chip">Understanding Lab Tests</span>
+          <h3>D-dimer Test: Normal Range by Age and What High Means</h3>
+          <p>A normal D-dimer is below 0.5 mg/L FEU, and it rises with age, pregnancy and infection without any clot. See the cut-off for your age and the clot signs that mean A&amp;E.</p>
+          <span class="art-card-meta">28 November 2026 · 8 min read</span>
+        </a>
+        <a class="art-card reveal" href="/en/articles/blood-test-fasting-rules/" data-cat="lab-tests">
+          <div class="art-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg></div>
+          <span class="art-chip">Understanding Lab Tests</span>
+          <h3>Which Blood Tests Need Fasting, and for How Long</h3>
+          <p>Which tests need fasting, how many hours, and whether water, coffee and medicines count. Includes guidance for Ramadan and what to do if you forgot to fast.</p>
+          <span class="art-card-meta">28 June 2026 · 7 min read</span>
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand-section">
+          <div class="footer-logo-row">
+            <img src="/images/app-icon-112.webp" alt="" width="40" height="40">
+            <span>Sihtak</span>
+          </div>
+          <p class="footer-tag">Your smart health companion, free with no ads.</p>
+          <a href="https://play.google.com/store/apps/details?id=com.sihhati.app" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Download</a>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-col-h">App</h2>
+          <ul class="footer-links">
+            <li><a href="/#features">Features</a></li>
+            <li><a href="/en/lab-test-reader/">Lab test reader</a></li>
+            <li><a href="/en/pill-reminder/">Pill reminder</a></li>
+            <li><a href="/en/family-health/">Family health</a></li>
+            <li><a href="/en/download/">Download the app</a></li>
+            <li><a href="/en/articles/">Articles</a></li>
+            <li><a href="/en/tools/">Tools</a></li>
+            <li><a href="/#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-col-h">Topics</h2>
+          <ul class="footer-links">
+            <li><a href="/en/articles/c/lab-tests/">Lab Tests</a></li>
+            <li><a href="/en/articles/c/chronic-conditions/">Chronic</a></li>
+            <li><a href="/en/articles/c/infectious-diseases/">Infections</a></li>
+            <li><a href="/en/articles/c/genetic-conditions/">Genetic</a></li>
+            <li><a href="/en/articles/c/womens-health/">Women</a></li>
+            <li><a href="/en/articles/c/child-health/">Children</a></li>
+            <li><a href="/en/articles/">All topics</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-col-h">Legal</h2>
+          <ul class="footer-links">
+            <li><a href="/en/about/">About</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Service</a></li>
+            <li><a href="/contact/">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Sihtak. All rights reserved.</p>
+        <p class="footer-creator" style="font-size:13px;color:var(--text-d);margin-top:6px;"><span>Built by</span> <strong style="color:var(--text-m);">Adnan Alrefai</strong></p>
+        <p class="footer-owner" style="font-size:13px;color:var(--text-d);margin-top:4px;"><span>A product of</span> <a href="https://poctify.com" target="_blank" rel="noopener" style="color:var(--text-m);font-weight:600;text-decoration:none;">POCTIFY LTD</a></p>
+        <p style="font-size:13px;color:var(--text-d);margin-top:4px;">Follow us on <a href="https://instagram.com/sihtak_app" style="color:var(--teal);font-weight:600;" target="_blank" rel="noopener">@sihtak_app</a></p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    // Charts and callouts fade in via .reveal, which starts at opacity 0. If JS
+    // ever fails to run, that would hide every visual on the page, so the fade
+    // is opted into here rather than assumed. See the html:not(.js) rule.
+    document.documentElement.classList.add('js');
+    function applyTheme(theme) {
+      var html = document.documentElement;
+      if (theme === 'light') { html.setAttribute('data-theme', 'light'); }
+      else { html.removeAttribute('data-theme'); }
+      var sunIcon = document.querySelector('.theme-icon-sun');
+      var moonIcon = document.querySelector('.theme-icon-moon');
+      if (sunIcon && moonIcon) {
+        sunIcon.style.display = theme === 'light' ? 'none' : 'block';
+        moonIcon.style.display = theme === 'light' ? 'block' : 'none';
+      }
+      var metaTheme = document.getElementById('meta-theme-color');
+      if (metaTheme) metaTheme.content = theme === 'light' ? '#ffffff' : '#030303';
+      localStorage.setItem('sihtak-theme', theme);
+    }
+    function toggleTheme() {
+      var current = document.documentElement.hasAttribute('data-theme') ? 'light' : 'dark';
+      applyTheme(current === 'light' ? 'dark' : 'light');
+    }
+    applyTheme(localStorage.getItem('sihtak-theme') === 'dark' ? 'dark' : 'light');
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+    document.querySelectorAll('.reveal').forEach(function(el) { observer.observe(el); });
+  </script>
+</body>
+</html>

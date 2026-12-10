@@ -1,0 +1,303 @@
+{
+  "slug": "d-dimer-test",
+  "category": "lab-tests",
+  "chip_ar": "فهم التحاليل",
+  "chip_en": "Understanding Lab Tests",
+  "date_iso": "2026-11-28",
+  "sources": [
+    {"label": "MedlinePlus: D-Dimer Test, US National Library of Medicine", "url": "https://medlineplus.gov/lab-tests/d-dimer-test/"},
+    {"label": "Righini M, Van Es J, Den Exter PL et al: Age-adjusted D-dimer cutoff levels to rule out pulmonary embolism: the ADJUST-PE study, JAMA, 2014", "url": "https://pubmed.ncbi.nlm.nih.gov/24643601/"},
+    {"label": "Gutiérrez García I, Pérez Cañadas P, Martínez Uriarte J et al: D-dimer during pregnancy: establishing trimester-specific reference intervals, Scandinavian journal of clinical and laboratory investigation, 2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29975107/"},
+    {"label": "Almarshad F, Alaklabi A, Raizah AA et al: Diagnostic approach and use of CTPA in patients with suspected pulmonary embolism in an emergency department in Saudi Arabia, Blood research, 2023", "url": "https://pubmed.ncbi.nlm.nih.gov/36922446/"},
+    {"label": "Schwarz T, Siegert G, Oettler W et al: Venous thrombosis after long-haul flights, Archives of internal medicine, 2003", "url": "https://pubmed.ncbi.nlm.nih.gov/14662630/"},
+    {"label": "Zhou F, Yu T, Du R et al: Clinical course and risk factors for mortality of adult inpatients with COVID-19 in Wuhan, China: a retrospective cohort study, Lancet (London, England), 2020", "url": "https://pubmed.ncbi.nlm.nih.gov/32171076/"}
+  ],
+  "content": {
+    "ar": {
+      "title": "تحليل دي دايمر D-dimer: الطبيعي حسب العمر ومعنى الارتفاع",
+      "desc": "دي دايمر الطبيعي أقل من 0.5 mg/L FEU، ويرتفع مع العمر والحمل والعدوى دون جلطة. جدول الحد حسب عمرك، ومعنى نتيجتك، وأعراض الجلطة التي تستدعي الطوارئ.",
+      "keywords": "تحليل D-dimer, تحليل دي دايمر, ارتفاع دي دايمر, دي دايمر الطبيعي, نسبة D-dimer الطبيعية, تحليل تجلط الدم, دي ديمر, D dimer مرتفع اسباب, دي دايمر في الحمل, دي دايمر بعد كورونا",
+      "h1": "تحليل دي دايمر (D-dimer): لماذا لا يعني الارتفاع جلطة في أغلب الأحيان، وما الحد الطبيعي لعمرك؟",
+      "takeaways": [
+        "الحد المعتاد لتحليل D-dimer هو 0.5 mg/L FEU، أي 500 ng/mL، والنتيجة الأقل منه مع احتمال سريري منخفض تستبعد الجلطة بدرجة عالية.",
+        "النتيجة المرتفعة لا تثبت وجود جلطة، لأن الرقم يرتفع أيضا مع العمر والحمل والعدوى والجراحة والسرطان وكوفيد.",
+        "بعد سن الخمسين يستخدم كثير من الأطباء حدا معدلا حسب العمر يساوي العمر مضروبا في 10، فيكون حد من عمره 70 سنة 700.",
+        "في الثلث الأخير من الحمل تتجاوز النتيجة 500 عند كل الحوامل تقريبا، فلا يقرأ الرقم في الحمل بالحد المعتاد.",
+        "تورم ساق واحدة مع ألم، أو ضيق نفس مفاجئ، أو ألم صدر يزداد مع التنفس، يعني الذهاب إلى الطوارئ دون انتظار أي تحليل."
+      ],
+      "sections": [
+        {
+          "h2": "ما هو المعدل الطبيعي لتحليل دي دايمر؟",
+          "paras": [
+            "النتيجة الطبيعية لتحليل دي دايمر (D-dimer) في معظم المختبرات أقل من 0.5 mg/L FEU، وهو ما يساوي 500 ng/mL أو 500 µg/L بحسب طريقة الكتابة. إذا جاءت نتيجتك تحت هذا الحد، وكان الطبيب يرى أن احتمال الجلطة عندك منخفض، فهذا يستبعد الجلطة الوريدية العميقة وجلطة الرئة بدرجة عالية جدا، ولا تحتاج غالبا إلى أي تصوير.",
+            "أما إذا جاءت النتيجة أعلى من الحد، فهنا الخطأ الذي يقع فيه كثيرون: الارتفاع لا يعني أن عندك جلطة. فالدي دايمر قطعة بروتينية صغيرة تتكون كلما فكك الجسم أي خثرة دموية، ولو كانت خثرة صغيرة في جرح أو التهاب. ولذلك يرتفع الرقم في حالات كثيرة لا علاقة لها بجلطة الساق أو الرئة.",
+            "بعبارة بسيطة: هذا التحليل جيد جدا في نفي الجلطة، وضعيف في إثباتها. هو أداة لاستبعاد التشخيص لا لتأكيده، ولهذا لا يطلبه الطبيب عادة إلا بعد أن يقدر احتمال الجلطة من الأعراض والفحص، ولا يستخدمه وحده أبدا للحكم بوجودها.",
+            "انتبه أيضا إلى الوحدة المكتوبة في ورقتك. فبعض المختبرات تكتب النتيجة بوحدة FEU وبعضها بوحدة DDU، والرقم بوحدة DDU يساوي تقريبا نصف الرقم بوحدة FEU، فيكون الحد عندها نحو 250 لا 500. وليس هناك معيار دولي موحد لهذا التحليل، لذلك اعتمد الحد المطبوع بجانب نتيجتك."
+          ],
+          "visual": {"type": "range-scale", "title": "أين تقع نتيجة الدي دايمر", "label": "D-dimer", "unit": "mg/L FEU", "min": 0, "max": 3,
+            "zones": [{"to": 0.5, "tone": "good", "label": "سلبي"}, {"to": 1, "tone": "warn", "label": "ارتفاع خفيف"}, {"to": 3, "tone": "warn", "label": "مرتفع"}],
+            "marker": {"value": 0.68, "label": "مثال: عمر 75، تحت حده المعدل 0.75"},
+            "source": "MedlinePlus: D-Dimer Test", "source_url": "https://medlineplus.gov/lab-tests/d-dimer-test/"}
+        },
+        {
+          "h2": "لماذا يرتفع دي دايمر دون وجود جلطة؟",
+          "paras": [
+            "يرتفع الدي دايمر كلما كان في الجسم نشاط تجلط وتفكك، حتى لو كان طبيعيا ومفيدا. ولذلك فإن أشهر أسباب ارتفاعه ليست الجلطات، بل التقدم في العمر، والحمل وما بعد الولادة، والعمليات الجراحية والكسور والإصابات، والعدوى مثل التهاب الرئة والتهاب المسالك البولية، وأمراض الكبد والكلى، والسرطان، والأمراض الالتهابية المزمنة.",
+            "ويرتفع أيضا عند المرضى المنومين في المستشفى عموما، حتى إن نسبة كبيرة منهم يكون الرقم عندهم مرتفعا لأسباب عدة. لهذا يكون التحليل أقل فائدة كلما كان المريض أكبر سنا وأكثر مرضا، وأكثر فائدة عند شخص سليم نسبيا جاء إلى الطوارئ بعرض واحد مثل ألم في الساق.",
+            "والمهم أن تفهم أن الرقم الكبير لا يعني جلطة أكبر بالضرورة. فقد تكون النتيجة 2 أو 3 بسبب التهاب رئوي، وقد تكون 0.9 مع جلطة حقيقية. الطبيب لا يقرأ الرقم وحده، بل يضعه في سياق الأعراض وعوامل الخطر، ثم يقرر هل يلزم التصوير.",
+            "ومن الأسباب الشائعة لطلب هذا التحليل في بلادنا أن يطلبه الناس من تلقاء أنفسهم ضمن باقة تحاليل في مختبر خاص، أو يطلبه طبيب بعد نزلة برد، ثم يأتي مرتفعا قليلا فيبدأ القلق. في هذه الحالة الرقم بلا أعراض نادرا ما يعني شيئا، والخطوة الصحيحة مراجعة الطبيب لا البحث عن مميعات."
+          ],
+          "visual": {"type": "table", "title": "أسباب شائعة لارتفاع دي دايمر",
+            "head": ["السبب", "هل يعني جلطة؟", "ملاحظة"],
+            "rows": [
+              ["التقدم في العمر", "لا", "يرتفع الرقم تدريجيا بعد الخمسين"],
+              ["الحمل وما بعد الولادة", "ليس بالضرورة", "يرتفع طبيعيا مع كل ثلث من الحمل"],
+              ["جراحة أو كسر أو إصابة حديثة", "ليس بالضرورة", "لكن خطر الجلطة الحقيقي يرتفع أيضا"],
+              ["عدوى أو التهاب", "غالبا لا", "يرافقه غالبا ارتفاع CRP"],
+              ["كوفيد 19", "ليس بالضرورة", "الارتفاع الكبير يدل على شدة المرض"],
+              ["السرطان وأمراض الكبد", "ليس بالضرورة", "الرقم يكون مرتفعا عند كثير منهم أصلا"],
+              ["جلطة وريدية أو رئوية", "نعم", "تؤكد بالتصوير لا بالتحليل"]
+            ]}
+        },
+        {
+          "h2": "دي دايمر الطبيعي حسب العمر: جدول الحد المعدل",
+          "paras": [
+            "يرتفع الدي دايمر طبيعيا مع التقدم في العمر، ولذلك فإن الحد الثابت 500 يجعل معظم كبار السن يبدون وكأن عندهم نتيجة مرتفعة، فيرسلون إلى تصوير بالأشعة لا يحتاجون إليه. ولحل هذه المشكلة اقترح الباحثون حدا معدلا حسب العمر لمن تجاوزوا الخمسين، يساوي العمر مضروبا في 10 بوحدة µg/L.",
+            "اختبرت دراسة ADJUST-PE المنشورة في مجلة JAMA عام 2014 هذه الطريقة على 3346 مريضا مشتبها بجلطة الرئة في 19 مركزا أوروبيا. وعند من هم في الخامسة والسبعين فما فوق، رفع الحد المعدل نسبة من أمكن استبعاد الجلطة عندهم بالتحليل وحده من 6.4 بالمئة إلى 29.7 بالمئة، دون أي حالات جلطة إضافية فائتة. وكانت نسبة الإخفاق خلال ثلاثة أشهر عند من كانت نتيجتهم بين 500 والحد المعدل 0.3 بالمئة فقط.",
+            "هذا لا يعني أن كل مختبر يطبق الحد المعدل تلقائيا. فأغلب المختبرات تطبع الحد 500 للجميع، والطبيب هو الذي يقرر استخدام الحد المعدل، وفقط عندما يكون احتمال الجلطة السريري غير مرتفع. فإذا كان عمرك 70 ونتيجتك 0.65، فاسأل طبيبك هل تنطبق عليك هذه القاعدة قبل أن تقلق."
+          ],
+          "visual": {"type": "table", "title": "الحد المعدل حسب العمر (العمر × 10)",
+            "head": ["العمر", "الحد المعدل (µg/L FEU)", "بوحدة mg/L FEU"],
+            "rows": [
+              ["أقل من 50", "500", "0.50"],
+              ["55 سنة", "550", "0.55"],
+              ["60 سنة", "600", "0.60"],
+              ["70 سنة", "700", "0.70"],
+              ["80 سنة", "800", "0.80"],
+              ["90 سنة", "900", "0.90"]
+            ],
+            "source": "Righini وآخرون، JAMA، 2014", "source_url": "https://pubmed.ncbi.nlm.nih.gov/24643601/"}
+        },
+        {
+          "h2": "دي دايمر في الحمل: لماذا يكون مرتفعا عند كل الحوامل تقريبا؟",
+          "paras": [
+            "في الحمل يتهيأ الجسم لحماية الأم من النزف عند الولادة، فيرتفع نشاط التجلط والتفكك معا، ويرتفع معه الدي دايمر تدريجيا من شهر إلى شهر. وهذا ارتفاع طبيعي لا يعني وجود جلطة، لكنه يربك كثيرا من الحوامل حين يطلب التحليل ضمن تحاليل المتابعة أو في الطوارئ.",
+            "في دراسة إسبانية نشرت عام 2018 تابعت 102 من الحوامل السليمات، ارتفع الدي دايمر باطراد خلال الحمل، وكانت النتيجة أعلى من 500 عند 99 بالمئة منهن في الثلث الأخير. وبلغ الحد الأعلى الطبيعي نحو 1202 في الثلث الأول، و3258 في الثلث الثاني، و3333 في الثلث الأخير بوحدة µg/L.",
+            "لكن الحمل وما بعد الولادة، خاصة الأسابيع الستة الأولى بعد الولادة القيصرية، فترة يرتفع فيها خطر الجلطة الحقيقية أيضا. لذلك إذا ظهر عند الحامل أو النفساء تورم في ساق واحدة أو ضيق نفس مفاجئ، فلا ينتظر الطبيب التحليل، بل يلجأ عادة إلى التصوير مباشرة، كالأمواج فوق الصوتية للساق."
+          ],
+          "visual": {"type": "bar", "title": "الحد الأعلى الطبيعي للدي دايمر في كل ثلث من الحمل", "unit": "µg/L",
+            "items": [
+              {"label": "الحد المعتاد لغير الحامل", "value": 500, "tone": "good"},
+              {"label": "الثلث الأول", "value": 1202},
+              {"label": "الثلث الثاني", "value": 3258},
+              {"label": "الثلث الأخير", "value": 3333, "tone": "warn", "highlight": true}
+            ],
+            "source": "Gutiérrez García وآخرون، Scandinavian Journal of Clinical and Laboratory Investigation، 2018", "source_url": "https://pubmed.ncbi.nlm.nih.gov/29975107/"}
+        },
+        {
+          "h2": "كيف يستخدم الطبيب التحليل لتشخيص الجلطة فعلا؟",
+          "paras": [
+            "الطريقة الصحيحة تبدأ بالفحص لا بالتحليل. يقدر الطبيب أولا احتمال الجلطة باستخدام مقياس سريري مثل مقياس Wells، الذي يسأل عن تورم الساق، وسرعة النبض، والجراحة الحديثة، والجلطات السابقة، والسرطان، وغيرها. فإذا كان الاحتمال منخفضا أو متوسطا، يطلب الدي دايمر: فإن جاء سلبيا انتهى البحث غالبا، وإن جاء مرتفعا انتقل إلى التصوير.",
+            "أما إذا كان الاحتمال مرتفعا من البداية، فلا معنى لطلب التحليل أصلا، لأن النتيجة السلبية لا تكفي لنفي الجلطة عند شخص أعراضه قوية، فيذهب الطبيب مباشرة إلى التصوير: الأمواج فوق الصوتية للساق في حالة الجلطة الوريدية العميقة، أو الأشعة المقطعية بالصبغة على شرايين الرئة (CTPA) في حالة جلطة الرئة.",
+            "هذا التسلسل لا يطبق دائما في الواقع. ففي دراسة من قسم طوارئ في الرياض نشرت عام 2023 على 661 مريضا أجريت لهم أشعة مقطعية للرئة، لم يوثق مقياس احتمال سريري إلا عند 2.3 بالمئة منهم، وخلص الباحثون إلى أن كثيرا من هذه الأشعة كان يمكن تجنبه باستخدام المقياس والدي دايمر معا. وهذا يعني أن من حقك أن تسأل طبيبك: ما احتمال الجلطة عندي، وهل أحتاج فعلا إلى التصوير؟"
+          ],
+          "visual": {"type": "steps", "title": "الخطوات المعتادة عند الاشتباه بجلطة",
+            "items": [
+              "تقدير احتمال الجلطة من الأعراض والفحص بمقياس مثل Wells",
+              "احتمال منخفض أو متوسط: طلب تحليل D-dimer",
+              "نتيجة سلبية (أو تحت الحد المعدل للعمر): تستبعد الجلطة غالبا",
+              "نتيجة مرتفعة: تصوير الساق بالأمواج فوق الصوتية أو أشعة الرئة المقطعية",
+              "احتمال مرتفع من البداية: التصوير مباشرة دون انتظار التحليل"
+            ]}
+        },
+        {
+          "h2": "دي دايمر بعد كورونا والعدوى: هل يجب أن تقلق؟",
+          "paras": [
+            "اشتهر الدي دايمر خلال جائحة كوفيد 19، لأن الأطباء لاحظوا أن الارتفاع الكبير عند دخول المستشفى يرتبط بالحالات الشديدة. ففي دراسة من ووهان نشرت في مجلة The Lancet عام 2020 على 191 مريضا منوما، ارتبط دي دايمر أعلى من 1 µg/mL عند الدخول بارتفاع كبير في خطر الوفاة داخل المستشفى.",
+            "لكن هذه النتيجة تخص مرضى منومين بحالات شديدة، ولا تنطبق على شخص أصيب بكورونا أو بنزلة برد قبل أسابيع ثم أجرى التحليل فوجد الرقم مرتفعا قليلا. فالعدوى عموما ترفع الدي دايمر لأيام أو أسابيع ثم يعود تدريجيا، وارتفاعه الخفيف بعد الشفاء دون أعراض لا يعني وجود جلطة.",
+            "وما يقلق فعلا ليس الرقم، بل الأعراض: ضيق نفس جديد يزداد، أو ألم صدر، أو تورم ساق، أو خفقان غير مبرر بعد العدوى. هذه تستدعي مراجعة الطبيب، أما الرقم وحده بلا أعراض فلا يستدعي تناول مميعات الدم من تلقاء نفسك، فالمميعات دون حاجة قد تسبب نزفا خطيرا."
+          ]
+        },
+        {
+          "h2": "أعراض الجلطة التي تستدعي الطوارئ فورا",
+          "paras": [
+            "الجلطة الوريدية العميقة (DVT) تصيب غالبا ساقا واحدة: تورم في الساق أو بطة الرجل، وألم أو شد يزداد مع المشي، وسخونة واحمرار في الجلد. وجلطة الرئة (Pulmonary embolism) قد تأتي بعدها أو وحدها: ضيق نفس مفاجئ، وألم في الصدر يزداد مع التنفس العميق، وخفقان، وأحيانا سعال مع دم أو إغماء.",
+            "في هذه الحالات لا تذهب إلى مختبر لإجراء تحليل الدي دايمر ثم تنتظر النتيجة، بل اذهب إلى الطوارئ مباشرة. فالتشخيص يحتاج إلى فحص وتصوير، وجلطة الرئة قد تكون مهددة للحياة خلال ساعات.",
+            "ويزداد الانتباه إذا كانت لديك عوامل خطر: جراحة أو كسر حديث، أو جبيرة في الساق، أو رقود طويل في الفراش، أو حمل أو ولادة خلال الأسابيع الستة الماضية، أو حبوب منع حمل تحتوي الإستروجين، أو سرطان، أو جلطة سابقة، أو رحلة طويلة حديثة."
+          ],
+          "visual": {"type": "callout", "tone": "bad", "title": "اذهب إلى الطوارئ فورا إذا ظهر",
+            "items": [
+              "تورم في ساق واحدة مع ألم أو شد في بطة الرجل",
+              "ضيق نفس مفاجئ دون سبب واضح",
+              "ألم في الصدر يزداد مع التنفس العميق أو السعال",
+              "سعال مع دم",
+              "خفقان سريع أو دوخة شديدة أو إغماء",
+              "أي من هذه الأعراض بعد ولادة أو جراحة أو رحلة طويلة حديثة"
+            ]}
+        },
+        {
+          "h2": "الرحلات الطويلة وما بعد الولادة: متى يرتفع خطر الجلطة الحقيقي؟",
+          "paras": [
+            "كثير من القراء يسافرون رحلات طويلة بين الخليج وأوروبا أو أمريكا أو شرق آسيا، أو يقضون ساعات طويلة في الحافلات في رحلات الحج والعمرة. وفي دراسة ألمانية نشرت عام 2003 على 964 مسافرا عائدين من رحلات استمرت 8 ساعات أو أكثر، ظهرت جلطات وريدية عند 2.8 بالمئة منهم مقابل 1 بالمئة عند غير المسافرين، وكانت معظمها جلطات صغيرة في عضلات بطة الرجل.",
+            "واللافت أن كل من أصيبوا بالجلطة في تلك الدراسة كان لديهم عامل خطر واحد على الأقل، وأكثرها شيوعا العمر فوق 45 سنة أو زيادة الوزن. لذلك فإن المسافر السليم الشاب خطره منخفض، أما من لديه عوامل خطر فيستفيد من الحركة في الممر كل ساعة أو ساعتين، وتحريك الكاحلين أثناء الجلوس، وشرب الماء، ويسأل طبيبه عن الجوارب الضاغطة قبل السفر.",
+            "أما بعد الولادة، وخاصة القيصرية، فيبقى خطر الجلطة مرتفعا في الأسابيع الستة الأولى. وقد يصف الطبيب حقن مميعات الدم بعد القيصرية لبعض النساء بحسب عوامل الخطر. إذا وصفت لك هذه الحقن فأكمليها كما وصفت، ولا تعتمدي على تحليل دي دايمر لطمأنة نفسك، لأنه يكون مرتفعا طبيعيا في هذه الفترة.",
+            "وإذا كنت تتناول دواء مميعا للدم أصلا، فقد يطلب طبيبك تحاليل التخثر مثل INR بانتظام، وهذه تختلف عن الدي دايمر تماما: الأولى تقيس مفعول الدواء، والثاني يبحث عن آثار تفكك الخثرات."
+          ]
+        }
+      ],
+      "tie": "مع تطبيق صحتك يمكنك تصوير ورقة تحليل الدي دايمر ليحفظ ماسح المختبر الرقم ووحدته مع التاريخ، واسأل المساعد الذكي عن معنى نتيجتك بالنسبة لعمرك قبل موعدك مع الطبيب. يبقى ذلك أداة مساعدة، وأي تورم في الساق أو ضيق نفس مفاجئ يعني التوجه إلى الطوارئ لا إلى التطبيق.",
+      "faqs": [
+        {"q": "كم المعدل الطبيعي لتحليل D-dimer؟", "a": "في معظم المختبرات أقل من 0.5 mg/L FEU، أي 500 ng/mL. إذا كانت الوحدة DDU فالحد نحو نصف ذلك، لذلك اعتمد الحد المطبوع في ورقتك."},
+        {"q": "هل ارتفاع دي دايمر يعني وجود جلطة؟", "a": "لا، ليس بالضرورة. يرتفع الرقم مع العمر والحمل والعدوى والجراحة والسرطان وكوفيد، والتحليل مفيد لنفي الجلطة أكثر من إثباتها. التشخيص يحتاج إلى فحص وتصوير."},
+        {"q": "ما هو الحد المعدل للدي دايمر حسب العمر؟", "a": "بعد سن الخمسين يساوي العمر مضروبا في 10 بوحدة µg/L FEU، فيكون لمن عمره 70 سنة 700. يستخدمه الطبيب فقط عندما يكون احتمال الجلطة السريري غير مرتفع."},
+        {"q": "لماذا دي دايمر مرتفع في الحمل؟", "a": "لأن الجسم يرفع نشاط التجلط استعدادا للولادة، فيرتفع الرقم مع كل ثلث من الحمل. في دراسة على 102 من الحوامل كانت النتيجة أعلى من 500 عند 99 بالمئة منهن في الثلث الأخير."},
+        {"q": "هل يحتاج تحليل دي دايمر إلى صيام؟", "a": "لا يحتاج إلى صيام، ويمكن إجراؤه في أي وقت. أخبر الطبيب إذا كنت تتناول مميعات الدم، لأنها قد تخفض الرقم."},
+        {"q": "وجدت دي دايمر مرتفعا بعد كورونا، فهل أتناول مميعا؟", "a": "لا تتناول مميعات الدم من تلقاء نفسك، فقد تسبب نزفا خطيرا. الارتفاع الخفيف بعد العدوى دون أعراض شائع، وراجع الطبيب إذا ظهر ضيق نفس أو ألم صدر أو تورم ساق."},
+        {"q": "هل النتيجة السلبية تنفي الجلطة دائما؟", "a": "تنفيها بدرجة عالية عندما يكون احتمال الجلطة السريري منخفضا أو متوسطا. أما إذا كانت الأعراض قوية فقد يطلب الطبيب التصوير حتى مع نتيجة سلبية."}
+      ]
+    },
+    "en": {
+      "title": "D-dimer Test: Normal Range by Age and What High Means",
+      "desc": "A normal D-dimer is below 0.5 mg/L FEU, and it rises with age, pregnancy and infection without any clot. See the cut-off for your age and the clot signs that mean A&E.",
+      "keywords": "D-dimer normal range, high D-dimer, D-dimer test, D-dimer age adjusted cut off, D-dimer pregnancy, D-dimer after covid, blood clot test, D dimer FEU DDU, raised D-dimer causes",
+      "h1": "D-dimer test: why a high result is usually not a clot, and what the normal cut-off is for your age",
+      "takeaways": [
+        "The usual D-dimer cut-off is 0.5 mg/L FEU, or 500 ng/mL, and a result below it with a low clinical probability rules out a clot with high confidence.",
+        "A high result does not prove a clot, because D-dimer also rises with age, pregnancy, infection, surgery, cancer and COVID.",
+        "After 50 many doctors use an age-adjusted cut-off of age times 10, so the limit for a 70-year-old is 700.",
+        "In late pregnancy almost every woman has a result above 500, so the usual cut-off does not apply.",
+        "One swollen painful leg, sudden breathlessness, or chest pain that worsens on breathing means the emergency department, without waiting for any test."
+      ],
+      "sections": [
+        {
+          "h2": "What is a normal D-dimer level?",
+          "paras": [
+            "A normal D-dimer result in most labs is below 0.5 mg/L FEU, which is the same as 500 ng/mL or 500 µg/L depending on how it is written. If your result is under this cut-off and your doctor judges your chance of a clot to be low, a deep vein thrombosis or a lung clot is ruled out with very high confidence, and you usually need no scan at all.",
+            "If the result is above the cut-off, this is where many people go wrong: a high result does not mean you have a clot. D-dimer is a small protein fragment made whenever the body breaks down any blood clot, even a tiny one in a wound or an inflamed area. That is why the number rises in many situations that have nothing to do with a clot in the leg or lung.",
+            "Put simply, the test is very good at ruling a clot out and poor at ruling one in. It is a tool for excluding the diagnosis, not confirming it, which is why doctors usually order it only after estimating the chance of a clot from symptoms and examination, and never use it alone to decide that one is present.",
+            "Check the unit on your report too. Some labs report in FEU units and others in DDU, and a DDU result is roughly half the FEU figure, so the cut-off there is around 250 rather than 500. There is no single international standard for this test, so rely on the cut-off printed beside your result."
+          ],
+          "visual": {"type": "range-scale", "title": "Where your D-dimer result sits", "label": "D-dimer", "unit": "mg/L FEU", "min": 0, "max": 3,
+            "zones": [{"to": 0.5, "tone": "good", "label": "Negative"}, {"to": 1, "tone": "warn", "label": "Mildly raised"}, {"to": 3, "tone": "warn", "label": "Raised"}],
+            "marker": {"value": 0.68, "label": "Example: age 75, below adjusted 0.75"},
+            "source": "MedlinePlus: D-Dimer Test", "source_url": "https://medlineplus.gov/lab-tests/d-dimer-test/"}
+        },
+        {
+          "h2": "Why is D-dimer high without a blood clot?",
+          "paras": [
+            "D-dimer rises whenever there is clotting and clot breakdown in the body, even when that activity is normal and useful. So the most common reasons for a high result are not clots at all but older age, pregnancy and the weeks after birth, surgery, fractures and injuries, infections such as pneumonia or a urinary infection, liver and kidney disease, cancer, and chronic inflammatory conditions.",
+            "It is also raised in hospital inpatients generally, so a large share of them have a high result for one reason or another. That makes the test less useful the older and sicker the patient, and most useful in a relatively healthy person who comes to the emergency department with a single symptom such as a painful leg.",
+            "It is important to understand that a bigger number does not necessarily mean a bigger clot. A result of 2 or 3 may come from pneumonia, while 0.9 may come with a real clot. Your doctor does not read the number alone but places it alongside your symptoms and risk factors, then decides whether imaging is needed.",
+            "A common way this test is done in the region is as part of a package at a private lab, or after a cold, and when it comes back slightly high the worry begins. In that situation a number with no symptoms rarely means anything, and the right step is to see a doctor rather than to look for blood thinners."
+          ],
+          "visual": {"type": "table", "title": "Common reasons for a high D-dimer",
+            "head": ["Cause", "Does it mean a clot?", "Note"],
+            "rows": [
+              ["Older age", "No", "The level creeps up after 50"],
+              ["Pregnancy and after birth", "Not necessarily", "Rises normally in each trimester"],
+              ["Recent surgery, fracture or injury", "Not necessarily", "But real clot risk is raised too"],
+              ["Infection or inflammation", "Usually not", "CRP is often raised as well"],
+              ["COVID-19", "Not necessarily", "A very high level reflects severe illness"],
+              ["Cancer and liver disease", "Not necessarily", "Many have a raised baseline"],
+              ["Vein or lung clot", "Yes", "Confirmed by a scan, not the blood test"]
+            ]}
+        },
+        {
+          "h2": "D-dimer normal range by age: the adjusted cut-off chart",
+          "paras": [
+            "D-dimer rises naturally with age, so the fixed cut-off of 500 makes most older people look as if they have a high result, and many are sent for scans they do not need. To solve this, researchers proposed an age-adjusted cut-off for people over 50, equal to age multiplied by 10 in µg/L.",
+            "The ADJUST-PE study, published in JAMA in 2014, tested this approach in 3,346 patients with suspected lung clots across 19 European centres. In those aged 75 and over, the adjusted cut-off raised the share in whom a clot could be ruled out by the blood test alone from 6.4 percent to 29.7 percent, with no additional missed clots. The three-month failure rate in people whose result fell between 500 and their adjusted cut-off was just 0.3 percent.",
+            "This does not mean every lab applies the adjusted cut-off automatically. Most labs print 500 for everyone, and it is your doctor who decides to use the adjusted limit, and only when the clinical probability of a clot is not high. If you are 70 and your result is 0.65, ask your doctor whether this rule applies to you before you worry."
+          ],
+          "visual": {"type": "table", "title": "Age-adjusted cut-off (age x 10)",
+            "head": ["Age", "Adjusted cut-off (µg/L FEU)", "In mg/L FEU"],
+            "rows": [
+              ["Under 50", "500", "0.50"],
+              ["55 years", "550", "0.55"],
+              ["60 years", "600", "0.60"],
+              ["70 years", "700", "0.70"],
+              ["80 years", "800", "0.80"],
+              ["90 years", "900", "0.90"]
+            ],
+            "source": "Righini et al, JAMA, 2014", "source_url": "https://pubmed.ncbi.nlm.nih.gov/24643601/"}
+        },
+        {
+          "h2": "D-dimer in pregnancy: why it is high in almost every pregnant woman",
+          "paras": [
+            "In pregnancy the body prepares to protect the mother from bleeding at delivery, so clotting and clot breakdown both increase, and D-dimer climbs steadily month by month. This is a normal rise that does not mean a clot, but it confuses many pregnant women when the test is ordered during check-ups or in the emergency department.",
+            "A Spanish study published in 2018 followed 102 healthy pregnant women and found that D-dimer rose steadily through pregnancy, with 99 percent of them above 500 in the third trimester. The upper normal limit was about 1,202 in the first trimester, 3,258 in the second and 3,333 in the third, in µg/L.",
+            "Yet pregnancy and the weeks after birth, especially the first six weeks after a caesarean section, are also a time of genuinely higher clot risk. So if a pregnant or postnatal woman develops a swollen leg or sudden breathlessness, the doctor will not wait for this test but will usually go straight to imaging, such as an ultrasound of the leg."
+          ],
+          "visual": {"type": "bar", "title": "Upper normal D-dimer in each trimester", "unit": "µg/L",
+            "items": [
+              {"label": "Usual non-pregnant cut-off", "value": 500, "tone": "good"},
+              {"label": "First trimester", "value": 1202},
+              {"label": "Second trimester", "value": 3258},
+              {"label": "Third trimester", "value": 3333, "tone": "warn", "highlight": true}
+            ],
+            "source": "Gutiérrez García et al, Scandinavian Journal of Clinical and Laboratory Investigation, 2018", "source_url": "https://pubmed.ncbi.nlm.nih.gov/29975107/"}
+        },
+        {
+          "h2": "How do doctors actually use D-dimer to diagnose a clot?",
+          "paras": [
+            "The proper approach starts with the examination, not the test. The doctor first estimates the chance of a clot with a clinical score such as the Wells score, which asks about leg swelling, heart rate, recent surgery, previous clots, cancer and other factors. If the probability is low or moderate, a D-dimer is ordered: a negative result usually ends the search, and a high one leads to imaging.",
+            "If the probability is high from the start, there is no point ordering the test, because a negative result cannot rule out a clot in someone with strong symptoms. The doctor goes straight to imaging: an ultrasound of the leg for a deep vein thrombosis, or a CT scan of the lung arteries with contrast, called CTPA, for a lung clot.",
+            "This sequence is not always followed in practice. A 2023 study from an emergency department in Riyadh looked at 661 patients who had a CT scan for a suspected lung clot and found that a clinical probability score was documented in only 2.3 percent of them, concluding that many of these scans could have been avoided by using the score together with D-dimer. That means you are entitled to ask your doctor: what is my chance of a clot, and do I really need this scan?"
+          ],
+          "visual": {"type": "steps", "title": "The usual steps when a clot is suspected",
+            "items": [
+              "Estimate the probability of a clot from symptoms and examination with a score such as Wells",
+              "Low or moderate probability: order a D-dimer",
+              "Negative result, or below the age-adjusted cut-off: a clot is usually ruled out",
+              "Raised result: leg ultrasound or CT scan of the lung arteries",
+              "High probability from the start: go straight to imaging without waiting for the test"
+            ]}
+        },
+        {
+          "h2": "High D-dimer after COVID or an infection: should you worry?",
+          "paras": [
+            "D-dimer became famous during the COVID-19 pandemic because doctors noticed that a very high level on admission went with severe illness. A Wuhan study published in The Lancet in 2020 of 191 hospital inpatients found that a D-dimer above 1 µg/mL on admission was linked with a much higher risk of dying in hospital.",
+            "That finding concerns seriously ill inpatients, though, and does not apply to someone who had COVID or a cold weeks ago and then found a slightly raised result. Infections in general raise D-dimer for days or weeks before it gradually returns to normal, and a mild rise after recovery with no symptoms does not mean a clot.",
+            "What matters is not the number but the symptoms: new breathlessness that is getting worse, chest pain, a swollen leg, or an unexplained racing heart after an infection. These need a doctor. A number on its own with no symptoms is never a reason to start blood thinners yourself, because unnecessary blood thinners can cause serious bleeding."
+          ]
+        },
+        {
+          "h2": "Blood clot symptoms that need the emergency department now",
+          "paras": [
+            "A deep vein thrombosis, or DVT, usually affects one leg: swelling of the leg or calf, pain or tightness that worsens on walking, and warmth and redness of the skin. A pulmonary embolism, a clot in the lung, may follow it or come alone: sudden breathlessness, chest pain that worsens with a deep breath, a racing heart, and sometimes coughing blood or fainting.",
+            "In these situations do not go to a lab for a D-dimer and wait for the result. Go straight to the emergency department, because diagnosis needs an examination and a scan, and a lung clot can become life-threatening within hours.",
+            "Be especially alert if you have risk factors: recent surgery or a fracture, a leg in plaster, long bed rest, pregnancy or birth in the last six weeks, an oestrogen-containing contraceptive pill, cancer, a previous clot, or a recent long journey."
+          ],
+          "visual": {"type": "callout", "tone": "bad", "title": "Go to the emergency department now if you have",
+            "items": [
+              "Swelling of one leg with pain or tightness in the calf",
+              "Sudden breathlessness with no clear cause",
+              "Chest pain that worsens when you breathe in deeply or cough",
+              "Coughing up blood",
+              "A racing heart, severe dizziness or fainting",
+              "Any of these after a recent birth, operation or long journey"
+            ]}
+        },
+        {
+          "h2": "Long-haul flights and after childbirth: when is clot risk really higher?",
+          "paras": [
+            "Many readers fly long routes between the Gulf and Europe, America or East Asia, or spend long hours on buses during Hajj and Umrah journeys. A German study published in 2003 of 964 passengers returning from flights of 8 hours or more found venous clots in 2.8 percent, compared with 1 percent of people who had not travelled, and most were small clots in the calf muscles.",
+            "Notably, everyone who developed a clot in that study had at least one risk factor, most commonly being over 45 or overweight. So a young healthy traveller's risk is low, while someone with risk factors benefits from walking the aisle every hour or two, moving the ankles while seated, and drinking water, and should ask a doctor about compression stockings before travelling.",
+            "After childbirth, especially a caesarean, clot risk stays raised for the first six weeks. Doctors prescribe blood-thinning injections after a caesarean for some women, depending on their risk factors. If you have been prescribed these injections, complete them as directed, and do not rely on a D-dimer to reassure yourself, because it is naturally high during this period.",
+            "If you already take a blood thinner, your doctor may check clotting tests such as INR regularly, and these are entirely different from D-dimer: the first measures how the medicine is working, while the second looks for the traces of clots being broken down."
+          ]
+        }
+      ],
+      "tie": "With the Sihtak app you can photograph your D-dimer report so the lab scanner saves the number, its unit and the date, and you can ask the AI assistant what your result means for your age before you see your doctor. It is a helping tool only: a swollen leg or sudden breathlessness means the emergency department, not the app.",
+      "faqs": [
+        {"q": "What is a normal D-dimer level?", "a": "In most labs it is below 0.5 mg/L FEU, or 500 ng/mL. If the unit is DDU the cut-off is roughly half that, so use the limit printed on your report."},
+        {"q": "Does a high D-dimer mean I have a blood clot?", "a": "Not necessarily. D-dimer rises with age, pregnancy, infection, surgery, cancer and COVID, and the test is better at ruling a clot out than ruling one in. Diagnosis needs an examination and a scan."},
+        {"q": "What is the age-adjusted D-dimer cut-off?", "a": "After 50 it equals your age multiplied by 10 in µg/L FEU, so 700 for a 70-year-old. Doctors use it only when the clinical probability of a clot is not high."},
+        {"q": "Why is D-dimer high in pregnancy?", "a": "The body increases clotting activity in preparation for birth, so the level rises with each trimester. In one study of 102 pregnant women, 99 percent had a result above 500 in the third trimester."},
+        {"q": "Do I need to fast for a D-dimer test?", "a": "No fasting is needed, and it can be done at any time. Tell your doctor if you take blood thinners, because they can lower the result."},
+        {"q": "My D-dimer was high after COVID. Should I take a blood thinner?", "a": "Never start a blood thinner on your own, because it can cause serious bleeding. A mild rise after an infection with no symptoms is common, so see a doctor if you develop breathlessness, chest pain or a swollen leg."},
+        {"q": "Does a negative D-dimer always rule out a clot?", "a": "It rules one out with high confidence when the clinical probability is low or moderate. If symptoms are strong, your doctor may still order a scan even with a negative result."}
+      ]
+    }
+  }
+}

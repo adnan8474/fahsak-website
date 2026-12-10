@@ -1,0 +1,529 @@
+{
+  "slug": "fsh-lh-estradiol-tests",
+  "category": "womens-health",
+  "chip_ar": "صحة المرأة",
+  "chip_en": "Women's Health",
+  "date_iso": "2026-11-29",
+  "sources": [
+    {
+      "label": "Practice Committee of the American Society for Reproductive Medicine. Electronic address: asrm@asrm.org, Practice Committee of the American Society for Reproductive Medicine: Testing and interpreting measures of ovarian reserve: a committee opinion, Fertility and sterility, 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33280722/"
+    },
+    {
+      "label": "Teede HJ, Tay CT, Laven JJE et al: Recommendations From the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome, The Journal of clinical endocrinology and metabolism, 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37580314/"
+    },
+    {
+      "label": "Saadia Z: Follicle Stimulating Hormone (LH: FSH) Ratio in Polycystic Ovary Syndrome (PCOS) - Obese vs. Non- Obese Women, Medical archives (Sarajevo, Bosnia and Herzegovina), 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33041447/"
+    },
+    {
+      "label": "Le MT, Le VNS, Le DD et al: Exploration of the role of anti-Mullerian hormone and LH/FSH ratio in diagnosis of polycystic ovary syndrome, Clinical endocrinology, 2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30636332/"
+    },
+    {
+      "label": "Steiner AZ, Pritchard D, Stanczyk FZ et al: Association Between Biomarkers of Ovarian Reserve and Infertility Among Older Women of Reproductive Age, JAMA, 2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29049585/"
+    },
+    {
+      "label": "Harlow SD, Gass M, Hall JE et al: Executive summary of the Stages of Reproductive Aging Workshop + 10: addressing the unfinished agenda of staging reproductive aging, The Journal of clinical endocrinology and metabolism, 2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22344196/"
+    }
+  ],
+  "content": {
+    "ar": {
+      "title": "تحليل FSH و LH في اليوم الثالث: جدول المعدلات حسب الدورة",
+      "desc": "جدول معدلات FSH وLH والاستروجين E2 حسب مرحلة الدورة، ولماذا يجرى التحليل في اليوم الثاني أو الثالث، ومعنى نسبة LH إلى FSH، وارتفاع FSH ومخزون المبيض.",
+      "keywords": "تحليل هرمونات الخصوبة, تحليل FSH و LH, تحليل الهرمونات في اليوم الثالث من الدورة, نسبة LH الى FSH, تحليل الاستروجين E2, ارتفاع هرمون FSH, هرمون المنشط للحوصلة, هرمون الاباضة LH, تحليل الاستراديول",
+      "h1": "تحليل FSH وLH والاستروجين (E2): لماذا اليوم الثالث من الدورة، وكيف تقرئين أرقامك دون ذعر",
+      "takeaways": [
+        "يجرى تحليل FSH وLH والاستروجين E2 عادة في اليوم الثاني أو الثالث من الدورة، لأن الأرقام تتغير كثيرا من يوم إلى آخر وتقارن بمعدلات تلك المرحلة.",
+        "رقم واحد خارج المعدل لا يعني مشكلة إذا كان مأخوذا في يوم آخر من الدورة، فالـ LH مثلا يرتفع عشرات المرات يوم الإباضة.",
+        "نسبة LH إلى FSH المرتفعة شائعة في تكيس المبايض، لكنها لم تعد من معايير تشخيصه.",
+        "ارتفاع FSH في اليوم الثالث قد يدل على انخفاض مخزون المبيض، وتحليل AMH أدق وأثبت منه.",
+        "حبوب منع الحمل والرضاعة وانقطاع الدورة تغير النتائج، فأخبري الطبيب بها قبل التفسير."
+      ],
+      "sections": [
+        {
+          "h2": "ما هو تحليل FSH وLH في اليوم الثالث من الدورة؟",
+          "paras": [
+            "تحليل هرمونات الخصوبة في اليوم الثالث هو قياس ثلاثة هرمونات في عينة دم واحدة تؤخذ في اليوم الثاني أو الثالث من الدورة الشهرية: الهرمون المنبه للجريب (FSH)، والهرمون الملوتن (LH)، والاستراديول (Estradiol) الذي يكتب في التقارير غالبا E2. يعطي هذا التحليل صورة عن عمل المبيضين والغدة النخامية في بداية الدورة، قبل أن تبدأ التغيرات الكبيرة التي تسبق الإباضة.",
+            "يفرز FSH وLH من الغدة النخامية في الدماغ. يحث FSH المبيض على تنمية الجريبات، وهي الأكياس الصغيرة التي تحمل البويضات، ويطلق LH الإباضة ويساعد على إنتاج الهرمونات. أما الاستراديول فهو أهم أنواع الاستروجين، ويفرزه الجريب النامي نفسه، فيرتفع كلما كبر الجريب.",
+            "سبب اختيار اليوم الثاني أو الثالث بسيط: في هذه الأيام تكون الهرمونات في أدنى مستوياتها وأكثرها ثباتا، فيمكن مقارنة النتيجة بمعدل معروف. أما إذا سحبت العينة في منتصف الدورة أو بعد الإباضة، فستأتي الأرقام مختلفة تماما، وهذا ما يسبب كثيرا من الذعر غير المبرر عند قراءة النتائج."
+          ],
+          "visual": {
+            "type": "range-scale",
+            "title": "أين تقع نتيجة FSH في اليوم الثالث",
+            "label": "FSH",
+            "unit": "IU/L",
+            "min": 0,
+            "max": 25,
+            "zones": [
+              {
+                "to": 10,
+                "tone": "good",
+                "label": "المعتاد"
+              },
+              {
+                "to": 15,
+                "tone": "warn",
+                "label": "مرتفع قليلا"
+              },
+              {
+                "to": 25,
+                "tone": "bad",
+                "label": "مرتفع"
+              }
+            ],
+            "marker": {
+              "value": 11.5,
+              "label": "مثال"
+            },
+            "source": "حدود تقريبية شائعة في عيادات الخصوبة، وتختلف بين المختبرات"
+          }
+        },
+        {
+          "h2": "جدول معدلات FSH وLH والاستروجين حسب مرحلة الدورة",
+          "paras": [
+            "معظم الصفحات تعطيك رقما واحدا لكل هرمون، وهذا سبب قلق كثير من النساء. الحقيقة أن لكل هرمون عدة معدلات طبيعية حسب يوم الدورة، والمختبر الجيد يطبعها كلها على الورقة. الجدول التالي يعرض المعدلات التقريبية الشائعة في كثير من المختبرات العربية التي تستخدم أجهزة القياس المناعي الحديثة.",
+            "انظري إلى عمود الإباضة: LH قد يصل إلى عشرات الوحدات، والاستراديول إلى بضع مئات. هذه أرقام طبيعية تماما في يوم الإباضة، لكنها قد تبدو مخيفة لامرأة تقارنها بمعدل اليوم الثالث. ولهذا اكتبي دائما يوم الدورة الذي سحبت فيه العينة، واطلبي من المختبر أن يكتبه على الورقة.",
+            "وتذكري أن الأرقام في الجدول تقريبية، وأن مختبرك قد يستخدم جهازا آخر بحدود مختلفة قليلا. الوحدتان IU/L وmIU/mL متساويتان في القيمة لـ FSH وLH، أما الاستراديول فيكتب غالبا بوحدة pg/mL، وبعض المختبرات تكتبه بوحدة pmol/L التي تعطي رقما أكبر بنحو 3.67 مرة.",
+            "ومن المفيد أن تعرفي أن بعض المختبرات الصغيرة لا تطبع إلا مدى المرحلة الجريبية، أو تطبع مدى عاما واحدا للنساء. في هذه الحالة لا تحكمي على رقم الإباضة أو المرحلة الأصفرية بهذا المدى، واسألي المختبر عن المعدلات الكاملة لجهازه، أو اعرضي الورقة على الطبيب مع تاريخ آخر دورة."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "المعدلات التقريبية حسب مرحلة الدورة",
+            "head": [
+              "المرحلة",
+              "FSH (IU/L)",
+              "LH (IU/L)",
+              "E2 (pg/mL)"
+            ],
+            "rows": [
+              [
+                "الجريبية (اليوم 2 إلى 5)",
+                "3.5 إلى 12.5",
+                "2.4 إلى 12.6",
+                "12.5 إلى 166"
+              ],
+              [
+                "الإباضة (منتصف الدورة)",
+                "4.7 إلى 21.5",
+                "14 إلى 95.6",
+                "85.8 إلى 498"
+              ],
+              [
+                "الأصفرية (بعد الإباضة)",
+                "1.7 إلى 7.7",
+                "1 إلى 11.4",
+                "43.8 إلى 211"
+              ],
+              [
+                "بعد انقطاع الطمث",
+                "25.8 إلى 134.8",
+                "7.7 إلى 58.5",
+                "أقل من 5 إلى 54.7"
+              ]
+            ],
+            "source": "معدلات مرجعية شائعة لأجهزة القياس المناعي، وتختلف قليلا بين المختبرات"
+          }
+        },
+        {
+          "h2": "لماذا يجب أن يكون التحليل في اليوم الثاني أو الثالث من الدورة؟",
+          "paras": [
+            "اليوم الأول من الدورة هو أول يوم ينزل فيه دم واضح، لا مجرد تنقيط بني. في اليومين الثاني والثالث يكون الاستراديول منخفضا، فيظهر FSH على حقيقته. فإذا كان المبيض يعمل جيدا، يكفي قليل من FSH لتحريكه، وإذا كان مخزونه ضعيفا، ترفع النخامية FSH لتعويض ذلك.",
+            "هنا تأتي أهمية قياس الاستراديول مع FSH في العينة نفسها. إذا كان الاستراديول مرتفعا في اليوم الثالث، فوق 60 إلى 80 pg/mL تقريبا، فقد يكبت FSH ويجعله يبدو طبيعيا بشكل مضلل. لذلك لا يقرأ FSH وحده، بل مع E2 دائما، وهذه نقطة تغفلها معظم الصفحات العربية.",
+            "وإذا كانت دورتك غير منتظمة أو منقطعة، فلا يوجد يوم ثالث حقيقي. في هذه الحالة قد يطلب الطبيب التحليل في أي يوم، أو بعد نزول دورة بدواء، ويفسر النتيجة مع السونار. والمهم ألا تجري التحليل وأنت تأخذين حبوب منع الحمل أو علاجا هرمونيا، لأنها تكبت FSH وLH وتجعل الأرقام بلا معنى."
+          ],
+          "visual": {
+            "type": "steps",
+            "title": "كيف تستعدين لتحليل هرمونات اليوم الثالث",
+            "items": [
+              "احسبي اليوم الأول من أول دم واضح وليس من التنقيط",
+              "احجزي السحب صباحا في اليوم الثاني أو الثالث",
+              "اطلبي FSH وLH وE2 معا في العينة نفسها، ومعها AMH إذا طلبه الطبيب",
+              "أخبري المختبر بأي حبوب منع حمل أو علاج هرموني أو رضاعة",
+              "احتفظي بالورقة واكتبي عليها يوم الدورة بخط واضح"
+            ]
+          }
+        },
+        {
+          "h2": "نسبة LH إلى FSH وتكيس المبايض: هل ما زالت تعتمد؟",
+          "paras": [
+            "في كثير من النساء المصابات بتكيس المبايض يكون LH أعلى من FSH، فتصبح النسبة بينهما 2 أو أكثر. ولذلك اعتاد الأطباء لعقود أن يعدوا هذه النسبة علامة على التكيس. في دراسة من عيادة جامعة القصيم في السعودية نشرت عام 2020 وشملت 63 امرأة مصابة بالتكيس، كان متوسط النسبة نحو 2.8، سواء عند النحيفات أو صاحبات الوزن الزائد.",
+            "لكن النسبة لا ترتفع عند كل مصابة، وقد ترتفع عند امرأة غير مصابة إذا سحبت العينة قرب الإباضة. ولهذا لم تعد النسبة من معايير تشخيص تكيس المبايض. الإرشادات الدولية لعام 2023 تعتمد على ثلاثة أمور: اضطراب الإباضة أو الدورة، وعلامات ارتفاع الهرمون الذكري في الشكل أو التحليل، ومظهر المبيض في السونار أو ارتفاع AMH، ويكفي اثنان منها بعد استبعاد أسباب أخرى.",
+            "وفي دراسة من فيتنام نشرت عام 2019 شملت 863 امرأة، كانت قدرة نسبة LH إلى FSH على تمييز التكيس قريبة من قدرة AMH، لكن الباحثين خلصوا إلى أن أيا منهما وحده لا يكفي للتشخيص. فإذا كانت نسبتك مرتفعة، فهي معلومة مفيدة للطبيب، لكنها ليست حكما. وتجدين التفاصيل الكاملة في مقالنا عن تكيس المبايض."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "info",
+            "title": "كيف يشخص تكيس المبايض اليوم",
+            "items": [
+              "دورة غير منتظمة أو غياب الإباضة",
+              "علامات ارتفاع الهرمون الذكري، مثل الشعر الزائد أو حب الشباب، أو ارتفاعه في التحليل",
+              "مظهر متعدد الجريبات في السونار أو ارتفاع AMH عند البالغات",
+              "يكفي اثنان من الثلاثة بعد استبعاد أسباب أخرى، ونسبة LH إلى FSH ليست منها"
+            ],
+            "source": "Teede وزملاؤها، الإرشادات الدولية لتكيس المبايض 2023",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/37580314/"
+          }
+        },
+        {
+          "h2": "ارتفاع FSH في اليوم الثالث: هل يعني ضعف مخزون المبيض؟",
+          "paras": [
+            "مع تقدم المرأة في العمر يقل عدد الجريبات في المبيض، فترفع النخامية FSH لتحفيز ما تبقى. لذلك يعد FSH المرتفع في اليوم الثالث، فوق 10 IU/L تقريبا، علامة محتملة على انخفاض مخزون المبيض، وكلما ارتفع زاد الاحتمال. لكن الجمعية الأمريكية لطب الإنجاب تشير في رأيها لعام 2020 إلى أن FSH يتذبذب كثيرا من دورة إلى أخرى، وأن رقما واحدا مرتفعا قد لا يتكرر.",
+            "ولهذا يفضل الأطباء اليوم تحليل الهرمون المضاد لمولر (AMH) مع عد الجريبات بالسونار، لأنهما أثبت وأدق في تقدير مخزون المبيض، ويمكن إجراء AMH في أي يوم من الدورة. وتجدين شرحا وافيا في مقالنا عن تحليل AMH ومخزون المبيض.",
+            "والأهم أن مخزون المبيض لا يساوي القدرة على الحمل. في دراسة نشرت عام 2017 في مجلة JAMA تابعت نساء بين 30 و44 عاما يحاولن الحمل طبيعيا، لم يرتبط انخفاض AMH أو ارتفاع FSH بانخفاض فرصة الحمل خلال سنة. هذه الأرقام تتنبأ بعدد البويضات التي يمكن جمعها في أطفال الأنابيب، لا بفرصتك في الحمل الطبيعي، والعمر يبقى العامل الأهم.",
+            "ومن الأخطاء الشائعة في المنطقة أن تعيد المرأة تحليل FSH كل شهر في مختبر مختلف، وتختار في كل مرة الرقم الأقل لتطمئن، أو الأعلى فتفزع. الأفضل أن يجرى التحليل مرة في اليوم الثالث، ومعه AMH والسونار، ثم يبنى القرار على الصورة الكاملة. وإذا كنت تفكرين في تأجيل الحمل لسنوات، فهذا النقاش مع طبيبة النساء أهم من أي رقم منفرد."
+          ]
+        },
+        {
+          "h2": "FSH وانقطاع الطمث: متى يؤكد التحليل سن اليأس؟",
+          "paras": [
+            "عندما يتوقف المبيض عن العمل في سن اليأس، يرتفع FSH ارتفاعا كبيرا وينخفض الاستراديول. ولذلك نرى بعد انقطاع الطمث أرقاما مثل 40 أو 80 IU/L، وهي طبيعية تماما في هذه المرحلة ولا تعني مرضا.",
+            "لكن في الفترة التي تسبق الانقطاع، أي مرحلة ما حول انقطاع الطمث، تتقلب الهرمونات بشدة. قد يأتي FSH مرتفعا في شهر وطبيعيا في الشهر التالي، لأن المبيض ينتج جريبا أحيانا ثم يتوقف. نظام تصنيف مراحل الشيخوخة الإنجابية المعروف باسم STRAW+10، الذي نشر عام 2012، يعتمد أساسا على انتظام الدورة لا على التحليل. ولذلك لا تحتاج المرأة فوق 45 عاما التي تغيرت دورتها وظهرت لديها الهبات الساخنة إلى تحليل FSH في الغالب لتشخيص اقتراب سن اليأس.",
+            "يختلف الأمر إذا كان عمرك أقل من 40 عاما وانقطعت دورتك أربعة أشهر أو أكثر. هنا يطلب الطبيب FSH مرتين بفاصل أسابيع، فإذا جاء مرتفعا بوضوح في المرتين، فقد يكون السبب قصور المبيض المبكر، وهي حالة تحتاج إلى متابعة وعلاج لحماية العظام والقلب. اقرئي المزيد في مقالنا عن انقطاع الطمث."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "bad",
+            "title": "راجعي الطبيب ولا تكتفي بالتحليل إذا كان لديك",
+            "items": [
+              "انقطاع الدورة أكثر من ثلاثة أشهر قبل سن الأربعين دون حمل",
+              "نزف مهبلي بعد سن اليأس بأي كمية",
+              "إفرازات حليبية من الثدي دون رضاعة مع اضطراب الدورة",
+              "صداع مستمر مع اضطراب في الرؤية واضطراب في الدورة",
+              "تأخر الحمل سنة كاملة، أو ستة أشهر إذا تجاوزت 35 عاما"
+            ]
+          }
+        },
+        {
+          "h2": "تحليل الاستروجين E2: متى يكون مرتفعا أو منخفضا؟",
+          "paras": [
+            "الاستراديول المنخفض جدا خارج سن اليأس قد يحدث مع انقطاع الدورة الناتج عن قلة الأكل أو الرياضة الشديدة أو الضغط النفسي، وهو ما يسمى انقطاع الطمث الوطائي، ومع ارتفاع هرمون الحليب البرولاكتين، ومع الرضاعة الطبيعية. وفي هذه الحالات يكون FSH وLH منخفضين أو طبيعيين أيضا، لأن المشكلة في الإشارة من الدماغ لا في المبيض.",
+            "أما الاستراديول المرتفع فيكون طبيعيا في منتصف الدورة، وأثناء الحمل، وأثناء تنشيط التبويض بالحقن. وفي اليوم الثالث قد يرتفع بسبب كيس وظيفي بقي من الدورة السابقة، وهو كيس بسيط يختفي غالبا وحده، لكنه قد يدفع الطبيب إلى تأجيل بدء التنشيط.",
+            "وفي متابعة أطفال الأنابيب يقاس الاستراديول عدة مرات لمتابعة نمو الجريبات، والأرقام هناك تصل إلى آلاف، وهذا متوقع ولا يقارن بمعدلات الدورة الطبيعية. فلا تقارني ورقة متابعة التنشيط بجدول على الإنترنت.",
+            "وتسأل كثير من النساء عن تحليل الاستروجين لمعرفة سبب الهبات الساخنة أو جفاف المهبل أو تساقط الشعر. في الحقيقة لا يحتاج الطبيب غالبا إلى هذا الرقم ليقرر العلاج، لأن الاستراديول يتبدل من يوم إلى آخر، والأعراض نفسها أصدق في التعبير عن حالتك. وإذا وصف لك علاج هرموني، فالمتابعة تكون عادة بالأعراض والفحص، لا بتحليل الاستراديول المتكرر."
+          ]
+        },
+        {
+          "h2": "تحليل FSH عند الرجال: ماذا يعني ارتفاعه؟",
+          "paras": [
+            "يطلب تحليل FSH وLH للرجال أيضا، خصوصا عند تأخر الإنجاب أو ضعف الحيوانات المنوية. عند الرجل يحث FSH الخصيتين على إنتاج الحيوانات المنوية، ويحث LH على إنتاج التستوستيرون، والمعدل الطبيعي لـ FSH عند الرجل البالغ يقارب 1.5 إلى 12.4 IU/L في كثير من المختبرات.",
+            "إذا كان FSH مرتفعا بوضوح مع غياب الحيوانات المنوية في التحليل، فهذا يوحي غالبا بأن المشكلة في الخصية نفسها، لا في انسداد القنوات. وإذا كان FSH وLH منخفضين جدا عند رجل يرتاد النادي الرياضي، فأول سؤال هو عن إبر التستوستيرون أو المنشطات، لأنها توقف هذه الهرمونات. هذا التمييز يحدد العلاج كليا.",
+            "لذلك يقرأ FSH عند الرجل دائما مع تحليل السائل المنوي ومع التستوستيرون. ونصيحتنا للأزواج أن يجري الرجل تحليل السائل المنوي مبكرا في رحلة فحوصات الخصوبة، بالتوازي مع تحاليل الزوجة لا بعدها، لأن نحو نصف حالات تأخر الحمل يكون للرجل دور فيها."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "قراءة FSH وLH معا: أنماط شائعة",
+            "head": [
+              "النمط",
+              "الاحتمال الأقرب",
+              "الخطوة التالية عادة"
+            ],
+            "rows": [
+              [
+                "FSH مرتفع وE2 منخفض في اليوم الثالث",
+                "انخفاض مخزون المبيض أو اقتراب سن اليأس",
+                "AMH وعد الجريبات بالسونار"
+              ],
+              [
+                "LH أعلى من FSH بوضوح مع دورة غير منتظمة",
+                "قد يتماشى مع تكيس المبايض",
+                "تقييم كامل حسب معايير 2023"
+              ],
+              [
+                "FSH وLH منخفضان مع دورة منقطعة",
+                "مشكلة في الإشارة من الدماغ",
+                "البرولاكتين وTSH وتقييم الوزن والتغذية"
+              ],
+              [
+                "FSH مرتفع عند رجل بلا حيوانات منوية",
+                "مشكلة في الخصية نفسها",
+                "مراجعة طبيب الذكورة والخصوبة"
+              ]
+            ]
+          }
+        }
+      ],
+      "tie": "سجلي في صحتك تاريخ أول يوم من كل دورة ويوم سحب كل تحليل، فتعرفين دائما في أي مرحلة أخذت العينة، ويرى طبيبك اتجاه FSH وAMH عبر الأشهر بدلا من رقم منفرد.",
+      "faqs": [
+        {
+          "q": "متى أجري تحليل FSH وLH؟",
+          "a": "يجرى عادة في اليوم الثاني أو الثالث من الدورة، ويحسب اليوم الأول من أول دم واضح. في هذه الأيام تكون الهرمونات في أثبت مستوياتها، فتقارن النتيجة بمعدل المرحلة الجريبية."
+        },
+        {
+          "q": "كم المعدل الطبيعي لـ FSH في اليوم الثالث؟",
+          "a": "يقع غالبا بين 3.5 و12.5 IU/L في كثير من المختبرات، وتعد عيادات الخصوبة ما دون 10 مطمئنا عادة. ويجب أن يقرأ مع الاستراديول في العينة نفسها، لأن ارتفاعه قد يخفي ارتفاع FSH."
+        },
+        {
+          "q": "هل نسبة LH إلى FSH المرتفعة تعني تكيس المبايض؟",
+          "a": "ليس بالضرورة. النسبة ترتفع عند كثير من المصابات، لكنها لم تعد من معايير التشخيص في الإرشادات الدولية لعام 2023، وقد ترتفع عند غير المصابة إذا أخذت العينة قرب الإباضة."
+        },
+        {
+          "q": "هل ارتفاع FSH يعني أنني لن أحمل؟",
+          "a": "لا. ارتفاع FSH قد يدل على قلة عدد البويضات، لكنه لا يقيس جودتها ولا يتنبأ جيدا بالحمل الطبيعي. وقد أظهرت دراسة نشرت في JAMA عام 2017 أن هذه الأرقام لم ترتبط بفرصة الحمل خلال سنة عند نساء بين 30 و44 عاما."
+        },
+        {
+          "q": "هل أجري تحليل الهرمونات وأنا آخذ حبوب منع الحمل؟",
+          "a": "لا يفيد ذلك غالبا، لأن الحبوب تكبت FSH وLH وتغير الاستراديول. اسألي الطبيب عن الوقت المناسب بعد التوقف، أما AMH فيتأثر بدرجة أقل."
+        },
+        {
+          "q": "ما المعدل الطبيعي للاستروجين E2؟",
+          "a": "يختلف حسب مرحلة الدورة، فيكون في المرحلة الجريبية نحو 12.5 إلى 166 pg/mL، ويرتفع يوم الإباضة إلى عدة مئات. لذلك لا معنى للرقم دون معرفة يوم الدورة الذي سحبت فيه العينة."
+        },
+        {
+          "q": "هل يحتاج الرجل إلى تحليل FSH؟",
+          "a": "نعم في حالات تأخر الإنجاب أو ضعف الحيوانات المنوية. FSH المرتفع مع غياب الحيوانات المنوية يوحي بمشكلة في الخصية، وFSH وLH المنخفضان جدا قد يدلان على استخدام منشطات أو مشكلة في النخامية."
+        }
+      ]
+    },
+    "en": {
+      "title": "FSH, LH and Estradiol Day 3 Test: Normal Values by Cycle",
+      "desc": "FSH, LH and estradiol (E2) normal values by cycle phase, why the test is done on day 2 or 3, what the LH to FSH ratio means, and what a high FSH says about egg reserve.",
+      "keywords": "fsh lh estradiol test, day 3 fsh normal range, fsh levels by cycle phase, lh fsh ratio pcos, high fsh meaning, estradiol e2 normal range, fertility hormone blood test, fsh test men",
+      "h1": "FSH, LH and estradiol (E2) tests: why day 3 of your cycle, and how to read your numbers without panic",
+      "takeaways": [
+        "FSH, LH and estradiol (E2) are usually tested on day 2 or 3 of the cycle, because the numbers change a lot from day to day and are compared with ranges for that phase.",
+        "One number outside the range means little if it was taken on a different cycle day: LH, for example, rises many times over on the day of ovulation.",
+        "A high LH to FSH ratio is common in PCOS, but it is no longer one of the criteria used to diagnose it.",
+        "A high day 3 FSH can point to reduced ovarian reserve, and AMH is a more accurate and stable test.",
+        "The contraceptive pill, breastfeeding and absent periods all change the results, so tell your doctor before the numbers are interpreted."
+      ],
+      "sections": [
+        {
+          "h2": "What is the day 3 FSH and LH test?",
+          "paras": [
+            "The day 3 fertility hormone test measures three hormones in one blood sample taken on day 2 or 3 of your period: follicle stimulating hormone (FSH), luteinising hormone (LH) and estradiol, which reports usually print as E2. It gives a picture of how your ovaries and pituitary gland are working at the start of the cycle, before the big changes that lead up to ovulation.",
+            "FSH and LH come from the pituitary gland in the brain. FSH tells the ovary to grow follicles, the small sacs that carry eggs, while LH triggers ovulation and helps the ovary make hormones. Estradiol is the main form of oestrogen, made by the growing follicle itself, so it rises as the follicle grows.",
+            "The reason for day 2 or 3 is simple. On these days the hormones are at their lowest and most stable, so the result can be compared with a known range. If the sample is drawn mid-cycle or after ovulation, the numbers will look completely different, and that is behind a great deal of unnecessary panic when women read their results."
+          ],
+          "visual": {
+            "type": "range-scale",
+            "title": "Where your day 3 FSH result sits",
+            "label": "FSH",
+            "unit": "IU/L",
+            "min": 0,
+            "max": 25,
+            "zones": [
+              {
+                "to": 10,
+                "tone": "good",
+                "label": "Usual"
+              },
+              {
+                "to": 15,
+                "tone": "warn",
+                "label": "Slightly high"
+              },
+              {
+                "to": 25,
+                "tone": "bad",
+                "label": "High"
+              }
+            ],
+            "marker": {
+              "value": 11.5,
+              "label": "Example"
+            },
+            "source": "Common approximate cut-offs in fertility clinics; they vary between labs"
+          }
+        },
+        {
+          "h2": "FSH, LH and estradiol normal values by cycle phase",
+          "paras": [
+            "Most pages give you one number per hormone, which is why so many women worry. In reality each hormone has several normal ranges depending on the day of the cycle, and a good lab prints all of them on the report. The table below shows approximate ranges common in many labs across the region that use modern immunoassay analysers.",
+            "Look at the ovulation row. LH can reach several dozen units and estradiol a few hundred. These are entirely normal on ovulation day, but they can look alarming to a woman comparing them with day 3 ranges. So always note the cycle day the sample was drawn, and ask the lab to write it on the report.",
+            "Remember the numbers in the table are approximate and your lab may use a different analyser with slightly different limits. The units IU/L and mIU/mL are equal in value for FSH and LH. Estradiol is usually given in pg/mL, but some labs use pmol/L, which gives a number about 3.67 times larger.",
+            "It also helps to know that some small labs print only the follicular range, or a single general range for women. In that case, do not judge an ovulation or luteal result against it. Ask the lab for the full ranges for its analyser, or show the report to your doctor along with the date of your last period."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Approximate ranges by cycle phase",
+            "head": [
+              "Phase",
+              "FSH (IU/L)",
+              "LH (IU/L)",
+              "E2 (pg/mL)"
+            ],
+            "rows": [
+              [
+                "Follicular (day 2 to 5)",
+                "3.5 to 12.5",
+                "2.4 to 12.6",
+                "12.5 to 166"
+              ],
+              [
+                "Ovulation (mid-cycle)",
+                "4.7 to 21.5",
+                "14 to 95.6",
+                "85.8 to 498"
+              ],
+              [
+                "Luteal (after ovulation)",
+                "1.7 to 7.7",
+                "1 to 11.4",
+                "43.8 to 211"
+              ],
+              [
+                "After menopause",
+                "25.8 to 134.8",
+                "7.7 to 58.5",
+                "Below 5 to 54.7"
+              ]
+            ],
+            "source": "Common reference ranges for immunoassay analysers; these vary slightly between labs"
+          }
+        },
+        {
+          "h2": "Why must the test be done on day 2 or 3 of your cycle?",
+          "paras": [
+            "Day 1 of your cycle is the first day of real bleeding, not brown spotting. On days 2 and 3 estradiol is low, so FSH shows its true level. If the ovary is working well, a little FSH is enough to stimulate it. If its reserve is low, the pituitary pushes FSH up to compensate.",
+            "This is why estradiol is measured alongside FSH in the same sample. If estradiol is high on day 3, above roughly 60 to 80 pg/mL, it can suppress FSH and make it look misleadingly normal. So FSH is never read alone but always with E2, a point most pages leave out.",
+            "If your cycle is irregular or absent, there is no true day 3. In that case the doctor may order the test on any day, or after a bleed brought on with medicine, and interpret it alongside an ultrasound. What matters is not testing while you take the contraceptive pill or hormone treatment, because they suppress FSH and LH and make the numbers meaningless."
+          ],
+          "visual": {
+            "type": "steps",
+            "title": "How to prepare for a day 3 hormone test",
+            "items": [
+              "Count day 1 from the first real bleeding, not spotting",
+              "Book the blood draw in the morning on day 2 or 3",
+              "Ask for FSH, LH and E2 together in the same sample, plus AMH if your doctor wants it",
+              "Tell the lab about any contraceptive pill, hormone treatment or breastfeeding",
+              "Keep the report and write the cycle day on it clearly"
+            ]
+          }
+        },
+        {
+          "h2": "LH to FSH ratio and PCOS: is it still used?",
+          "paras": [
+            "In many women with polycystic ovary syndrome LH is higher than FSH, so the ratio between them is 2 or more. For decades doctors treated that ratio as a sign of PCOS. In a study from the Qassim University clinic in Saudi Arabia published in 2020, covering 63 women with PCOS, the average ratio was about 2.8, whether the women were slim or overweight.",
+            "But the ratio is not raised in every woman with PCOS, and it can be raised in a woman without it if the sample was taken near ovulation. That is why the ratio is no longer a criterion for diagnosing PCOS. The 2023 international guideline relies on three features: irregular cycles or ovulation problems, signs of high male hormone on examination or in blood tests, and the look of the ovaries on ultrasound or a raised AMH. Two of the three are enough once other causes are ruled out.",
+            "In a Vietnamese study published in 2019 of 863 women, the LH to FSH ratio was about as good as AMH at telling PCOS apart, yet the researchers concluded that neither one alone is enough for diagnosis. So if your ratio is high, it is useful information for your doctor, but not a verdict. Our full guide to PCOS covers the rest."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "info",
+            "title": "How PCOS is diagnosed today",
+            "items": [
+              "Irregular periods or no ovulation",
+              "Signs of high male hormone, such as excess hair or acne, or a raised level in blood tests",
+              "Many small follicles on ultrasound, or a raised AMH in adults",
+              "Two of the three are enough once other causes are excluded, and the LH to FSH ratio is not one of them"
+            ],
+            "source": "Teede et al, International PCOS guideline 2023",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/37580314/"
+          }
+        },
+        {
+          "h2": "High FSH on day 3: does it mean low egg reserve?",
+          "paras": [
+            "As a woman gets older the number of follicles in her ovaries falls, and the pituitary raises FSH to stimulate those that remain. So a high day 3 FSH, above about 10 IU/L, is a possible sign of reduced ovarian reserve, and the higher it is the more likely that becomes. But the American Society for Reproductive Medicine notes in its 2020 opinion that FSH fluctuates a lot from cycle to cycle, and a single high number may not be repeated.",
+            "That is why doctors now prefer anti-Mullerian hormone (AMH) together with an ultrasound follicle count, because both are more stable and more accurate measures of ovarian reserve, and AMH can be done on any day of the cycle. Our guide to the AMH test explains it in full.",
+            "Most important, egg reserve is not the same as the ability to get pregnant. A study published in JAMA in 2017 followed women aged 30 to 44 trying to conceive naturally, and a low AMH or high FSH was not linked with a lower chance of pregnancy within a year. These numbers predict how many eggs can be collected in IVF, not your chance of a natural pregnancy, and age remains the biggest factor.",
+            "A common mistake in the region is repeating FSH every month at a different lab, then holding on to the lowest number for comfort or panicking at the highest. It is better to test once on day 3, together with AMH and an ultrasound, and base decisions on the whole picture. If you are thinking of delaying pregnancy for some years, that conversation with your gynaecologist matters more than any single number."
+          ]
+        },
+        {
+          "h2": "FSH and menopause: when does the test confirm it?",
+          "paras": [
+            "When the ovaries stop working at menopause, FSH rises sharply and estradiol falls. So after menopause we see numbers such as 40 or 80 IU/L, which are entirely normal at that stage and do not mean disease.",
+            "In the years before the last period, though, the perimenopause, hormones swing widely. FSH can be high one month and normal the next, because the ovary still produces a follicle now and then before going quiet again. The STRAW+10 staging system for reproductive ageing, published in 2012, relies mainly on how regular the cycle is rather than on blood tests. So a woman over 45 whose cycle has changed and who has hot flushes usually does not need an FSH test to diagnose the approach of menopause.",
+            "It is different if you are under 40 and your periods have stopped for four months or more. Then the doctor orders FSH twice a few weeks apart, and if it is clearly high both times, the cause may be premature ovarian insufficiency, a condition that needs follow-up and treatment to protect the bones and heart. Read more in our guide to menopause."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "bad",
+            "title": "See a doctor, do not rely on a test alone, if you have",
+            "items": [
+              "Periods stopped for more than three months before age 40, without pregnancy",
+              "Any vaginal bleeding after the menopause",
+              "Milky discharge from the breasts while not breastfeeding, with cycle changes",
+              "Persistent headache with vision problems and cycle changes",
+              "No pregnancy after a full year of trying, or six months if you are over 35"
+            ]
+          }
+        },
+        {
+          "h2": "Estradiol (E2) test: when is it high or low?",
+          "paras": [
+            "A very low estradiol outside menopause can happen when periods stop because of too little food, very heavy exercise or stress, known as hypothalamic amenorrhoea, with a high milk hormone prolactin, and during breastfeeding. In these cases FSH and LH are also low or normal, because the problem is in the signal from the brain, not in the ovary.",
+            "A high estradiol is normal mid-cycle, in pregnancy and during ovarian stimulation with injections. On day 3 it can be raised by a functional cyst left over from the previous cycle, a simple cyst that usually disappears on its own, though it may lead the doctor to delay starting stimulation.",
+            "During IVF monitoring estradiol is measured several times to follow how the follicles grow, and the numbers there reach the thousands. That is expected and cannot be compared with natural cycle ranges, so do not compare your stimulation report with a chart online.",
+            "Many women ask for an oestrogen test to explain hot flushes, vaginal dryness or hair loss. In practice the doctor rarely needs that number to decide on treatment, because estradiol changes from day to day and your symptoms describe your situation more faithfully. If hormone treatment is prescribed, follow-up is usually by symptoms and examination, not by repeated estradiol tests."
+          ]
+        },
+        {
+          "h2": "FSH test in men: what does a high level mean?",
+          "paras": [
+            "FSH and LH are tested in men too, especially when a couple is struggling to conceive or sperm counts are low. In a man FSH drives the testicles to make sperm and LH drives them to make testosterone. The normal FSH range in an adult man is roughly 1.5 to 12.4 IU/L in many labs.",
+            "If FSH is clearly high and there is no sperm in the semen, the problem usually lies in the testicle itself rather than a blockage in the ducts. If FSH and LH are very low in a man who goes to the gym, the first question is about testosterone injections or steroids, because they shut these hormones down. That distinction decides the whole treatment.",
+            "So FSH in a man is always read alongside a semen analysis and testosterone. Our advice to couples is for the man to have a semen analysis early in the round of fertility tests, at the same time as his wife's tests rather than after them, because the man plays a part in around half of couples who are slow to conceive."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Reading FSH and LH together: common patterns",
+            "head": [
+              "Pattern",
+              "Most likely meaning",
+              "Usual next step"
+            ],
+            "rows": [
+              [
+                "High FSH and low E2 on day 3",
+                "Reduced ovarian reserve or approaching menopause",
+                "AMH and ultrasound follicle count"
+              ],
+              [
+                "LH clearly above FSH with irregular periods",
+                "May fit with PCOS",
+                "Full assessment by 2023 criteria"
+              ],
+              [
+                "Low FSH and LH with absent periods",
+                "A signalling problem from the brain",
+                "Prolactin, TSH, and a look at weight and diet"
+              ],
+              [
+                "High FSH in a man with no sperm",
+                "A problem in the testicle itself",
+                "See a male fertility specialist"
+              ]
+            ]
+          }
+        }
+      ],
+      "tie": "Record in Sihtak the first day of each period and the day each test was drawn, so you always know which phase a sample came from, and your doctor can see how FSH and AMH move over months instead of judging one number.",
+      "faqs": [
+        {
+          "q": "When should I have an FSH and LH test?",
+          "a": "Usually on day 2 or 3 of your cycle, counting day 1 as the first day of real bleeding. Hormones are most stable then, so the result can be compared with follicular phase ranges."
+        },
+        {
+          "q": "What is a normal day 3 FSH?",
+          "a": "It usually falls between 3.5 and 12.5 IU/L in many labs, and fertility clinics generally consider below 10 reassuring. It should be read with estradiol from the same sample, because a high estradiol can hide a raised FSH."
+        },
+        {
+          "q": "Does a high LH to FSH ratio mean PCOS?",
+          "a": "Not necessarily. The ratio is raised in many women with PCOS, but it is no longer a diagnostic criterion in the 2023 international guideline, and it can be raised in women without PCOS if the sample is taken near ovulation."
+        },
+        {
+          "q": "Does a high FSH mean I cannot get pregnant?",
+          "a": "No. A high FSH may point to fewer eggs, but it does not measure egg quality and does not predict natural pregnancy well. A 2017 JAMA study found these numbers were not linked with the chance of pregnancy within a year in women aged 30 to 44."
+        },
+        {
+          "q": "Can I test my hormones while on the contraceptive pill?",
+          "a": "It usually is not useful, because the pill suppresses FSH and LH and changes estradiol. Ask your doctor when to test after stopping, though AMH is affected less."
+        },
+        {
+          "q": "What is a normal estradiol (E2) level?",
+          "a": "It depends on the cycle phase: about 12.5 to 166 pg/mL in the follicular phase, rising to several hundred at ovulation. So the number means nothing without knowing which cycle day the sample was drawn."
+        },
+        {
+          "q": "Do men need an FSH test?",
+          "a": "Yes, when a couple is slow to conceive or sperm counts are low. A high FSH with no sperm suggests a problem in the testicle, and very low FSH and LH can point to steroid use or a pituitary problem."
+        }
+      ]
+    }
+  }
+}

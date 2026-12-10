@@ -1,0 +1,356 @@
+{
+  "slug": "bleeding-early-pregnancy",
+  "category": "womens-health",
+  "chip_ar": "صحة المرأة",
+  "chip_en": "Women's health",
+  "date_iso": "2026-12-08",
+  "sources": [
+    {"label": "DeVilbiss EA, Naimi AI, Mumford SL et al: Vaginal bleeding and nausea in early pregnancy as predictors of clinical pregnancy loss, American journal of obstetrics and gynecology, 2020", "url": "https://pubmed.ncbi.nlm.nih.gov/32283071/"},
+    {"label": "Al-Turki HA: Ectopic pregnancy. Prevalence and risk factors in women attending a tertiary care hospital in Saudi Arabia, Saudi medical journal, 2012", "url": "https://pubmed.ncbi.nlm.nih.gov/22886121/"},
+    {"label": "Coomarasamy A, Harb HM, Devall AJ et al: Progesterone to prevent miscarriage in women with early pregnancy bleeding: the PRISM RCT, Health technology assessment (Winchester, England), 2020", "url": "https://pubmed.ncbi.nlm.nih.gov/32609084/"},
+    {"label": "Aleman A, Althabe F, Belizán J et al: Bed rest during pregnancy for preventing miscarriage, The Cochrane database of systematic reviews, 2005", "url": "https://pubmed.ncbi.nlm.nih.gov/15846669/"},
+    {"label": "NICE NG126: Ectopic pregnancy and miscarriage, diagnosis and initial management", "url": "https://www.nice.org.uk/guidance/ng126"},
+    {"label": "NHS: Ectopic pregnancy", "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"},
+    {"label": "NHS: Rhesus disease", "url": "https://www.nhs.uk/conditions/rhesus-disease/"}
+  ],
+  "content": {
+    "ar": {
+      "title": "نزول دم في بداية الحمل: الأسباب وعلامات الإجهاض والخطر",
+      "desc": "نزول دم في بداية الحمل شائع وكثير منه يمر بسلام، لكن بعضه علامة إجهاض أو حمل خارج الرحم. جدول الأسباب، وعلامات الطوارئ، وما يفعله الطبيب خطوة بخطوة.",
+      "keywords": "نزول دم في بداية الحمل, نزيف الشهر الأول من الحمل, نزول دم بني في بداية الحمل, علامات الإجهاض, اعراض الاجهاض في الشهر الاول, الحمل خارج الرحم أعراض, نزيف الحمل, الحمل الغزلاني, الإجهاض المنذر, نزول دم مع الحمل",
+      "h1": "نزول دم في بداية الحمل: متى يكون بسيطا، ومتى يدل على إجهاض أو حمل خارج الرحم",
+      "takeaways": [
+        "النزف في الأسابيع الأولى شائع، ونحو ثلث الحوامل يلاحظن دما ما، وكثير منهن يكملن حملهن بسلام.",
+        "كل نزف في الحمل يستحق تقييما بالسونار وتحليل هرمون الحمل، حتى لو كان خفيفا.",
+        "الألم في جهة واحدة، أو ألم الكتف، أو الدوار والإغماء مع حمل مبكر قد تعني حملا خارج الرحم وتحتاج الطوارئ فورا.",
+        "الراحة التامة في السرير لم تثبت فائدتها في منع الإجهاض، والبروجسترون قد يفيد من لديها سابقة إجهاض.",
+        "الحامل ذات فصيلة الدم السالبة قد تحتاج حقنة Anti-D بعد بعض حالات النزف، فاسألي طبيبك."
+      ],
+      "sections": [
+        {
+          "h2": "هل نزول الدم في بداية الحمل طبيعي؟",
+          "paras": [
+            "نزول دم في بداية الحمل أمر شائع أكثر مما تظنين، وكثير منه يمر دون أن يؤثر على الحمل. ففي دراسة نشرت عام 2020 في مجلة American Journal of Obstetrics and Gynecology تابعت 701 امرأة حامل منذ ما قبل الحمل، أبلغت نحو 30% منهن عن نزف ما في الأسابيع الثمانية الأولى، وكان أغلبه تنقيطا خفيفا في مرة واحدة، وانتهى أغلب هذه الحالات بولادة حية.",
+            "لكن النزف قد يكون أيضا أول علامة على إجهاض، أو على حمل خارج الرحم، وهي حالة قد تهدد الحياة إذا تأخر تشخيصها. ولا يمكن لأي امرأة أن تعرف السبب من لون الدم أو كميته وحدهما. لهذا فإن القاعدة الذهبية: كل نزف في الحمل يستحق تقييما طبيا، والسؤال فقط هو مدى السرعة.",
+            "إذا كان النزف خفيفا دون ألم، فتواصلي مع طبيبتك أو عيادة الحمل خلال يوم. أما إذا كان غزيرا، أو صاحبه ألم شديد، أو دوار أو إغماء، أو ألم في رأس الكتف، فلا تنتظري أبدا، وتوجهي إلى الطوارئ فورا.",
+            "ومن المهم أن تعرفي أن الدم البني يعني عادة دما قديما خرج ببطء، وغالبا ما يكون أقل إثارة للقلق من الدم الأحمر الغزير. لكن هذه ليست قاعدة مطلقة، فالحمل خارج الرحم قد يبدأ بتنقيط بني خفيف مع ألم."
+          ],
+          "visual": {
+            "type": "stats",
+            "title": "النزف في الأسابيع الثمانية الأولى",
+            "items": [
+              {"value": "701", "label": "امرأة حامل تمت متابعتها منذ ما قبل الحمل", "tone": "info"},
+              {"value": "30%", "label": "أبلغن عن نزف ما", "tone": "warn"},
+              {"value": "20.8%", "label": "لاحظن نزفا بين الأسبوعين السادس والثامن", "tone": "neutral"}
+            ],
+            "source": "DeVilbiss et al, American Journal of Obstetrics and Gynecology, 2020",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/32283071/"
+          }
+        },
+        {
+          "h2": "أسباب نزول الدم في الشهر الأول والثاني من الحمل",
+          "paras": [
+            "أبسط الأسباب نزيف الانغراس، وهو تنقيط خفيف قرب موعد الدورة الأولى المتوقعة. ومن الأسباب الشائعة أيضا حساسية عنق الرحم، فالحمل يزيد تدفق الدم إليه فيصبح أسهل نزفا بعد العلاقة الزوجية أو الفحص المهبلي. وقد تسبب الالتهابات المهبلية أو التهابات عنق الرحم نزفا خفيفا أيضا.",
+            "ومن الأسباب كذلك الورم الدموي تحت المشيمة (Subchorionic hematoma)، وهو تجمع دموي صغير بين الكيس وجدار الرحم يظهر في السونار. أغلب هذه التجمعات الصغيرة تزول وحدها ويكمل الحمل، وتحتاج فقط إلى متابعة.",
+            "أما الأسباب الأهم فهي الإجهاض المنذر أو الإجهاض الفعلي، والحمل خارج الرحم، والحمل العنقودي. وهذه لا يمكن التمييز بينها إلا بالسونار وتحليل هرمون الحمل، ولهذا لا يكفي أن تقول لك قريبة إن هذا النزف طبيعي لأنها مرت به.",
+            "قد تسمعين أيضا بما يسمى الحمل الغزلاني، أي استمرار نزول الدورة مع وجود حمل. الحقيقة الطبية أن الدورة الحقيقية لا تحدث أثناء الحمل، لأن بطانة الرحم لا تنسلخ ما دام الحمل مستمرا. ما تراه بعض النساء دما يتكرر في موعد الدورة له سبب من الأسباب المذكورة هنا، ويجب تقييمه لا اعتباره أمرا عاديا."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "جدول أسباب النزف في بداية الحمل",
+            "head": ["السبب", "ما الذي قد تلاحظينه", "ما الخطوة التالية"],
+            "rows": [
+              ["نزيف الانغراس", "تنقيط وردي أو بني قرب موعد الدورة", "اختبار حمل ثم متابعة عادية"],
+              ["عنق الرحم", "دم خفيف بعد العلاقة أو الفحص", "فحص عند الطبيبة"],
+              ["ورم دموي تحت المشيمة", "نزف متقطع، يظهر في السونار", "متابعة بالسونار"],
+              ["إجهاض منذر", "نزف مع تقلصات خفيفة وعنق رحم مغلق", "سونار وانتظار"],
+              ["إجهاض", "نزف متزايد وتقلصات ونزول أنسجة", "تقييم وتدبير طبي"],
+              ["حمل خارج الرحم", "ألم في جهة واحدة مع تنقيط", "طوارئ فورا"],
+              ["حمل عنقودي", "نزف مع قيء شديد وهرمون حمل مرتفع جدا", "سونار وإفراغ الرحم"]
+            ]
+          }
+        },
+        {
+          "h2": "أعراض الحمل خارج الرحم: العلامات التي لا يجوز تجاهلها",
+          "paras": [
+            "الحمل خارج الرحم (Ectopic pregnancy) هو حمل ينغرس خارج تجويف الرحم، غالبا في قناة فالوب. لا يمكن أن يستمر، ومع نموه قد تتمزق القناة ويحدث نزيف داخلي خطير. وهو من الأسباب الرئيسية لوفيات الأمهات في الأشهر الأولى، ومعظم هذه الوفيات يمكن منعها بالتشخيص المبكر.",
+            "في دراسة سعودية نشرت عام 2012 في المجلة الطبية السعودية على مدى عشر سنوات في مستشفى جامعي، بلغت نسبة الحمل خارج الرحم 1.13% من الحمول. وكان ألم البطن والنزف المهبلي أشيع الأعراض عند الغالبية الساحقة من 259 امرأة، وكانت النساء اللواتي حملن بأطفال الأنابيب أو بأدوية تنشيط الإباضة، أو سبق لهن حمل خارج الرحم، أكثر عرضة للإصابة.",
+            "المشكلة أن الحمل خارج الرحم قد يبدو في أوله كأي حمل عادي، باختبار إيجابي وتنقيط خفيف. وقد يكون الألم خفيفا ثم يشتد فجأة. ومن العلامات التي تغفلها كثير من المواقع العربية: ألم في رأس الكتف بسبب تهيج الحجاب الحاجز بالدم، والإحساس بالحاجة إلى التبرز أو الإسهال مع ألم الحوض، والدوار عند الوقوف.",
+            "ومن عوامل الخطر الأخرى التهابات الحوض السابقة، وعمليات قناتي فالوب، واللولب إذا حدث حمل مع وجوده، والتدخين. لكن كثيرا من الحالات يحدث دون أي عامل خطر واضح، فلا تستبعديه لأنك لا تحملين أيا منها."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "bad",
+            "title": "اذهبي إلى الطوارئ أو اتصلي بالإسعاف فورا إذا كان لديك مع حمل مبكر أو تأخر دورة",
+            "items": [
+              "ألم شديد أو مستمر في أسفل البطن، خاصة في جهة واحدة",
+              "ألم في رأس الكتف لا تفسير له",
+              "دوار أو إغماء أو شحوب وتعرق بارد وتسارع النبض",
+              "إحساس بضغط في المستقيم أو حاجة للتبرز مع ألم الحوض",
+              "نزف غزير يملأ فوطة كاملة في ساعة أو أقل",
+              "حرارة وإفرازات كريهة الرائحة بعد نزف"
+            ],
+            "source": "NHS: Ectopic pregnancy",
+            "source_url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+          }
+        },
+        {
+          "h2": "علامات الإجهاض في الشهر الأول وأنواعه",
+          "paras": [
+            "الإجهاض هو فقدان الحمل قبل أن يبلغ الجنين مرحلة يمكنه فيها العيش خارج الرحم، وأغلبه يحدث في الأسابيع الاثني عشر الأولى. وهو شائع للأسف، ويحدث في نحو حمل من كل خمسة حمول معروفة، وأغلب أسبابه خلل في الكروموسومات لا علاقة له بما فعلته الأم أو لم تفعله.",
+            "أهم علاماته نزف مهبلي يزداد تدريجيا، وتقلصات أو ألم في أسفل البطن يشبه ألم الدورة أو أشد، ونزول قطع أو أنسجة، واختفاء أعراض الحمل فجأة مثل الغثيان وألم الثدي. لكن هذه العلامات وحدها لا تؤكد الإجهاض، فبعض الحوامل يعانين نزفا وتقلصات ويكملن حملهن.",
+            "يصنف الأطباء الحالة حسب ما يظهر في الفحص والسونار. الإجهاض المنذر يعني نزفا مع حمل ما زال سليما وعنق رحم مغلق، وكثير منه يستمر. والإجهاض الحتمي يعني أن عنق الرحم بدأ ينفتح. والإجهاض غير الكامل يعني بقاء جزء من الأنسجة. والإجهاض الكامل يعني خروج كل الأنسجة. أما الإجهاض الصامت فهو توقف نمو الحمل دون نزف، ويكتشف في السونار.",
+            "إذا تأكد الإجهاض، فهناك ثلاثة خيارات عادة: الانتظار حتى يخرج الحمل طبيعيا، أو العلاج بالأدوية، أو إجراء جراحي بسيط لإفراغ الرحم. ولكل خيار مزاياه، والقرار مشترك بينك وبين طبيبك. لا تأخذي حبوبا لإنزال الحمل من الصيدلية دون إشراف، فقد يكون الحمل خارج الرحم أو قد يحدث نزيف خطير."
+          ]
+        },
+        {
+          "h2": "كيف يعرف الطبيب سبب النزف؟ تحليل هرمون الحمل والسونار",
+          "paras": [
+            "الأداة الأولى هي السونار المهبلي، لأنه يرى الحمل المبكر قبل السونار البطني بأيام. يبحث الطبيب عن كيس الحمل داخل الرحم، ثم عن الكيس المحي، ثم عن الجنين ونبضه. فإذا رأى حملا داخل الرحم بنبض واضح، فهذا مطمئن جدا حتى مع وجود نزف.",
+            "لكن في الأيام الأولى قد لا يرى السونار شيئا بعد، لا داخل الرحم ولا خارجه، ويسمى هذا الحمل مجهول الموقع (Pregnancy of unknown location). هنا يأتي دور تحليل هرمون الحمل الرقمي Beta hCG مكررا بعد 48 ساعة. وحسب إرشادات NICE البريطانية، فإن ارتفاع الهرمون بأكثر من 63% خلال 48 ساعة يرجح حملا داخل الرحم ينمو، وانخفاضه بأكثر من 50% يرجح حملا لا يستمر، وما بين ذلك يحتاج متابعة دقيقة لأنه قد يكون حملا خارج الرحم.",
+            "لهذا لا تكتفي برقم واحد من المختبر. اقرئي دليلنا عن جدول نسبة هرمون الحمل حسب الأسابيع لتفهمي كيف تقرأ الأرقام. وقد يطلب الطبيب أيضا تحليل البروجسترون، لكنه أداة مساعدة لا حاسمة.",
+            "إن طلب منك الطبيب العودة بعد يومين أو بعد أسبوع لإعادة التحليل أو السونار، فليس ذلك إهمالا، بل لأن الحمل المبكر جدا يحتاج وقتا ليتضح. لكن إذا ظهرت أي علامة من علامات الطوارئ أثناء الانتظار، فلا تنتظري الموعد."
+          ],
+          "visual": {
+            "type": "timeline",
+            "title": "ما الذي يحدث عادة عند تقييم النزف في بداية الحمل",
+            "items": [
+              {"when": "عند الوصول", "what": "أسئلة عن آخر دورة والألم وكمية النزف، وقياس الضغط والنبض"},
+              {"when": "اليوم نفسه", "what": "سونار مهبلي، وتحليل Beta hCG، وفصيلة الدم"},
+              {"when": "بعد 48 ساعة", "what": "إعادة تحليل هرمون الحمل إن لم يتضح موقع الحمل"},
+              {"when": "بعد 7 إلى 14 يوما", "what": "سونار ثان إن كان الكيس صغيرا أو لم يظهر النبض بعد"},
+              {"when": "بعد التشخيص", "what": "خطة متابعة الحمل أو خيارات تدبير الإجهاض"}
+            ],
+            "source": "NICE NG126",
+            "source_url": "https://www.nice.org.uk/guidance/ng126"
+          }
+        },
+        {
+          "h2": "الحمل العنقودي: سبب نادر للنزف",
+          "paras": [
+            "الحمل العنقودي (Molar pregnancy) حالة نادرة ينمو فيها نسيج المشيمة بشكل غير طبيعي، فلا يتكون جنين سليم. سمي بالعنقودي لأن النسيج يظهر في السونار ككتلة من الحويصلات الصغيرة تشبه عنقود العنب.",
+            "من علاماته نزف مهبلي في الأشهر الأولى، وقيء شديد جدا أشد من الغثيان المعتاد، وكبر حجم الرحم أكثر من المتوقع لعمر الحمل، وارتفاع هرمون الحمل إلى أرقام عالية جدا. وأحيانا يخرج مع الدم نسيج يشبه حبات العنب.",
+            "يعالج بإفراغ الرحم، ثم بمتابعة هرمون الحمل حتى يعود إلى الصفر ويبقى كذلك، لأن قلة من الحالات قد تستمر فيها الخلايا بالنمو وتحتاج علاجا إضافيا. لذلك فإن الالتزام بتحاليل المتابعة بعد الحمل العنقودي مهم جدا، حتى لو شعرت أنك بخير."
+          ]
+        },
+        {
+          "h2": "فصيلة الدم السالبة والنزف في الحمل: هل أحتاج حقنة Anti-D؟",
+          "paras": [
+            "إذا كانت فصيلة دمك سالبة العامل الريصي (Rh negative)، مثل O سالب أو A سالب، وكان الجنين موجبا، فقد يتسرب قليل من دمه إلى دمك أثناء النزف. عندها قد يصنع جسمك أجساما مضادة تهاجم كريات دم الجنين في حمل قادم، وهي حالة تسمى مرض الريسوس.",
+            "للوقاية من ذلك توجد حقنة Anti-D التي تمنع جسمك من تكوين هذه الأجسام المضادة. تختلف الإرشادات في الأشهر الثلاثة الأولى: فإرشادات NICE البريطانية توصي بها عند الإجهاض الذي يحتاج تدخلا جراحيا وعند الحمل خارج الرحم الذي يعالج جراحيا، ولا توصي بها روتينيا للنزف الخفيف قبل الأسبوع 12، بينما تعطيها جهات أخرى في حالات أكثر. وبعد الأسبوع 12 تعطى عادة بعد أي نزف.",
+            "لذلك اعرفي فصيلة دمك منذ بداية الحمل، واذكريها لكل طبيب يعاينك في الطوارئ، واسألي صراحة هل تحتاجين الحقنة. وإن كان الأب يعرف فصيلته، فاذكريها أيضا. اقرئي دليلنا عن فصيلة الدم السالبة في الحمل لتفاصيل أوسع."
+          ]
+        },
+        {
+          "h2": "هل تفيد الراحة التامة والبروجسترون في تثبيت الحمل؟",
+          "paras": [
+            "من أكثر النصائح انتشارا في بيوتنا عند النزف في الحمل: الزمي السرير ولا تتحركي. لكن مراجعة كوكرين جمعت الدراسات المتاحة عن الراحة في السرير لمنع الإجهاض، ولم تجد دليلا على أنها تقلل الإجهاض. بل إن الراحة الطويلة قد تزيد خطر الجلطات في الساقين وضعف العضلات والقلق.",
+            "هذا لا يعني أن تجهدي نفسك. من المعقول أن ترتاحي حين تشعرين بالتعب، وأن تتجنبي حمل الأشياء الثقيلة ما دمت تنزفين، وأن تؤجلي العلاقة الزوجية حتى يتوقف النزف إن أراحك ذلك. لكن العودة إلى حياتك اليومية العادية لا تسبب الإجهاض، وإن حدث الإجهاض فليس لأنك نهضت من السرير.",
+            "أما البروجسترون، فقد شملت تجربة PRISM البريطانية التي نشرت عام 2020 أكثر من 4,000 امرأة لديهن نزف في بداية الحمل. لم يرفع البروجسترون نسبة الولادة الحية بشكل حاسم لدى الجميع، لكنه رفعها لدى من سبق لهن إجهاض، خاصة ثلاث مرات أو أكثر، من 57% إلى 72%. لذلك قد يصفه الطبيب حسب تاريخك، ولا تبدئي به من تلقاء نفسك.",
+            "وفي الوقت نفسه، تجنبي ما يروج له أحيانا من خلطات أعشاب أو حقن مجهولة لتثبيت الحمل، فلم يثبت أي منها فائدة، وبعضها قد يضر الجنين."
+          ]
+        },
+        {
+          "h2": "ماذا أفعل في البيت أثناء الانتظار، وبعد فقدان الحمل؟",
+          "paras": [
+            "إن كان النزف خفيفا وقال لك الطبيب إن الحمل يبدو سليما أو طلب الانتظار، فراقبي كمية النزف بعدد الفوط، واستخدمي الفوط بدل السدادات القطنية، ودوني أي ألم جديد. واستخدمي الباراسيتامول للألم عند الحاجة حسب إرشادات العبوة، وتجنبي مسكنات مثل الإيبوبروفين في الحمل إلا بوصفة.",
+            "وإن حدث فقدان للحمل، فاعلمي أولا أنه ليس ذنبك. الإجهاض المبكر سببه في الأغلب خلل في الكروموسومات حدث لحظة تكون الجنين، ولا يحدث بسبب عمل البيت أو الصيام أو العلاقة الزوجية أو الحزن أو أكلة معينة. ومن الطبيعي أن تشعري بالحزن أو الصدمة أو الذنب أو الفراغ، وقد يشعر الزوج بذلك أيضا بطريقته.",
+            "امنحي نفسك وقتا، وتحدثي إلى من تثقين به، ولا تترددي في طلب دعم نفسي إن استمر الحزن الشديد أو صعب النوم أسابيع. أغلب النساء بعد إجهاض واحد ينجبن لاحقا بشكل طبيعي. أما إذا تكرر الإجهاض ثلاث مرات أو أكثر، فهناك فحوصات خاصة تستحق أن تطلبيها.",
+            "ويمكنك عادة المحاولة من جديد حين تشعرين بأنك مستعدة جسديا ونفسيا، بعد استشارة طبيبك، مع الاستمرار على حمض الفوليك قبل الحمل القادم."
+          ],
+          "visual": {
+            "type": "steps",
+            "title": "إذا نزل دم وأنت حامل",
+            "items": [
+              "قيمي الكمية: تنقيط أم نزف يملأ الفوطة",
+              "انتبهي للألم والدوار وألم الكتف، فهي علامات طوارئ",
+              "النزف الخفيف دون ألم: تواصلي مع الطبيبة خلال يوم",
+              "النزف الغزير أو مع ألم: اذهبي إلى الطوارئ فورا",
+              "خذي معك تاريخ آخر دورة ونتائج تحاليل الحمل وفصيلة دمك",
+              "لا تتناولي حبوبا أو حقنا من الصيدلية قبل التشخيص"
+            ]
+          }
+        }
+      ],
+      "tie": "سجلي في تطبيق صحتك تاريخ آخر دورة ونتائج تحاليل هرمون الحمل وفصيلة دمك، لتكون جاهزة على هاتفك إذا احتجت الذهاب إلى الطوارئ، ويرى الطبيب الصورة كاملة من أول لحظة.",
+      "faqs": [
+        {"q": "هل نزول دم بني في بداية الحمل خطير؟", "a": "الدم البني غالبا دم قديم خرج ببطء، وكثيرا ما يكون خفيفا وغير خطير. لكنه قد يكون أحيانا أول علامة على إجهاض أو حمل خارج الرحم، خاصة مع ألم، لذلك يستحق تقييما بالسونار وتحليل هرمون الحمل."},
+        {"q": "كيف أعرف أن النزف إجهاض؟", "a": "النزف المتزايد مع تقلصات قوية ونزول أنسجة يرجح الإجهاض، لكن لا يمكن التأكد إلا بالسونار وتحليل هرمون الحمل. بعض الحوامل ينزفن ويتألمن ويكملن حملهن بسلام."},
+        {"q": "ما أعراض الحمل خارج الرحم؟", "a": "أهمها ألم في أسفل البطن في جهة واحدة، وتنقيط أو نزف خفيف، وألم في رأس الكتف، ودوار أو إغماء. هذه الأعراض مع اختبار حمل إيجابي أو تأخر دورة تستدعي الذهاب إلى الطوارئ فورا."},
+        {"q": "هل الحمل الغزلاني حقيقي؟", "a": "الدورة الحقيقية لا تحدث أثناء الحمل لأن بطانة الرحم لا تنسلخ ما دام الحمل مستمرا. النزف المتكرر في موعد الدورة أثناء الحمل له سبب آخر ويجب تقييمه طبيا."},
+        {"q": "هل الراحة في السرير تمنع الإجهاض؟", "a": "لم تجد الدراسات المتاحة أن الراحة التامة في السرير تقلل الإجهاض، وقد تزيد خطر الجلطات. ارتاحي حين تتعبين، لكن الحركة اليومية العادية لا تسبب الإجهاض."},
+        {"q": "هل أحتاج حقنة Anti-D إذا كانت فصيلتي سالبة ونزلت دما؟", "a": "يعتمد ذلك على عمر الحمل وسبب النزف ونوع العلاج. بعد الأسبوع 12 تعطى غالبا بعد أي نزف، وقبله تختلف الإرشادات، فاسألي طبيبك صراحة واذكري فصيلتك في كل زيارة."},
+        {"q": "هل يمكن أن أحمل بشكل طبيعي بعد الإجهاض؟", "a": "نعم، أغلب النساء بعد إجهاض واحد ينجبن لاحقا بشكل طبيعي. إذا تكرر الإجهاض ثلاث مرات أو أكثر، فهناك فحوصات خاصة تستحق أن تناقشيها مع طبيبك."}
+      ]
+    },
+    "en": {
+      "title": "Bleeding in Early Pregnancy: Causes, Miscarriage Signs, A&E",
+      "desc": "Bleeding in early pregnancy is common and often harmless, but can signal miscarriage or ectopic pregnancy. Causes table, emergency signs and what doctors check.",
+      "keywords": "bleeding in early pregnancy, spotting in early pregnancy, brown discharge early pregnancy, signs of miscarriage, first trimester bleeding, ectopic pregnancy symptoms, threatened miscarriage, bleeding at 6 weeks pregnant, anti-D rhesus negative bleeding",
+      "h1": "Bleeding in early pregnancy: when it is minor, and when it means miscarriage or ectopic pregnancy",
+      "takeaways": [
+        "Bleeding in the first weeks is common. About a third of pregnant women notice some, and many go on to have healthy pregnancies.",
+        "Any bleeding in pregnancy deserves an ultrasound and an hCG test, even if it is light.",
+        "One-sided pain, shoulder tip pain, or dizziness and fainting in early pregnancy may mean an ectopic pregnancy and need emergency care now.",
+        "Strict bed rest has not been shown to prevent miscarriage. Progesterone may help women with a previous miscarriage.",
+        "If your blood group is rhesus negative, you may need an anti-D injection after some types of bleeding, so ask your doctor."
+      ],
+      "sections": [
+        {
+          "h2": "Is bleeding in early pregnancy normal?",
+          "paras": [
+            "Bleeding in early pregnancy is more common than most women expect, and much of it passes without affecting the pregnancy. A study published in 2020 in the American Journal of Obstetrics and Gynecology followed 701 women from before conception. About 30% reported some bleeding in the first eight weeks. Most of it was light spotting in a single episode, and most of those pregnancies ended in a live birth.",
+            "But bleeding can also be the first sign of a miscarriage, or of an ectopic pregnancy, which can be life-threatening if it is diagnosed late. Nobody can tell the cause from the colour or amount of blood alone. So the golden rule is that any bleeding in pregnancy deserves a medical assessment. The only question is how quickly.",
+            "If the bleeding is light and there is no pain, contact your doctor or pregnancy clinic within a day. If it is heavy, or comes with severe pain, dizziness, fainting or pain at the tip of the shoulder, do not wait at all. Go to the emergency department now.",
+            "Brown blood usually means old blood that has come out slowly, and it is often less worrying than heavy red bleeding. But this is not an absolute rule. An ectopic pregnancy can begin with light brown spotting and pain."
+          ],
+          "visual": {
+            "type": "stats",
+            "title": "Bleeding in the first eight weeks",
+            "items": [
+              {"value": "701", "label": "pregnant women followed from before conception", "tone": "info"},
+              {"value": "30%", "label": "reported some bleeding", "tone": "warn"},
+              {"value": "20.8%", "label": "noticed bleeding between weeks 6 and 8", "tone": "neutral"}
+            ],
+            "source": "DeVilbiss et al, American Journal of Obstetrics and Gynecology, 2020",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/32283071/"
+          }
+        },
+        {
+          "h2": "What causes bleeding in the first and second month of pregnancy?",
+          "paras": [
+            "The simplest cause is implantation bleeding, light spotting around the time the first period would have been due. Another common cause is a sensitive cervix. Pregnancy increases blood flow to the cervix, so it bleeds more easily after sex or a vaginal examination. Vaginal or cervical infections can also cause light bleeding.",
+            "Another cause is a subchorionic haematoma, a small collection of blood between the pregnancy sac and the wall of the womb that shows up on ultrasound. Most small haematomas settle on their own and the pregnancy continues. They simply need monitoring.",
+            "The more important causes are threatened or actual miscarriage, ectopic pregnancy and molar pregnancy. These can only be told apart by ultrasound and hCG testing, which is why it is not enough for a relative to tell you the bleeding is normal because it happened to her.",
+            "You may also hear of a so-called gazelle pregnancy, the belief that periods can continue during pregnancy. Medically, a true period does not happen in pregnancy, because the womb lining does not shed while the pregnancy continues. Bleeding that recurs around period dates in pregnancy has one of the causes listed here and should be assessed, not treated as normal."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Causes of bleeding in early pregnancy",
+            "head": ["Cause", "What you might notice", "Next step"],
+            "rows": [
+              ["Implantation bleeding", "Pink or brown spotting near period date", "Pregnancy test, then routine care"],
+              ["Cervix", "Light bleeding after sex or an exam", "Check with your doctor"],
+              ["Subchorionic haematoma", "Intermittent bleeding, seen on scan", "Follow-up scan"],
+              ["Threatened miscarriage", "Bleeding, mild cramps, closed cervix", "Scan and wait"],
+              ["Miscarriage", "Increasing bleeding, cramps, passing tissue", "Medical assessment and care"],
+              ["Ectopic pregnancy", "One-sided pain with spotting", "Emergency department now"],
+              ["Molar pregnancy", "Bleeding, severe vomiting, very high hCG", "Scan and emptying the womb"]
+            ]
+          }
+        },
+        {
+          "h2": "Ectopic pregnancy symptoms: the warning signs you must not ignore",
+          "paras": [
+            "An ectopic pregnancy implants outside the cavity of the womb, usually in a fallopian tube. It cannot continue, and as it grows the tube can rupture and cause serious internal bleeding. It is one of the main causes of maternal death in early pregnancy, and most of those deaths are preventable with early diagnosis.",
+            "A Saudi study published in the Saudi Medical Journal in 2012 reviewed ten years at a university hospital and found that 1.13% of pregnancies were ectopic. Abdominal pain and vaginal bleeding were the commonest symptoms in the great majority of the 259 women. Women who conceived through IVF or with ovulation-inducing medicines, and those with a previous ectopic pregnancy, were more likely to be affected.",
+            "The difficulty is that an ectopic pregnancy can look like a normal pregnancy at first, with a positive test and light spotting. The pain may be mild and then suddenly become severe. Signs that many Arabic websites leave out include pain at the tip of the shoulder, caused by blood irritating the diaphragm, a feeling of needing to open your bowels or diarrhoea with pelvic pain, and dizziness on standing.",
+            "Other risk factors include previous pelvic infection, previous surgery on the fallopian tubes, becoming pregnant with a coil in place, and smoking. But many cases happen with no obvious risk factor, so do not rule it out just because none of these apply to you."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "bad",
+            "title": "Go to the emergency department or call an ambulance now if you are pregnant or your period is late and you have",
+            "items": [
+              "Severe or persistent lower abdominal pain, especially on one side",
+              "Unexplained pain at the tip of the shoulder",
+              "Dizziness, fainting, pale cold sweaty skin or a racing pulse",
+              "Pressure in the back passage or an urge to open your bowels with pelvic pain",
+              "Heavy bleeding that soaks a full pad in an hour or less",
+              "Fever and foul-smelling discharge after bleeding"
+            ],
+            "source": "NHS: Ectopic pregnancy",
+            "source_url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+          }
+        },
+        {
+          "h2": "Signs of miscarriage in the first month, and the different types",
+          "paras": [
+            "A miscarriage is the loss of a pregnancy before the baby could survive outside the womb, and most happen in the first 12 weeks. Sadly it is common, affecting around one in five known pregnancies, and most are caused by a chromosome problem that has nothing to do with anything the mother did or did not do.",
+            "The main signs are vaginal bleeding that gradually increases, cramps or lower abdominal pain like period pain or stronger, passing clots or tissue, and pregnancy symptoms such as nausea and breast tenderness suddenly fading. None of these alone confirms a miscarriage, though. Some women have bleeding and cramps and go on with their pregnancy.",
+            "Doctors describe the situation by what they find on examination and ultrasound. Threatened miscarriage means bleeding with a pregnancy that still looks healthy and a closed cervix, and many of these continue. Inevitable miscarriage means the cervix has started to open. Incomplete miscarriage means some tissue remains. Complete miscarriage means all the tissue has passed. A missed miscarriage is a pregnancy that has stopped developing without any bleeding, found on a scan.",
+            "If miscarriage is confirmed, there are usually three options: waiting for the pregnancy to pass naturally, medical treatment with tablets, or a minor procedure to empty the womb. Each has advantages, and the decision is one you make together with your doctor. Do not take pharmacy pills to bring on a miscarriage without supervision, because the pregnancy could be ectopic or you could bleed dangerously."
+          ]
+        },
+        {
+          "h2": "How do doctors find the cause? hCG tests and ultrasound",
+          "paras": [
+            "The first tool is a transvaginal ultrasound, which sees an early pregnancy days before an abdominal scan can. The doctor looks for the pregnancy sac inside the womb, then the yolk sac, then the embryo and its heartbeat. If a pregnancy is seen inside the womb with a clear heartbeat, that is very reassuring, even with bleeding.",
+            "In the earliest days, however, the scan may show nothing yet, either inside or outside the womb. This is called a pregnancy of unknown location. That is where the quantitative beta hCG blood test, repeated after 48 hours, comes in. According to UK NICE guidance, a rise of more than 63% in 48 hours suggests a developing pregnancy in the womb, a fall of more than 50% suggests a pregnancy that will not continue, and anything in between needs close follow-up because it could be ectopic.",
+            "So do not rely on a single lab number. Our guide to hCG levels by week explains how to read the numbers. Your doctor may also check progesterone, but it is a supporting test, not a deciding one.",
+            "If your doctor asks you to come back in two days or a week for another test or scan, that is not neglect. A very early pregnancy needs time to become clear. But if any emergency sign appears while you wait, do not wait for the appointment."
+          ],
+          "visual": {
+            "type": "timeline",
+            "title": "What usually happens when early pregnancy bleeding is assessed",
+            "items": [
+              {"when": "On arrival", "what": "Questions about your last period, pain and bleeding, plus blood pressure and pulse"},
+              {"when": "Same day", "what": "Transvaginal scan, beta hCG test and blood group"},
+              {"when": "After 48 hours", "what": "Repeat hCG if the location of the pregnancy is unclear"},
+              {"when": "After 7 to 14 days", "what": "Second scan if the sac is small or no heartbeat is seen yet"},
+              {"when": "After diagnosis", "what": "A plan for pregnancy care or options for managing a miscarriage"}
+            ],
+            "source": "NICE NG126",
+            "source_url": "https://www.nice.org.uk/guidance/ng126"
+          }
+        },
+        {
+          "h2": "Molar pregnancy: a rare cause of bleeding",
+          "paras": [
+            "A molar pregnancy is a rare condition in which placental tissue grows abnormally and a healthy embryo does not form. On ultrasound the tissue can look like a cluster of small cysts, which is why in Arabic it is called a grape-cluster pregnancy.",
+            "Signs include vaginal bleeding in the first months, vomiting much more severe than usual morning sickness, a womb larger than expected for the stage of pregnancy, and very high hCG levels. Sometimes tissue that looks like small grapes is passed with the blood.",
+            "It is treated by emptying the womb, followed by hCG monitoring until the level falls to zero and stays there, because in a small number of cases the cells keep growing and need further treatment. Keeping every follow-up test after a molar pregnancy is very important, even if you feel well."
+          ]
+        },
+        {
+          "h2": "Rhesus negative blood group and bleeding in pregnancy: do I need anti-D?",
+          "paras": [
+            "If your blood group is rhesus negative, such as O negative or A negative, and your baby is rhesus positive, a small amount of the baby's blood can enter your bloodstream during bleeding. Your body may then make antibodies that attack a baby's red blood cells in a future pregnancy. This is called rhesus disease.",
+            "An anti-D injection prevents your body from making those antibodies. Guidance differs in the first three months. UK NICE guidance recommends anti-D for miscarriage that needs a surgical procedure and for ectopic pregnancy treated surgically, and does not recommend it routinely for light bleeding before 12 weeks, while other bodies give it more widely. After 12 weeks it is usually given after any bleeding.",
+            "So know your blood group from the start of pregnancy, mention it to every doctor who sees you in the emergency department, and ask directly whether you need the injection. If you know your partner's blood group, mention that too. Our guide to rhesus negative blood group in pregnancy covers this in more detail."
+          ]
+        },
+        {
+          "h2": "Do bed rest and progesterone help prevent miscarriage?",
+          "paras": [
+            "One of the most common pieces of family advice when a pregnant woman bleeds is to stay in bed and not move. But a Cochrane review that gathered the available studies on bed rest to prevent miscarriage found no evidence that it reduces miscarriage. Long periods of bed rest can also raise the risk of blood clots in the legs, muscle weakness and anxiety.",
+            "That does not mean you should push yourself. It is reasonable to rest when you feel tired, avoid heavy lifting while you are bleeding, and postpone sex until the bleeding stops if that makes you more comfortable. But getting on with normal daily life does not cause miscarriage, and if a miscarriage happens it is not because you got out of bed.",
+            "As for progesterone, the UK PRISM trial published in 2020 included more than 4,000 women with bleeding in early pregnancy. Progesterone did not clearly raise the live birth rate for everyone, but it did for women with previous miscarriages, rising from 57% to 72% in those with three or more. So your doctor may prescribe it depending on your history. Do not start it on your own.",
+            "At the same time, avoid the herbal mixtures and unlabelled injections sometimes promoted to hold a pregnancy. None has been shown to work, and some may harm the baby."
+          ]
+        },
+        {
+          "h2": "What to do at home while you wait, and after a pregnancy loss",
+          "paras": [
+            "If the bleeding is light and your doctor has said the pregnancy looks healthy or asked you to wait, keep track of how many pads you use, use pads rather than tampons, and note any new pain. Paracetamol can be used for pain if needed, following the pack instructions. Avoid painkillers such as ibuprofen in pregnancy unless a doctor prescribes them.",
+            "If you do lose the pregnancy, know first that it is not your fault. An early miscarriage is most often caused by a chromosome problem that happened at the moment the pregnancy formed. It is not caused by housework, fasting, sex, grief or a particular food. It is natural to feel sadness, shock, guilt or emptiness, and your partner may feel this too in his own way.",
+            "Give yourself time, talk to someone you trust, and do not hesitate to seek emotional support if deep sadness or poor sleep lasts for weeks. Most women who have one miscarriage go on to have a healthy pregnancy later. If miscarriage happens three or more times, there are specific tests worth asking for.",
+            "You can usually try again when you feel ready physically and emotionally, after talking with your doctor, and it helps to stay on folic acid before the next pregnancy."
+          ],
+          "visual": {
+            "type": "steps",
+            "title": "If you bleed while pregnant",
+            "items": [
+              "Judge the amount: spotting, or bleeding that fills a pad",
+              "Watch for pain, dizziness and shoulder pain, which are emergency signs",
+              "Light bleeding without pain: contact your doctor within a day",
+              "Heavy bleeding or bleeding with pain: go to the emergency department now",
+              "Bring your last period date, pregnancy test results and blood group",
+              "Do not take pharmacy pills or injections before a diagnosis"
+            ]
+          }
+        }
+      ],
+      "tie": "Keep your last period date, hCG results and blood group in the Sihtak app so they are on your phone if you need to go to the emergency department, and the doctor sees the full picture from the first minute.",
+      "faqs": [
+        {"q": "Is brown spotting in early pregnancy dangerous?", "a": "Brown blood is usually old blood that came out slowly, and it is often light and harmless. Sometimes, though, it is the first sign of a miscarriage or ectopic pregnancy, especially with pain, so it deserves an ultrasound and an hCG test."},
+        {"q": "How do I know if bleeding is a miscarriage?", "a": "Increasing bleeding with strong cramps and passing tissue makes miscarriage more likely, but only an ultrasound and hCG testing can confirm it. Some women bleed and have pain and still go on to a healthy pregnancy."},
+        {"q": "What are the symptoms of an ectopic pregnancy?", "a": "The main ones are lower abdominal pain on one side, spotting or light bleeding, pain at the tip of the shoulder, and dizziness or fainting. These symptoms with a positive test or a late period mean you should go to the emergency department straight away."},
+        {"q": "Can you have periods while pregnant?", "a": "A true period does not happen in pregnancy, because the womb lining does not shed while the pregnancy continues. Recurrent bleeding around period dates in pregnancy has another cause and should be checked by a doctor."},
+        {"q": "Does bed rest prevent miscarriage?", "a": "The available studies have not found that strict bed rest reduces miscarriage, and it can raise the risk of blood clots. Rest when you are tired, but normal daily activity does not cause miscarriage."},
+        {"q": "Do I need anti-D if I am rhesus negative and bleeding?", "a": "It depends on how far along you are, the cause of the bleeding and the treatment. After 12 weeks it is usually given after any bleeding. Before that, guidance varies, so ask your doctor directly and mention your blood group at every visit."},
+        {"q": "Can I have a normal pregnancy after a miscarriage?", "a": "Yes. Most women who have one miscarriage go on to have a healthy pregnancy later. If miscarriage happens three or more times, there are specific tests worth discussing with your doctor."}
+      ]
+    }
+  }
+}

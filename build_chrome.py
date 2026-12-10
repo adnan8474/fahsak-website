@@ -22,7 +22,7 @@ GA_ID = "G-JGTTBKMM4G"
 # Bump this whenever a shared .css or .js changes. staticwebapp.config.json
 # caches those for seven days, so without a new query string a returning
 # visitor keeps the old file for a week.
-ASSET_V = "2026112401"
+ASSET_V = "2026121001"
 
 # --------------------------------------------------------------------------
 # taxonomy
@@ -284,6 +284,11 @@ def footer(lang):
         copy = "&copy; 2026 Sihtak. All rights reserved."
         made, product, follow = "Built by", "A product of", "Follow us on"
         all_lbl = "All topics"
+    pre = "/" if lang == "ar" else "/en/"
+    _lp = ([("lab-test-reader", "قراءة التحاليل"), ("pill-reminder", "تذكير الدواء"), ("family-health", "صحة العائلة"), ("download", "تحميل التطبيق")]
+           if lang == "ar" else
+           [("lab-test-reader", "Lab test reader"), ("pill-reminder", "Pill reminder"), ("family-health", "Family health"), ("download", "Download the app")])
+    landing_links = "".join(f'            <li><a href="{pre}{s}/">{t}</a></li>\n' for s, t in _lp)
     return f"""  <footer class="footer" role="contentinfo">
     <div class="footer-inner">
       <div class="footer-top">
@@ -299,7 +304,7 @@ def footer(lang):
           <h2 class="footer-col-h">{h_app}</h2>
           <ul class="footer-links">
             <li><a href="/#features">{l_features}</a></li>
-            <li><a href="{o["nav_articles"]}">{l_articles}</a></li>
+{landing_links}            <li><a href="{o["nav_articles"]}">{l_articles}</a></li>
             <li><a href="{o["nav_tools"]}">{l_tools}</a></li>
             <li><a href="/#faq">{l_faq}</a></li>
           </ul>

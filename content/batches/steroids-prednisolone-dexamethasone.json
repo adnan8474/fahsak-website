@@ -1,0 +1,368 @@
+{
+  "slug": "steroids-prednisolone-dexamethasone",
+  "category": "medicines",
+  "chip_ar": "الأدوية",
+  "chip_en": "Medicines",
+  "date_iso": "2026-11-29",
+  "sources": [
+    {"label": "Waljee AK, Rogers MA, Lin P et al: Short term use of oral corticosteroids and related harms among adults in the United States: population based cohort study, BMJ (Clinical research ed.), 2017", "url": "https://pubmed.ncbi.nlm.nih.gov/28404617/"},
+    {"label": "RECOVERY Collaborative Group, Horby P, Lim WS et al: Dexamethasone in Hospitalized Patients with Covid-19, The New England journal of medicine, 2021", "url": "https://pubmed.ncbi.nlm.nih.gov/32678530/"},
+    {"label": "Bowley J, Shallish S, Smyth N et al: Adrenal insufficiency following systemic glucocorticoid therapy: a systematic review and meta-analysis, European journal of internal medicine, 2026", "url": "https://pubmed.ncbi.nlm.nih.gov/41521083/"},
+    {"label": "Cho JH, Suh S: Glucocorticoid-Induced Hyperglycemia: A Neglected Problem, Endocrinology and metabolism (Seoul, Korea), 2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38532282/"},
+    {"label": "Compston J: Glucocorticoid-induced osteoporosis: an update, Endocrine, 2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29691807/"},
+    {"label": "Asamoah KT, Akpalu J, Atiase Y et al: A case of Cushing Syndrome due to accidental intake of dexamethasone: a call for enforcement of regulatory laws, Ghana medical journal, 2021", "url": "https://pubmed.ncbi.nlm.nih.gov/40917378/"},
+    {"label": "Absul NA, Thambiah SC, Masiman AD et al: When hidden steroids cause harm: Secondary adrenal insufficiency from unrecognised exposure, The Malaysian journal of pathology, 2026", "url": "https://pubmed.ncbi.nlm.nih.gov/42059176/"}
+  ],
+  "content": {
+    "ar": {
+      "title": "الكورتيزون وحقنة الديكساميثازون: متى تفيد وما أضرارها؟",
+      "desc": "حقنة الديكساميثازون لا تعالج البرد، وحتى الكورس القصير من الكورتيزون له مخاطر موثقة. متى يكون ضرورياً، ولماذا لا يُوقف فجأة، وخطر حبوب التسمين المغشوشة.",
+      "keywords": "الكورتيزون, أضرار الكورتيزون, حقنة الديكساميثازون, إبرة ديكسا, ابرة الكورتيزون للبرد, حقنة الكورتيزون للزكام, بريدنيزولون, بريدنيزون, ديكساميثازون, حبوب التسمين الكورتيزون, الكورتيزون وحبوب فتح الشهية",
+      "h1": "الكورتيزون (بريدنيزولون وديكساميثازون): متى ينقذ الحياة، ومتى يضر، ولماذا لا يُعطى للبرد",
+      "takeaways": [
+        "الكورتيزون دواء قوي ينقذ الحياة في نوبات الربو الشديدة والحساسية الخطيرة وأمراض المناعة وبعض حالات كوفيد الشديدة، لكنه لا يعالج نزلات البرد ولا التعب العام.",
+        "حتى الكورس القصير أقل من 30 يوماً ارتبط في دراسة شملت أكثر من مليون ونصف بالغ بزيادة خطر تسمم الدم والجلطات الوريدية والكسور خلال الشهر الأول.",
+        "من أخذ الكورتيزون أسابيع لا يجوز أن يوقفه فجأة، لأن الغدة الكظرية قد تكون كسلت وقد يحدث هبوط خطير يسمى أزمة الغدة الكظرية.",
+        "حقنة واحدة قد ترفع السكر عند مريض السكري أياماً، فيجب أن يعرف ذلك ويراقب سكره.",
+        "بعض حبوب التسمين وفتح الشهية والخلطات العشبية تحتوي على كورتيزون مخفي، وقد تسبب انتفاخ الوجه وارتفاع السكر والضغط ثم أزمة عند التوقف."
+      ],
+      "sections": [
+        {
+          "h2": "هل حقنة الكورتيزون مفيدة للبرد والزكام؟",
+          "paras": [
+            "لا. نزلة البرد عدوى فيروسية تزول من تلقاء نفسها خلال أسبوع إلى عشرة أيام تقريباً، ولا يوجد دليل على أن حقنة الديكساميثازون (Dexamethasone) أو أي كورتيزون آخر يُقصّر مدتها أو يمنع مضاعفاتها. ما يشعر به الناس بعد الحقنة من نشاط مفاجئ وانفتاح للأنف وراحة من الألم حقيقي لكنه مؤقت، لأن الكورتيزون يخفف الالتهاب والحرارة ويرفع المزاج والشهية، بينما يبقى الفيروس كما هو.",
+            "في كثير من العيادات والصيدليات في منطقتنا صارت إبرة ديكسا مع إبرة مسكن أو مضاد حيوي علاجاً معتاداً لكل من يدخل بحرارة وتعب، وأحياناً يطلبها المريض نفسه لأنها تجعله يعود إلى عمله في اليوم التالي. المشكلة أن هذا الشعور بالتحسن يخفي الحرارة التي هي إنذار الجسم، فقد تتطور التهابات بكتيرية كالتهاب الرئة دون أن ينتبه أحد.",
+            "الكورتيزون نفسه دواء ممتاز ومنقذ للحياة في مكانه الصحيح. في تجربة RECOVERY البريطانية الشهيرة التي نُشرت في مجلة New England Journal of Medicine عام 2021 وشملت أكثر من 6400 مريض كوفيد في المستشفيات، خفّض الديكساميثازون الوفيات عند من كانوا يحتاجون إلى الأكسجين أو جهاز التنفس، لكنه لم يفد من لم يكونوا بحاجة إلى أكسجين، بل كانت الوفيات في مجموعتهم أعلى قليلاً من دون أن يكون الفرق مؤكداً إحصائياً.",
+            "هذا الدرس ينطبق على كل استخدامات الكورتيزون: الفائدة كبيرة حين يكون الالتهاب هو المشكلة الخطيرة، وتختفي أو تنقلب ضرراً حين يُعطى لمن لا يحتاجه."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "متى يكون الكورتيزون علاجاً صحيحاً ومتى لا يكون",
+            "head": ["الحالة", "هل يفيد الكورتيزون؟"],
+            "rows": [
+              ["نوبة ربو شديدة", "نعم، علاج أساسي بوصفة طبيب"],
+              ["حساسية شديدة أو تورم في الوجه والحلق", "نعم، مع الأدرينالين في الطوارئ"],
+              ["أمراض المناعة الذاتية والروماتيزم", "نعم، بخطة ومتابعة"],
+              ["كوفيد مع حاجة إلى الأكسجين", "نعم، في المستشفى"],
+              ["نزلة البرد والزكام", "لا"],
+              ["التعب العام وفقدان الشهية", "لا"],
+              ["زيادة الوزن أو التسمين", "لا، ويُعد سوء استخدام خطيراً"]
+            ]
+          }
+        },
+        {
+          "h2": "ما هو الكورتيزون وما الفرق بين بريدنيزولون وديكساميثازون؟",
+          "paras": [
+            "الكورتيزون في لغة الناس اسم عام لعائلة أدوية تسمى الستيرويدات القشرية (Corticosteroids)، وهي نسخ مصنعة من هرمون الكورتيزول الذي تفرزه الغدة الكظرية فوق الكليتين كل يوم. هذا الهرمون ينظم السكر والضغط ويهدّئ المناعة ويساعد الجسم على تحمل الإجهاد والمرض. وهي تختلف تماماً عن الستيرويدات البنائية (Anabolic steroids) التي يستخدمها بعض رواد النوادي الرياضية لتضخيم العضلات.",
+            "البريدنيزولون (Prednisolone) والبريدنيزون (Prednisone) يؤخذان غالباً كأقراص أو شراب، ومفعولهما متوسط المدة، وهما الأكثر استخداماً في نوبات الربو وأمراض المناعة. أما الديكساميثازون فأقوى بكثير للمليغرام الواحد وأطول مفعولاً، ولذلك يكفي منه قليل ليحدث أثراً كبيراً، ويُعطى غالباً كحقنة أو أقراص. وهناك أيضاً الهيدروكورتيزون الأقرب إلى هرمون الجسم الطبيعي، والميثيل بريدنيزولون المستخدم في المستشفيات.",
+            "يأتي الكورتيزون أيضاً في أشكال موضعية كالبخاخات الأنفية وبخاخات الربو والكريمات وقطرات العين وحقن المفاصل. الكمية التي تصل منها إلى الدم أقل بكثير، ولذلك فإن بخاخ الربو بجرعته المعتادة ليس مثل أقراص الكورتيزون، ولا يجوز أن يتركه مريض الربو خوفاً من أضرار الكورتيزون. لكن الكريمات القوية المستخدمة لتفتيح البشرة لفترات طويلة قد تُمتص وتسبب أضراراً حقيقية."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "أشهر أنواع الكورتيزون وأشكالها",
+            "head": ["المادة", "أمثلة على الأسماء التجارية", "الشكل الشائع"],
+            "rows": [
+              ["بريدنيزولون (Prednisolone)", "بريدنيزولون، ديكتاكورتين، سولوبريد", "أقراص وشراب"],
+              ["ديكساميثازون (Dexamethasone)", "ديكادرون، فورتيكورتين، ديكسا", "حقن وأقراص"],
+              ["هيدروكورتيزون (Hydrocortisone)", "سولوكورتيف", "حقن وأقراص وكريمات"],
+              ["ميثيل بريدنيزولون (Methylprednisolone)", "سولوميدرول، ديبوميدرول", "حقن في المستشفى والمفاصل"]
+            ]
+          }
+        },
+        {
+          "h2": "أضرار الكورتيزون: هل الكورس القصير آمن؟",
+          "paras": [
+            "الاعتقاد الشائع أن أضرار الكورتيزون تأتي فقط مع الاستخدام الطويل لأشهر وسنوات، وأن كورس أسبوع أو حقنة واحدة لا يضر. دراسة مهمة نُشرت في مجلة BMJ عام 2017 غيّرت هذه الصورة. حلّل الباحثون بيانات 1,548,945 بالغاً في الولايات المتحدة، فوجدوا أن 21.1% منهم أخذوا كورساً قصيراً من الكورتيزون بالفم أقل من 30 يوماً خلال ثلاث سنوات، وكانت أشيع الأسباب التهابات الجهاز التنفسي العلوي وآلام الظهر والحساسية.",
+            "في الشهر الأول بعد بدء الكورس، ارتفع معدل تسمم الدم (Sepsis) نحو خمسة أضعاف، والجلطات الوريدية أكثر من ثلاثة أضعاف، والكسور نحو الضعف، مقارنة بالفترة نفسها عند الأشخاص أنفسهم قبل الدواء. ثم تراجع الخطر خلال الأشهر التالية. والأهم أن الخطر بقي مرتفعاً حتى مع الجرعات المنخفضة.",
+            "الخطر المطلق على الشخص الواحد يبقى صغيراً، لكن الرسالة واضحة: الكورتيزون ليس دواء بلا ثمن حتى لو كان لأيام. حين يُعطى لسبب حقيقي كنوبة ربو شديدة تكون الفائدة أكبر بكثير من الخطر، أما حين يُعطى لزكام أو ألم ظهر عابر فإنك تتحمل الخطر من دون مقابل حقيقي."
+          ],
+          "visual": {
+            "type": "stats",
+            "title": "ماذا حدث في الشهر الأول بعد كورس قصير من الكورتيزون",
+            "items": [
+              {"value": "5.3 ضعف", "label": "معدل تسمم الدم", "tone": "bad"},
+              {"value": "3.3 ضعف", "label": "معدل الجلطات الوريدية", "tone": "bad"},
+              {"value": "1.9 ضعف", "label": "معدل الكسور", "tone": "warn"},
+              {"value": "21%", "label": "من البالغين أخذوا كورساً قصيراً خلال 3 سنوات", "tone": "info"}
+            ],
+            "source": "Waljee et al, BMJ, 2017",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/28404617/"
+          }
+        },
+        {
+          "h2": "الكورتيزون ومرضى السكري: لماذا يرتفع السكر بعد الحقنة؟",
+          "paras": [
+            "الكورتيزون يرفع سكر الدم عند الجميع تقريباً، لأنه يحث الكبد على إنتاج السكر ويقلل استجابة العضلات للإنسولين. عند الشخص السليم يتعامل البنكرياس مع هذه الزيادة غالباً، أما عند مريض السكري أو من لديه مقدمات السكري فقد يرتفع السكر ارتفاعاً كبيراً. وتصف مراجعة علمية نُشرت عام 2024 ارتفاع السكر الناتج عن الكورتيزون بأنه مشكلة مهملة رغم شيوعها في المستشفيات والعيادات.",
+            "من الأمور التي لا يعرفها كثيرون أن ارتفاع السكر مع الأقراص الصباحية يظهر غالباً بعد الظهر والمساء أكثر من الصباح، فقد يكون سكر الصيام طبيعياً بينما يكون سكر ما بعد الغداء مرتفعاً جداً. أما الديكساميثازون فطويل المفعول، فقد ترفع حقنة واحدة السكر يومين أو ثلاثة.",
+            "إذا كنت مريض السكري وأُعطيت حقنة كورتيزون في عيادة أو صيدلية، أو وُصف لك كورس من البريدنيزولون، فأخبر الطبيب بأنك مريض سكري قبل أخذه، وقِس سكرك أكثر من المعتاد في الأيام التالية، خاصة بعد الظهر. قد يحتاج طبيبك إلى تعديل علاجك مؤقتاً، والعطش الشديد وكثرة التبول والتعب علامات على أن السكر ارتفع كثيراً."
+          ]
+        },
+        {
+          "h2": "لماذا لا يجوز إيقاف الكورتيزون فجأة؟",
+          "paras": [
+            "حين يأخذ الجسم الكورتيزون من الخارج لأسابيع، تشعر الغدة الكظرية أنها غير مطلوبة فتقلل إنتاجها الطبيعي وقد تضمر مؤقتاً. فإذا توقف الدواء فجأة، لا تستطيع الغدة أن تعود إلى العمل فوراً، فيبقى الجسم من دون الكورتيزول الذي يحتاجه للحفاظ على الضغط والسكر. هذا يسمى قصور الغدة الكظرية (Adrenal insufficiency)، وفي أشد صوره أزمة الغدة الكظرية (Adrenal crisis) التي قد تكون قاتلة.",
+            "هذه المشكلة ليست نادرة. مراجعة منهجية نُشرت عام 2026 جمعت 12 دراسة فحصت 1170 بالغاً بعد علاج بالكورتيزون، فوجدت قصوراً في الغدة الكظرية عند 30% منهم في أول فحص. وكان القصور أقل في الدراسات التي خُفّف فيها الدواء تدريجياً، لكن الباحثين أكدوا أنه لا يوجد نظام تخفيف يمنعه بشكل مضمون.",
+            "لهذا يخفف الطبيب الكورتيزون تدريجياً بعد الاستخدام الطويل، ولا يجوز أن تتوقف عنه بنفسك حتى لو شعرت بتحسن، أو نفد الدواء، أو قرأت عن أضراره. وإذا أصبت بمرض شديد أو احتجت عملية جراحية خلال أشهر من إيقاف كورس طويل، فأخبر الطبيب بذلك، فقد يحتاج جسمك إلى جرعة إضافية في وقت الإجهاد.",
+            "ومن المفيد لمن يأخذ الكورتيزون لفترة طويلة أن يحمل بطاقة أو ورقة في محفظته تذكر اسم الدواء، لأن الطاقم الطبي في الطوارئ قد لا يعرف ذلك إن كنت غير قادر على الكلام."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "bad",
+            "title": "اذهب إلى الطوارئ فوراً إذا ظهر لديك",
+            "items": [
+              "دوخة شديدة أو إغماء أو هبوط في الضغط بعد إيقاف الكورتيزون أو نسيانه أياماً",
+              "قيء متكرر وألم في البطن وضعف شديد عند من يأخذ الكورتيزون منذ أسابيع",
+              "حرارة أو قشعريرة أو ألم شديد في أي مكان أثناء العلاج، لأن الكورتيزون يخفي علامات العدوى",
+              "ألم وتورم في ساق واحدة أو ضيق نفس مفاجئ",
+              "عطش شديد وتبول متكرر وتشوش عند مريض السكري بعد حقنة كورتيزون"
+            ]
+          }
+        },
+        {
+          "h2": "أضرار الكورتيزون على المدى الطويل: العظام والعين والعدوى",
+          "paras": [
+            "مع الاستخدام لأشهر تظهر الأضرار المعروفة: زيادة الوزن وتجمع الدهون في الوجه والرقبة والبطن، وترقق الجلد وسهولة الكدمات، وارتفاع الضغط والسكر، وضعف العضلات خاصة في الفخذين، واضطراب النوم والمزاج، وبطء النمو عند الأطفال. هذه الصورة تسمى متلازمة كوشينغ الدوائية (Cushing syndrome).",
+            "العظام من أكثر ما يتأثر. تشرح مراجعة نُشرت في مجلة Endocrine عام 2018 أن الكورتيزون هو أشيع سبب دوائي لهشاشة العظام، وأن خطر الكسور يرتفع بسرعة خلال الأشهر الأولى من العلاج، قبل أن يظهر انخفاض كبير في كثافة العظام. لذلك يحتاج من يأخذ الكورتيزون لفترة طويلة إلى تقييم لصحة العظام وربما علاج وقائي، لا إلى الانتظار حتى يحدث الكسر.",
+            "العين أيضاً تتأثر، فالاستخدام الطويل يزيد خطر الماء الأبيض (Cataract) وارتفاع ضغط العين (Glaucoma). والمناعة تضعف، فتزداد العدوى البكتيرية والفطرية وقد ينشط السل الكامن، وهو أمر مهم في بلدان ما زال السل فيها موجوداً. ومع مسكنات الالتهاب كالإيبوبروفين والديكلوفيناك يرتفع خطر قرحة المعدة ونزيفها.",
+            "كل هذا لا يعني أن مريض الروماتيزم أو التهاب الأمعاء أو الذئبة يجب أن يخاف من دوائه، بل أن يأخذه بأقل جرعة فعالة وتحت متابعة منتظمة تشمل الضغط والسكر والعظام والعين."
+          ],
+          "visual": {
+            "type": "timeline",
+            "title": "متى تظهر أضرار الكورتيزون عادة",
+            "items": [
+              {"when": "خلال ساعات إلى أيام", "what": "ارتفاع السكر، أرق، زيادة الشهية، تقلب المزاج، ارتفاع الضغط"},
+              {"when": "خلال الشهر الأول", "what": "زيادة خطر العدوى والجلطات الوريدية حتى مع الكورس القصير"},
+              {"when": "بعد أسابيع", "what": "انتفاخ الوجه وزيادة الوزن وكسل الغدة الكظرية"},
+              {"when": "بعد أشهر", "what": "هشاشة العظام والكسور، الماء الأبيض، ضعف العضلات، ترقق الجلد"}
+            ]
+          }
+        },
+        {
+          "h2": "حبوب التسمين وفتح الشهية: الكورتيزون المخفي",
+          "paras": [
+            "في عدد من بلداننا تنتشر حبوب وخلطات تُباع لزيادة الوزن وتسمين الجسم، خاصة للفتيات قبل الزواج، وتُسوّق عبر وسائل التواصل أو في محلات العطارة على أنها طبيعية. بعض هذه المنتجات يحتوي في الحقيقة على الديكساميثازون أو كورتيزون آخر، أحياناً مع دواء مضاد للحساسية يفتح الشهية. الوزن الذي يزيد هنا ليس عضلاً ولا صحة، بل احتباس سوائل ودهون في الوجه والبطن.",
+            "هذه ظاهرة موثقة في الأدبيات الطبية. تقرير حالة نُشر في Ghana Medical Journal عام 2021 وصف حالة إصابة بمتلازمة كوشينغ بعد تناول ديكساميثازون أُضيف إلى دواء تقليدي من دون علم المريض، ودعا إلى تطبيق قوانين الرقابة على الأدوية. وتقرير آخر نُشر عام 2026 وصف رجلاً مسناً دخل المستشفى بقيء ودوخة وانخفاض في الصوديوم، واتضح أن غدته الكظرية كانت مثبطة بسبب كورتيزون مخفي في خلطة عشبية كان يتناولها.",
+            "الخطر مزدوج: أثناء الاستخدام تظهر أضرار الكورتيزون كلها، وعند التوقف المفاجئ، حين تنفد العلبة أو يُكتشف الأمر، قد تحدث أزمة الغدة الكظرية. لذلك إذا كنت قد استخدمت منتجاً للتسمين أو فتح الشهية لفترة وتريد التوقف، فراجع طبيباً أولاً وخذ العلبة معك.",
+            "والأمر نفسه ينطبق على بعض الخلطات التي تُباع لآلام المفاصل أو الربو وتَعِد بشفاء سريع ومعجز. التحسن المفاجئ والكبير خلال يوم أو يومين علامة تستدعي الشك لا الفرح. وللتعرف أكثر على كيف تصل الأدوية المغشوشة إلى أسواقنا، راجع دليلنا الخاص بها."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "warn",
+            "title": "علامات تدل على كورتيزون مخفي في منتج للتسمين أو خلطة عشبية",
+            "items": [
+              "زيادة سريعة في الوزن مع انتفاخ واستدارة في الوجه",
+              "شهية مفتوحة بشكل غير طبيعي ونوم متقطع",
+              "ارتفاع في الضغط أو السكر لم يكن موجوداً من قبل",
+              "تحسن معجز في آلام المفاصل أو الربو خلال يوم أو يومين",
+              "تعب شديد ودوخة وقيء بعد التوقف عن المنتج"
+            ]
+          }
+        },
+        {
+          "h2": "كيف تستخدم الكورتيزون بأمان إذا وصفه لك الطبيب؟",
+          "paras": [
+            "إذا وصف لك الطبيب الكورتيزون لسبب حقيقي فهو غالباً دواء تحتاجه، وتركه قد يكون أخطر من أخذه. الأقراص تؤخذ عادة صباحاً مع الطعام لتقليل تهيج المعدة ولتقليل الأرق، لأن الجسم يفرز الكورتيزول الطبيعي في الصباح أيضاً. اسأل طبيبك عن المدة المتوقعة، وهل تحتاج إلى تخفيف تدريجي في نهايتها.",
+            "أخبر الطبيب إن كان لديك مرض السكري أو ارتفاع الضغط أو قرحة سابقة أو سل سابق أو هشاشة عظام أو ماء أزرق في العين، أو إن كنت حاملاً. وإذا كان الكورس طويلاً فاسأله عن فحص السكر والضغط بانتظام، وعن حماية العظام والمعدة.",
+            "وفي العيادة أو الصيدلية، لا تتردد في أن تسأل حين تُعرض عليك حقنة لا تعرف محتواها: ما هذه الحقنة؟ هل فيها كورتيزون؟ ولماذا أحتاجها؟ من حقك أن تعرف ما يدخل جسمك، ومن حقك أن ترفض حقنة الكورتيزون لنزلة برد."
+          ],
+          "visual": {
+            "type": "steps",
+            "title": "أسئلة تطرحها على طبيبك قبل بدء الكورتيزون",
+            "items": [
+              "لماذا أحتاج الكورتيزون، وهل هناك بديل؟",
+              "كم يوماً سأستخدمه، وهل أحتاج إلى تخفيف تدريجي؟",
+              "أنا مريض سكري أو ضغط، كيف أراقب نفسي؟",
+              "هل أحتاج إلى حماية للمعدة أو العظام؟",
+              "ماذا أفعل إذا نسيت جرعة أو مرضت أثناء العلاج؟"
+            ]
+          }
+        }
+      ],
+      "tie": "سجّل في صحتك اسم الكورتيزون ومدته وتاريخ آخر حقنة، وقراءات السكر والضغط خلال العلاج، لتعرض على طبيبك صورة واضحة، وليعرف أي طبيب يراك في الطوارئ أنك أخذت الكورتيزون مؤخراً.",
+      "faqs": [
+        {"q": "هل حقنة الديكساميثازون تعالج البرد؟", "a": "لا. نزلة البرد فيروسية وتزول وحدها، والكورتيزون لا يقصر مدتها بل يخفف الأعراض مؤقتاً ويخفي الحرارة. والحقنة نفسها قد ترفع السكر وتزيد خطر العدوى، فلا فائدة تقابل مخاطرها في هذه الحالة."},
+        {"q": "هل حقنة كورتيزون واحدة مضرة؟", "a": "حقنة واحدة لسبب طبي حقيقي آمنة غالباً، لكنها ليست بلا أثر. قد ترفع السكر عند مريض السكري لعدة أيام، وتسبب أرقاً وتقلباً في المزاج. ودراسة كبيرة وجدت أن حتى الكورسات القصيرة ارتبطت بزيادة مؤقتة في تسمم الدم والجلطات والكسور خلال الشهر الأول."},
+        {"q": "ما الفرق بين البريدنيزولون والديكساميثازون؟", "a": "كلاهما من الستيرويدات القشرية ويعملان بالطريقة نفسها. الديكساميثازون أقوى بكثير وأطول مفعولاً، ويُعطى غالباً كحقنة، بينما البريدنيزولون متوسط المدة ويُعطى غالباً كأقراص أو شراب في نوبات الربو وأمراض المناعة. الطبيب يختار بينهما حسب الحالة."},
+        {"q": "ماذا يحدث إذا أوقفت الكورتيزون فجأة؟", "a": "إذا أخذته أسابيع فقد تكون الغدة الكظرية قد قللت إنتاجها، فيسبب الإيقاف المفاجئ تعباً شديداً ودوخة وقيئاً وهبوطاً في الضغط، وقد يصل إلى أزمة الغدة الكظرية الخطيرة. لذلك يخففه الطبيب تدريجياً. لا توقفه بنفسك، وراجع الطبيب إن نفد الدواء أو ظهرت هذه الأعراض."},
+        {"q": "هل الكورتيزون يزيد الوزن؟", "a": "نعم، خاصة مع الاستخدام لأسابيع أو أشهر، لأنه يفتح الشهية ويسبب احتباس السوائل وتجمع الدهون في الوجه والبطن. هذا ما يجعل بعض حبوب التسمين تحتوي عليه سراً. لكنها زيادة غير صحية ترافقها أضرار في السكر والضغط والعظام."},
+        {"q": "هل بخاخ الربو الذي فيه كورتيزون مضر مثل الأقراص؟", "a": "لا. بخاخ الربو يوصل كمية صغيرة إلى الرئتين مباشرة، وما يصل منه إلى الدم أقل بكثير من الأقراص أو الحقن. استخدامه المنتظم يقلل الحاجة إلى كورسات الأقراص ونوبات الطوارئ. لا تتركه خوفاً من أضرار الكورتيزون، وناقش أي قلق مع طبيبك."},
+        {"q": "مريض سكري أخذ حقنة كورتيزون، ماذا يفعل؟", "a": "يقيس سكره أكثر من المعتاد في الأيام الثلاثة التالية، خاصة بعد الظهر والمساء، لأن الارتفاع قد يستمر أياماً. وإذا ارتفع السكر كثيراً أو ظهر عطش شديد وكثرة تبول أو تشوش فيتواصل مع طبيبه أو يذهب إلى الطوارئ. ومن الأفضل دائماً أن يخبر من يعطيه الحقنة بأنه مريض سكري قبل أخذها."}
+      ]
+    },
+    "en": {
+      "title": "Steroids (prednisolone, dexamethasone): uses and dangers",
+      "desc": "A dexa shot does not treat a cold, and even short steroid courses carry real risks. When steroids are vital, why never to stop suddenly, and hidden steroids in pills.",
+      "keywords": "steroids side effects, dexamethasone injection, steroid injection for cold, prednisolone, prednisone, cortisone, stopping steroids suddenly, adrenal crisis, steroids and blood sugar, hidden steroids weight gain pills",
+      "h1": "Steroid tablets and injections (prednisolone, dexamethasone): when they save lives, when they harm, and why they are not for colds",
+      "takeaways": [
+        "Steroids are powerful, life-saving medicines in severe asthma attacks, serious allergic reactions, autoimmune disease and severe COVID, but they do not treat colds or general tiredness.",
+        "Even short courses of under 30 days were linked, in a study of more than 1.5 million adults, to higher rates of sepsis, blood clots and fractures in the first month.",
+        "Anyone who has taken steroids for weeks must not stop suddenly, because the adrenal glands may have gone quiet and a dangerous collapse called adrenal crisis can follow.",
+        "A single injection can raise blood sugar in someone with diabetes for days, so they need to know and check their sugar.",
+        "Some weight-gain pills, appetite boosters and herbal mixtures contain hidden steroids, causing a puffy face, high sugar and blood pressure, and a crisis when they are stopped."
+      ],
+      "sections": [
+        {
+          "h2": "Does a steroid injection help a cold?",
+          "paras": [
+            "No. A cold is a viral infection that clears on its own within about a week to ten days, and there is no evidence that a dexamethasone injection or any other steroid shortens it or prevents complications. The sudden energy, clearer nose and pain relief people feel after the shot are real but temporary, because steroids damp down inflammation and fever and lift mood and appetite, while the virus carries on as before.",
+            "In many clinics and pharmacies in the region, a dexa shot alongside a painkiller or antibiotic injection has become the routine treatment for anyone who walks in with a fever and aches, and sometimes patients ask for it because it gets them back to work the next day. The problem is that feeling better hides the fever, which is the body's alarm, so a bacterial infection such as pneumonia can develop without anyone noticing.",
+            "Steroids themselves are excellent, life-saving medicines in the right place. In the well-known British RECOVERY trial, published in the New England Journal of Medicine in 2021 and including more than 6,400 hospital patients with COVID, dexamethasone reduced deaths in those who needed oxygen or a ventilator. It did not help patients who did not need oxygen, and deaths in that group were slightly higher, although the difference was not statistically certain.",
+            "That lesson applies to every use of steroids: the benefit is large when inflammation is the dangerous problem, and it disappears or turns into harm when they are given to someone who does not need them."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "When steroids are the right treatment and when they are not",
+            "head": ["Situation", "Do steroids help?"],
+            "rows": [
+              ["Severe asthma attack", "Yes, a core treatment prescribed by a doctor"],
+              ["Severe allergy or swelling of the face and throat", "Yes, alongside adrenaline in emergency care"],
+              ["Autoimmune and rheumatic disease", "Yes, with a plan and follow-up"],
+              ["COVID needing oxygen", "Yes, in hospital"],
+              ["Common cold", "No"],
+              ["General tiredness and poor appetite", "No"],
+              ["Gaining weight", "No, and it is dangerous misuse"]
+            ]
+          }
+        },
+        {
+          "h2": "What are steroids, and how do prednisolone and dexamethasone differ?",
+          "paras": [
+            "When people say cortisone they usually mean a family of medicines called corticosteroids. They are man-made versions of cortisol, a hormone your adrenal glands above the kidneys release every day. Cortisol regulates blood sugar and blood pressure, calms the immune system and helps the body cope with stress and illness. These medicines are completely different from the anabolic steroids some gym users take to build muscle.",
+            "Prednisolone and prednisone are usually taken as tablets or syrup, act for a medium length of time, and are the most widely used for asthma attacks and immune conditions. Dexamethasone is far stronger per milligram and lasts much longer, so a small amount has a big effect, and it is often given as an injection or tablets. There is also hydrocortisone, closest to the body's own hormone, and methylprednisolone, which is used in hospitals.",
+            "Steroids also come in local forms such as nasal sprays, asthma inhalers, creams, eye drops and joint injections. Much less reaches the bloodstream, so a regular asthma inhaler is not the same as steroid tablets, and nobody with asthma should abandon it out of fear of steroid side effects. Strong creams used for months to lighten the skin, however, can be absorbed and cause real harm."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Common steroids and their forms",
+            "head": ["Medicine", "Example brand names", "Usual form"],
+            "rows": [
+              ["Prednisolone", "Prednisolone, Dectacortin, Solupred", "Tablets and syrup"],
+              ["Dexamethasone", "Decadron, Fortecortin, Dexa", "Injections and tablets"],
+              ["Hydrocortisone", "Solu-Cortef", "Injections, tablets and creams"],
+              ["Methylprednisolone", "Solu-Medrol, Depo-Medrol", "Hospital and joint injections"]
+            ]
+          }
+        },
+        {
+          "h2": "Steroid side effects: is a short course safe?",
+          "paras": [
+            "The common belief is that steroid harm only comes from months or years of use, and that a one-week course or a single shot does no damage. An important study in the BMJ in 2017 changed that picture. Researchers analysed data on 1,548,945 adults in the United States and found that 21.1% had received a short course of oral steroids, under 30 days, within three years. The commonest reasons were upper respiratory infections, back problems and allergies.",
+            "In the first month after starting a course, the rate of sepsis rose about fivefold, venous blood clots more than threefold, and fractures nearly twofold, compared with the same people's own rates before the medicine. The risk then fell over the following months. Importantly, it stayed raised even at low doses.",
+            "The absolute risk to any one person remains small, but the message is clear: steroids are never free of cost, even for a few days. When they are given for a real reason such as a severe asthma attack, the benefit far outweighs the risk. When they are given for a cold or passing back pain, you carry the risk without any real return."
+          ],
+          "visual": {
+            "type": "stats",
+            "title": "What happened in the first month after a short steroid course",
+            "items": [
+              {"value": "5.3x", "label": "rate of sepsis", "tone": "bad"},
+              {"value": "3.3x", "label": "rate of venous blood clots", "tone": "bad"},
+              {"value": "1.9x", "label": "rate of fractures", "tone": "warn"},
+              {"value": "21%", "label": "of adults had a short course within 3 years", "tone": "info"}
+            ],
+            "source": "Waljee et al, BMJ, 2017",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/28404617/"
+          }
+        },
+        {
+          "h2": "Steroids and diabetes: why does blood sugar rise after the shot?",
+          "paras": [
+            "Steroids raise blood sugar in almost everyone, because they push the liver to make glucose and make muscles less responsive to insulin. In a healthy person the pancreas usually copes. In someone with diabetes or prediabetes, sugar can climb sharply. A scientific review published in 2024 described steroid-induced high blood sugar as a neglected problem, despite how common it is in hospitals and clinics.",
+            "Something few people know is that with morning tablets, the rise usually shows in the afternoon and evening more than in the morning, so fasting sugar can look normal while post-lunch readings are very high. Dexamethasone is long-acting, so a single injection can raise sugar for two or three days.",
+            "If you have diabetes and are given a steroid injection at a clinic or pharmacy, or prescribed a prednisolone course, tell the doctor you have diabetes before you take it, and check your sugar more often in the following days, especially in the afternoon. Your doctor may need to adjust your treatment for a while. Severe thirst, passing a lot of urine and tiredness are signs that sugar has risen too far."
+          ]
+        },
+        {
+          "h2": "Why must you never stop steroids suddenly?",
+          "paras": [
+            "When the body receives steroids from outside for weeks, the adrenal glands sense they are not needed, cut their own production and can shrink for a while. If the medicine then stops suddenly, the glands cannot restart straight away, and the body is left without the cortisol it needs to hold blood pressure and blood sugar. This is called adrenal insufficiency, and in its most severe form adrenal crisis, which can be fatal.",
+            "This is not rare. A systematic review published in 2026 pooled 12 studies that tested 1,170 adults after steroid treatment and found adrenal insufficiency in 30% at the first test. It was less common in studies where the medicine was tapered, but the researchers stressed that no tapering schedule reliably prevents it.",
+            "That is why doctors reduce steroids gradually after long use, and why you should not stop them yourself, even if you feel better, run out, or read about the side effects. If you become seriously ill or need surgery within months of finishing a long course, tell the doctor, because your body may need an extra dose at a time of stress.",
+            "Anyone on long-term steroids should carry a card or note in their wallet naming the medicine, because emergency staff may not otherwise know if you are unable to speak."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "bad",
+            "title": "Go to an emergency department now if you have",
+            "items": [
+              "Severe dizziness, fainting or low blood pressure after stopping steroids or missing them for days",
+              "Repeated vomiting, abdominal pain and severe weakness while on steroids for weeks",
+              "Fever, chills or severe pain anywhere during treatment, since steroids hide signs of infection",
+              "Pain and swelling in one leg, or sudden breathlessness",
+              "Severe thirst, frequent urination and confusion in someone with diabetes after a steroid injection"
+            ]
+          }
+        },
+        {
+          "h2": "Long-term steroid side effects: bones, eyes and infections",
+          "paras": [
+            "With months of use come the well-known effects: weight gain with fat collecting in the face, neck and belly, thin skin that bruises easily, high blood pressure and blood sugar, weak muscles especially in the thighs, disturbed sleep and mood, and slowed growth in children. Together this picture is called drug-induced Cushing syndrome.",
+            "Bones are among the worst affected. A review in the journal Endocrine in 2018 explains that steroids are the commonest medicine-related cause of osteoporosis, and that fracture risk rises quickly in the first months of treatment, before any large fall in bone density shows up. People on long-term steroids therefore need a bone health assessment and possibly preventive treatment, rather than waiting for a fracture.",
+            "The eyes are affected too, with long-term use raising the risk of cataract and glaucoma. Immunity weakens, so bacterial and fungal infections become more common and latent tuberculosis can reactivate, which matters in countries where TB is still present. Combined with anti-inflammatory painkillers such as ibuprofen or diclofenac, the risk of a stomach ulcer and bleeding rises.",
+            "None of this means someone with rheumatoid arthritis, inflammatory bowel disease or lupus should fear their medicine. It means taking the lowest dose that works, with regular follow-up of blood pressure, sugar, bones and eyes."
+          ],
+          "visual": {
+            "type": "timeline",
+            "title": "When steroid side effects usually appear",
+            "items": [
+              {"when": "Hours to days", "what": "Higher blood sugar, insomnia, bigger appetite, mood swings, higher blood pressure"},
+              {"when": "First month", "what": "Higher risk of infection and venous clots, even with short courses"},
+              {"when": "After weeks", "what": "Puffy face, weight gain and adrenal suppression"},
+              {"when": "After months", "what": "Osteoporosis and fractures, cataract, muscle weakness, thin skin"}
+            ]
+          }
+        },
+        {
+          "h2": "Weight-gain and appetite pills: the hidden steroid problem",
+          "paras": [
+            "In several countries in the region, pills and mixtures sold to help people gain weight, often to young women before marriage, are marketed on social media or in herbal shops as natural. Some of these products actually contain dexamethasone or another steroid, sometimes with an antihistamine that boosts appetite. The weight gained is not muscle or health but retained fluid and fat in the face and belly.",
+            "This is documented in the medical literature. A case report in the Ghana Medical Journal in 2021 described a patient who developed Cushing syndrome after unknowingly taking dexamethasone that had been added to a traditional remedy, and called for drug regulation laws to be enforced. Another report published in 2026 described an older man admitted with vomiting, dizziness and low sodium whose adrenal glands turned out to be suppressed by a steroid hidden in a herbal product he had been taking.",
+            "The danger is twofold. While the product is being used, all the steroid side effects appear. When it stops suddenly, because the box runs out or the truth comes out, an adrenal crisis can follow. So if you have been using a weight-gain or appetite product for a while and want to stop, see a doctor first and take the box with you.",
+            "The same applies to some mixtures sold for joint pain or asthma that promise a fast, miraculous cure. Sudden dramatic improvement within a day or two is a reason for suspicion, not celebration. Our guide to counterfeit medicines explains how these products reach markets in the region."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Signs of a hidden steroid in a weight-gain product or herbal mixture",
+            "items": [
+              "Rapid weight gain with a puffy, rounded face",
+              "An unusually big appetite and broken sleep",
+              "New high blood pressure or high blood sugar",
+              "Miraculous relief of joint pain or asthma within a day or two",
+              "Severe tiredness, dizziness and vomiting after stopping the product"
+            ]
+          }
+        },
+        {
+          "h2": "How to use steroids safely if your doctor prescribes them",
+          "paras": [
+            "If a doctor prescribes steroids for a real reason, you most likely need them, and leaving them off can be more dangerous than taking them. Tablets are usually taken in the morning with food to reduce stomach irritation and sleeplessness, matching the body's own morning cortisol release. Ask your doctor how long the course will last and whether it needs tapering at the end.",
+            "Tell the doctor if you have diabetes, high blood pressure, a past ulcer, past tuberculosis, osteoporosis or glaucoma, or if you are pregnant. If the course is long, ask about regular checks of blood sugar and blood pressure, and about protecting your bones and stomach.",
+            "At a clinic or pharmacy, do not hesitate to ask when you are offered an injection you do not recognise: what is this, does it contain a steroid, and why do I need it? You have the right to know what goes into your body, and the right to refuse a steroid shot for a cold."
+          ],
+          "visual": {
+            "type": "steps",
+            "title": "Questions to ask your doctor before starting steroids",
+            "items": [
+              "Why do I need a steroid, and is there an alternative?",
+              "How many days will I take it, and will I need to taper?",
+              "I have diabetes or high blood pressure, how should I monitor myself?",
+              "Do I need protection for my stomach or bones?",
+              "What should I do if I miss a dose or fall ill during treatment?"
+            ]
+          }
+        }
+      ],
+      "tie": "Record in Sihtak the name of the steroid, how long you took it and the date of your last injection, along with sugar and blood pressure readings during treatment, so your doctor sees a clear picture and any emergency doctor knows you recently had steroids.",
+      "faqs": [
+        {"q": "Does a dexamethasone injection cure a cold?", "a": "No. A cold is viral and clears on its own, and steroids do not shorten it. They only ease symptoms for a while and hide the fever. The injection itself can raise blood sugar and increase infection risk, so there is no benefit to set against those risks."},
+        {"q": "Is a single steroid injection harmful?", "a": "One injection for a genuine medical reason is usually safe, but it is not without effect. It can raise blood sugar in someone with diabetes for several days and cause sleeplessness and mood swings. A large study found that even short courses were linked to a temporary rise in sepsis, blood clots and fractures in the first month."},
+        {"q": "What is the difference between prednisolone and dexamethasone?", "a": "Both are corticosteroids and work in the same way. Dexamethasone is much stronger and longer-acting and is often given as an injection, while prednisolone acts for a medium time and is usually given as tablets or syrup for asthma attacks and immune conditions. The doctor chooses between them according to the condition."},
+        {"q": "What happens if I stop steroids suddenly?", "a": "If you have taken them for weeks, your adrenal glands may have reduced their own output, so stopping suddenly can cause severe tiredness, dizziness, vomiting and low blood pressure, even a dangerous adrenal crisis. That is why doctors taper them. Do not stop them yourself, and see a doctor if you run out or develop these symptoms."},
+        {"q": "Do steroids make you gain weight?", "a": "Yes, especially over weeks or months, because they increase appetite and cause fluid retention and fat build-up in the face and belly. That is why some weight-gain pills secretly contain them. It is unhealthy weight that comes with harm to blood sugar, blood pressure and bones."},
+        {"q": "Is a steroid asthma inhaler as harmful as tablets?", "a": "No. An inhaler delivers a small amount straight to the lungs, and far less reaches the blood than with tablets or injections. Using it regularly reduces the need for tablet courses and emergency visits. Do not abandon it out of fear of steroid side effects, and discuss any worry with your doctor."},
+        {"q": "I have diabetes and had a steroid injection. What should I do?", "a": "Check your blood sugar more often over the next three days, especially in the afternoon and evening, because the rise can last days. If sugar climbs very high, or you develop severe thirst, frequent urination or confusion, contact your doctor or go to an emergency department. It is always best to tell whoever gives the injection that you have diabetes beforehand."}
+      ]
+    }
+  }
+}

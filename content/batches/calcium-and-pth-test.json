@@ -1,0 +1,390 @@
+{
+  "slug": "calcium-and-pth-test",
+  "category": "lab-tests",
+  "chip_ar": "فهم التحاليل",
+  "chip_en": "Understanding Lab Tests",
+  "date_iso": "2026-12-03",
+  "sources": [
+    {"label": "Al-Daghri NM: Vitamin D in Saudi Arabia: Prevalence,distribution and disease associations, The Journal of steroid biochemistry and molecular biology, 2018", "url": "https://pubmed.ncbi.nlm.nih.gov/28027916/"},
+    {"label": "Al-Saleh Y, AlSohaim A, AlAmoudi R et al: Primary hyperparathyroidism in Saudi Arabia revisited: a multi-centre observational study, BMC endocrine disorders, 2022", "url": "https://pubmed.ncbi.nlm.nih.gov/35676656/"},
+    {"label": "Smith JD, Wilson S, Schneider HG et al: Misclassification of Calcium Status Based on Albumin-Adjusted Calcium: Studies in a Tertiary Hospital Setting, Clinical chemistry, 2018", "url": "https://pubmed.ncbi.nlm.nih.gov/30352866/"},
+    {"label": "Bolland MJ, Avenell A, Baron JA et al: Effect of calcium supplements on risk of myocardial infarction and cardiovascular events: meta-analysis, BMJ (Clinical research ed.), 2010", "url": "https://pubmed.ncbi.nlm.nih.gov/20671013/"},
+    {"label": "Cusano NE, Cetani F: Normocalcemic primary hyperparathyroidism, Archives of endocrinology and metabolism, 2022", "url": "https://pubmed.ncbi.nlm.nih.gov/36382756/"},
+    {"label": "MedlinePlus: Calcium blood test, U.S. National Library of Medicine", "url": "https://medlineplus.gov/ency/article/003477.htm"},
+    {"label": "MedlinePlus: Parathyroid hormone (PTH) blood test, U.S. National Library of Medicine", "url": "https://medlineplus.gov/ency/article/003690.htm"}
+  ],
+  "content": {
+    "ar": {
+      "title": "تحليل الكالسيوم في الدم: المعدل الطبيعي وجدول الأنماط مع PTH",
+      "desc": "المعدل الطبيعي لتحليل الكالسيوم، والفرق بين الكالسيوم المصحح والمتأين، وجدول يربط الكالسيوم بهرمون الغدة الجار درقية PTH وفيتامين د، ومتى تكون النتيجة خطرة.",
+      "keywords": "تحليل الكالسيوم, تحليل الكالسيوم في الدم, نقص الكالسيوم في الدم, ارتفاع الكالسيوم, تحليل الغدة الجار درقية, تحليل PTH, هرمون الباراثيرويد, الكالسيوم المصحح, الكالسيوم المتأين, Calcium PTH",
+      "h1": "تحليل الكالسيوم وهرمون الغدة الجار درقية (PTH): كيف تقرأ الرقمين معا مع فيتامين د",
+      "takeaways": [
+        "المعدل الطبيعي للكالسيوم الكلي في الدم نحو 8.8 إلى 10.3 mg/dL، أي 2.20 إلى 2.58 mmol/L، ويختلف قليلا بين المختبرات.",
+        "الكالسيوم الكلي يتأثر بالألبومين، فقد يبدو منخفضا وهو طبيعي، ولهذا يحسب الكالسيوم المصحح أو يقاس الكالسيوم المتأين عند الشك.",
+        "قراءة الكالسيوم وحده لا تكفي: الجمع بينه وبين PTH وفيتامين د هو ما يكشف السبب.",
+        "نقص فيتامين د شائع جدا في الخليج رغم الشمس، وهو أشيع سبب لارتفاع PTH مع كالسيوم طبيعي أو منخفض قليلا.",
+        "أقراص الكالسيوم ليست حلا تلقائيا، وقد تضر عند ارتفاع الكالسيوم أو مع حصوات الكلى، فاعرف السبب أولا."
+      ],
+      "sections": [
+        {
+          "h2": "ما المعدل الطبيعي لتحليل الكالسيوم في الدم؟",
+          "paras": [
+            "تحليل الكالسيوم في الدم (Calcium, Serum) يقيس كمية الكالسيوم الموجودة في الدم، لا في العظام. والجواب المباشر: المعدل الطبيعي للكالسيوم الكلي عند البالغين نحو 8.8 إلى 10.3 mg/dL بحسب MedlinePlus، أي 2.20 إلى 2.58 mmol/L، وكثير من المختبرات العربية تكتب 8.5 إلى 10.5 mg/dL. إذا كان تقريرك بوحدة mmol/L فاضرب الرقم في 4 تقريبا لتحصل على mg/dL.",
+            "أكثر من 99 بالمئة من كالسيوم الجسم مخزن في العظام والأسنان، والجزء الصغير الذي يجري في الدم هو الذي يحرك العضلات وينقل الإشارات العصبية ويضبط نبض القلب ويساعد على تخثر الدم. لذلك يحرص الجسم على إبقائه في نطاق ضيق جدا، ويسحب من العظام عند الحاجة. وهذا يعني أن كالسيوم الدم الطبيعي لا يدل على أن عظامك قوية، فقد يكون الرقم طبيعيا تماما عند شخص مصاب بهشاشة العظام.",
+            "يطلب الطبيب تحليل الكالسيوم ضمن التحاليل الروتينية، أو عند وجود حصوات الكلى، أو هشاشة العظام، أو تنميل وتشنجات عضلية، أو بعد عمليات الغدة الدرقية. ونتيجة الكالسيوم الخارجة عن المعدل تحتاج غالبا إلى تحاليل مكملة، أهمها الألبومين وهرمون الغدة الجار درقية وفيتامين د ووظائف الكلى."
+          ],
+          "visual": {
+            "type": "range-scale",
+            "title": "أين تقع نتيجة الكالسيوم الكلي",
+            "label": "Calcium",
+            "unit": "mg/dL",
+            "min": 7,
+            "max": 14,
+            "zones": [
+              {"to": 8.8, "tone": "warn", "label": "منخفض"},
+              {"to": 10.3, "tone": "good", "label": "طبيعي"},
+              {"to": 12, "tone": "warn", "label": "مرتفع"},
+              {"to": 14, "tone": "bad", "label": "مرتفع جدا"}
+            ],
+            "marker": {"value": 8.4, "label": "مثال: يحتاج تصحيحا بالألبومين"},
+            "source": "MedlinePlus: Calcium blood test",
+            "source_url": "https://medlineplus.gov/ency/article/003477.htm"
+          }
+        },
+        {
+          "h2": "الكالسيوم المصحح والكالسيوم المتأين: لماذا يهم الألبومين؟",
+          "paras": [
+            "نحو نصف كالسيوم الدم محمول على بروتين اسمه الألبومين (Albumin)، والنصف الآخر حر ونشط ويسمى الكالسيوم المتأين (Ionized calcium). التحليل المعتاد يقيس الاثنين معا ويسمى الكالسيوم الكلي (Total calcium). فإذا كان الألبومين منخفضا بسبب سوء التغذية أو أمراض الكبد أو الكلى أو مرض شديد، انخفض الكالسيوم الكلي في التقرير، بينما الجزء النشط الذي يهم جسمك قد يكون طبيعيا.",
+            "لهذا تحسب كثير من المختبرات ما يسمى الكالسيوم المصحح (Corrected calcium) بمعادلة بسيطة: يضاف 0.8 mg/dL إلى الكالسيوم المقاس عن كل 1 g/dL ينقص فيه الألبومين عن 4. مثال: كالسيوم 8.2 mg/dL مع ألبومين 3.0 g/dL يصبح بعد التصحيح 9.0 mg/dL، أي طبيعيا. هذه المعادلة تمنع كثيرا من القلق والعلاج غير اللازم.",
+            "لكن المعادلة ليست مثالية. في دراسة أسترالية نشرت عام 2018 في مجلة Clinical Chemistry، قارنت أكثر من 13 ألف قياس عند 5553 مريضا منوما، اتفق الكالسيوم المصحح مع الكالسيوم المتأين في تصنيف المرضى في 56.9 بالمئة فقط من الحالات، وكان أسوأ مع الفشل الكلوي ومع ألبومين أقل من 3.0 g/dL. لذلك إذا كانت حالتك معقدة أو الألبومين منخفضا جدا أو الكلى ضعيفة، فالأدق هو طلب الكالسيوم المتأين مباشرة، ومعدله عند البالغين نحو 1.20 إلى 1.40 mmol/L بحسب MedlinePlus."
+          ],
+          "visual": {
+            "type": "steps",
+            "title": "كيف تحسب الكالسيوم المصحح بنفسك",
+            "items": [
+              "اكتب رقم الكالسيوم الكلي بوحدة mg/dL من تقريرك",
+              "اكتب رقم الألبومين بوحدة g/dL من التقرير نفسه",
+              "اطرح الألبومين من 4 واضرب الناتج في 0.8",
+              "أضف الناتج إلى الكالسيوم المقاس لتحصل على الكالسيوم المصحح",
+              "إذا كان الألبومين أقل من 3 أو الكلى ضعيفة فاطلب الكالسيوم المتأين"
+            ]
+          }
+        },
+        {
+          "h2": "كيف يتحكم فيتامين د وهرمون PTH في الكالسيوم؟",
+          "paras": [
+            "خلف الغدة الدرقية في الرقبة أربع غدد صغيرة بحجم حبة العدس تسمى الغدد الجار درقية (Parathyroid glands). هذه الغدد تراقب الكالسيوم في الدم لحظة بلحظة، فإذا انخفض أفرزت هرمون الغدة الجار درقية (Parathyroid hormone)، ويكتب في التقرير PTH. هذا الهرمون يرفع الكالسيوم بثلاث طرق: يسحب الكالسيوم من العظام، ويقلل خروجه في البول، وينشط فيتامين د في الكلى.",
+            "أما فيتامين د فهو المفتاح الذي يسمح للأمعاء بامتصاص الكالسيوم من الطعام. فإذا نقص فيتامين د، قل الامتصاص، فيميل الكالسيوم إلى الانخفاض، فترفع الغدد الجار درقية هرمونها لتعويض النقص على حساب العظام. وهذه السلسلة هي ما يجب أن تتذكره دائما: فيتامين د ثم الامتصاص ثم الكالسيوم ثم PTH.",
+            "معدل PTH الطبيعي نحو 10 إلى 65 pg/mL بحسب MedlinePlus، وبعض المختبرات تستخدم وحدة pmol/L. والنقطة التي تفوت كثيرين: رقم PTH الطبيعي قد يكون غير طبيعي إذا كان الكالسيوم مرتفعا، لأن الغدد يفترض أن تخفض إفرازها عند ارتفاع الكالسيوم. ولهذا يقرأ PTH دائما مع الكالسيوم في العينة نفسها، لا وحده."
+          ],
+          "visual": {
+            "type": "range-scale",
+            "title": "أين تقع نتيجة PTH",
+            "label": "PTH",
+            "unit": "pg/mL",
+            "min": 0,
+            "max": 150,
+            "zones": [
+              {"to": 10, "tone": "warn", "label": "منخفض"},
+              {"to": 65, "tone": "good", "label": "طبيعي"},
+              {"to": 150, "tone": "bad", "label": "مرتفع"}
+            ],
+            "marker": {"value": 92, "label": "مثال: يقرأ مع الكالسيوم وفيتامين د"},
+            "source": "MedlinePlus: Parathyroid hormone (PTH) blood test",
+            "source_url": "https://medlineplus.gov/ency/article/003690.htm"
+          }
+        },
+        {
+          "h2": "نقص فيتامين د في الخليج رغم الشمس: الحلقة الأولى في السلسلة",
+          "paras": [
+            "قد يبدو غريبا أن تكون منطقتنا المشمسة من أعلى مناطق العالم في نقص فيتامين د، لكن الأرقام واضحة. مراجعة منهجية للدراسات السعودية بين 2011 و2016 نشرها البروفيسور ناصر الدغري من جامعة الملك سعود عام 2018 وجدت أن نسبة نقص فيتامين د، أي أقل من 50 nmol/L، بلغت 81 بالمئة عبر البالغين والأطفال والمواليد والحوامل، وهي نسبة تشبه دول الخليج المجاورة.",
+            "الأسباب معروفة: الحر الشديد يجعل الناس يتجنبون الشمس في ساعات النهار التي يصنع فيها الجلد الفيتامين، والملابس الساترة، وقضاء معظم الوقت في أماكن مكيفة وسيارات، والبشرة الداكنة التي تحتاج إلى وقت أطول تحت الشمس، والسمنة التي تحبس الفيتامين في الدهون. والنتيجة أن نسبة كبيرة من الناس لديها PTH مرتفع قليلا مع كالسيوم طبيعي، وهو ما يسمى فرط نشاط الجار درقية الثانوي (Secondary hyperparathyroidism).",
+            "هذا النمط في الغالب ليس مرضا في الغدد نفسها، بل استجابة طبيعية لنقص فيتامين د. وعلاجه تعويض فيتامين د بحسب خطة الطبيب، ثم إعادة تحليل فيتامين د وPTH بعد بضعة أشهر. وكثيرا ما يعود PTH إلى الطبيعي بعد التعويض. لذلك قبل أن يقال لك إن لديك مشكلة في الغدة الجار درقية، تأكد أن تحليل فيتامين د أجري وعولج نقصه."
+          ],
+          "visual": {
+            "type": "stats",
+            "title": "نقص فيتامين د في السعودية",
+            "items": [
+              {"value": "81%", "label": "نسبة النقص عبر الفئات المدروسة", "tone": "bad"},
+              {"value": "50 nmol/L", "label": "الحد المستخدم لتعريف النقص", "tone": "info"}
+            ],
+            "source": "Al-Daghri، Journal of Steroid Biochemistry and Molecular Biology، 2018",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/28027916/"
+          }
+        },
+        {
+          "h2": "نقص الكالسيوم في الدم: الأسباب والأعراض",
+          "paras": [
+            "نقص الكالسيوم (Hypocalcemia) يعني كالسيوما مصححا أو متأينا أقل من المعدل. وأول ما يجب استبعاده هو الانخفاض الكاذب بسبب الألبومين المنخفض كما شرحنا. بعد ذلك تأتي الأسباب الحقيقية: نقص فيتامين د الشديد، وأمراض الكلى المزمنة لأن الكلى الضعيفة لا تنشط فيتامين د، ونقص المغنيسيوم الذي يعطل إفراز PTH، وهو سبب يغفل عنه كثيرون ويرتبط أحيانا بالاستعمال الطويل لأدوية حموضة المعدة من نوع أوميبرازول وأخواته.",
+            "ومن الأسباب المهمة أيضا قصور الغدد الجار درقية (Hypoparathyroidism)، وأشيع أسبابه عندنا تضرر هذه الغدد الصغيرة أثناء عملية استئصال الغدة الدرقية. لهذا يراقب الأطباء الكالسيوم في الأيام الأولى بعد العملية. وكثير من الحالات مؤقتة وتتحسن خلال أسابيع، لكن بعضها يحتاج إلى علاج طويل.",
+            "الأعراض الأولى عادة تنميل حول الفم وفي أطراف الأصابع، ثم تشنجات عضلية في اليدين والقدمين، وقد تنقبض اليد بشكل لا إرادي. والنقص الشديد قد يسبب تشنجات عامة أو اضطرابا في نظم القلب. أما النقص الخفيف المزمن فقد لا يسبب أعراضا واضحة، ويكتشف صدفة في التحاليل."
+          ]
+        },
+        {
+          "h2": "ارتفاع الكالسيوم وفرط نشاط الغدة الجار درقية الأولي",
+          "paras": [
+            "ارتفاع الكالسيوم (Hypercalcemia) أقل شيوعا من نقصه لكنه لا يجوز تجاهله. أشيع سببين له هما فرط نشاط الغدة الجار درقية الأولي (Primary hyperparathyroidism)، والسرطان، ويمثلان معا الأغلبية الكبيرة من الحالات. ومن الأسباب الأخرى الإفراط في فيتامين د، والمدرات من نوع الثيازيد، ودواء الليثيوم، والجفاف، والرقود الطويل.",
+            "في فرط النشاط الأولي تكبر غالبا غدة واحدة من الغدد الأربع بورم حميد، فتفرز PTH أكثر من اللازم بغض النظر عن مستوى الكالسيوم. في أكبر دراسة خليجية من نوعها، نشرت عام 2022 وشملت 205 مرضى في الرياض والأحساء وجدة، كانت النساء أكثر إصابة بثلاثة أضعاف، ومتوسط العمر نحو 60 سنة، وكانت هشاشة العظام أشيع مظهر عظمي عند 32.7 بالمئة، وحصوات الكلى أشيع مظهر كلوي عند 15.6 بالمئة. ولاحظ الباحثون أن الحالات المكتشفة في ازدياد مع الوقت.",
+            "الأعراض قد تكون خفيفة ومبهمة لسنوات: تعب، وعطش وكثرة تبول، وإمساك، وآلام في العظام، وتقلب في المزاج وضعف في التركيز، وحصوات كلى متكررة. ولهذا يكتشف كثير من الحالات صدفة في تحليل روتيني. إذا تكرر ارتفاع الكالسيوم مع PTH مرتفع أو طبيعي، فهذه إشارة للمراجعة عند طبيب الغدد، الذي قد يطلب تحليل الكالسيوم في بول 24 ساعة وقياس كثافة العظام وتصويرا للرقبة."
+          ],
+          "visual": {
+            "type": "stats",
+            "title": "فرط نشاط الجار درقية الأولي في السعودية",
+            "items": [
+              {"value": "3 : 1", "label": "نسبة النساء إلى الرجال", "tone": "info"},
+              {"value": "32.7%", "label": "لديهم هشاشة عظام", "tone": "warn"},
+              {"value": "15.6%", "label": "لديهم حصوات كلى", "tone": "warn"}
+            ],
+            "source": "Al-Saleh وآخرون، BMC Endocrine Disorders، 2022",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/35676656/"
+          }
+        },
+        {
+          "h2": "جدول قراءة الكالسيوم مع PTH وفيتامين د",
+          "paras": [
+            "الطريقة التي يفكر بها طبيب الغدد بسيطة: ينظر إلى الكالسيوم المصحح، ثم يسأل هل PTH يتصرف كما ينبغي. فإذا كان الكالسيوم مرتفعا، يجب أن يكون PTH منخفضا. وإذا بقي مرتفعا أو حتى في منتصف المعدل الطبيعي، فالغدد هي المشكلة غالبا. وإذا كان الكالسيوم منخفضا، يجب أن يكون PTH مرتفعا، فإن كان منخفضا فالغدد لا تستجيب.",
+            "الجدول التالي يلخص أشيع الأنماط وما توحي به عادة. هو دليل للفهم وليس للتشخيص الذاتي، فالطبيب يضيف وظائف الكلى والفوسفور والمغنيسيوم وكالسيوم البول قبل أن يحسم السبب. وهناك نمط يستحق الذكر: PTH مرتفع مع كالسيوم طبيعي وفيتامين د طبيعي، ويسمى فرط النشاط الأولي سوي الكالسيوم (Normocalcemic). وتؤكد مراجعة منشورة عام 2022 أن تشخيصه لا يصح إلا بعد استبعاد نقص فيتامين د وضعف الكلى والأدوية التي ترفع PTH."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "أنماط الكالسيوم وPTH وفيتامين د وما توحي به عادة",
+            "head": ["الكالسيوم", "PTH", "فيتامين د", "ما يوحي به غالبا"],
+            "rows": [
+              ["مرتفع", "مرتفع أو طبيعي", "أي مستوى", "فرط نشاط الجار درقية الأولي"],
+              ["مرتفع", "منخفض", "مرتفع جدا", "إفراط في فيتامين د"],
+              ["مرتفع", "منخفض", "طبيعي أو منخفض", "سبب خارج الغدد يحتاج بحثا"],
+              ["طبيعي أو منخفض قليلا", "مرتفع", "منخفض", "نقص فيتامين د مع فرط نشاط ثانوي"],
+              ["منخفض", "مرتفع", "أي مستوى مع ضعف الكلى", "فرط نشاط ثانوي بسبب مرض الكلى"],
+              ["منخفض", "منخفض أو طبيعي", "أي مستوى", "قصور الجار درقية أو نقص المغنيسيوم"],
+              ["طبيعي", "مرتفع", "طبيعي", "احتمال الشكل سوي الكالسيوم بعد استبعاد غيره"]
+            ]
+          }
+        },
+        {
+          "h2": "هل أحتاج إلى حبوب الكالسيوم؟ لماذا ليست الحل دائما",
+          "paras": [
+            "من أكثر ما يحدث في عياداتنا وصيدلياتنا أن يرى الشخص كالسيوما منخفضا قليلا في التقرير فيبدأ فورا بأقراص الكالسيوم. لكن كما رأيت، كثير من هذه الأرقام منخفض كذبا بسبب الألبومين، وكثير منها سببه نقص فيتامين د، وهنا لا يفيد الكالسيوم وحده لأن الأمعاء لا تمتصه جيدا دون فيتامين د.",
+            "وهناك حالات تضر فيها أقراص الكالسيوم: ارتفاع الكالسيوم أصلا، وفرط نشاط الجار درقية الأولي، وحصوات الكلى المتكررة من بعض الأنواع. كما أن تحليلا تجميعيا نشر عام 2010 في المجلة الطبية البريطانية BMJ، شمل تجارب عشوائية على آلاف الأشخاص فوق الأربعين، وجد أن أقراص الكالسيوم دون فيتامين د ارتبطت بزيادة نسبية في الجلطات القلبية بنحو 31 بالمئة. ما زال هذا الموضوع محل نقاش علمي، لكنه سبب كاف لتفضيل الكالسيوم من الطعام متى أمكن.",
+            "الحليب واللبن واللبنة والجبن والسردين بعظامه والسمسم والطحينة واللوز والخضار الورقية مصادر جيدة للكالسيوم في مطبخنا. أما فيتامين د فيكثر عندنا استعمال الحقن والأمبولات عالية الجرعة، وأحيانا تكرر دون تحليل، وهذا قد يرفع الكالسيوم إلى مستوى خطر. لذلك لا تبدأ أي مكمل ولا تكرره دون تحليل ومتابعة من طبيبك."
+          ]
+        },
+        {
+          "h2": "متى تكون نتيجة الكالسيوم حالة طارئة؟",
+          "paras": [
+            "معظم نتائج الكالسيوم الخارجة عن المعدل قليلا تحتاج إلى إعادة التحليل مع الألبومين ومراجعة الطبيب خلال أيام أو أسابيع. لكن الكالسيوم المرتفع جدا، فوق 14 mg/dL تقريبا أي نحو 3.5 mmol/L، أو المنخفض جدا مع أعراض، يمكن أن يؤثر في القلب والدماغ ويحتاج إلى علاج في المستشفى.",
+            "وانتبه خاصة إذا كنت قد أجريت عملية في الغدة الدرقية قبل أيام وبدأ التنميل حول فمك أو في أصابعك، أو إذا كان لديك مرض سرطاني معروف وظهر عطش شديد وتشوش وإمساك. في الحالتين لا تنتظر موعد العيادة."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "bad",
+            "title": "اذهب إلى الطوارئ فورا إذا ظهر",
+            "items": [
+              "تشنج في اليدين أو القدمين لا يزول، أو تشنجات عامة",
+              "تنميل حول الفم والأصابع بعد عملية في الغدة الدرقية",
+              "خفقان قوي أو نبض غير منتظم أو إغماء",
+              "تشوش أو نعاس شديد مع عطش وقيء وإمساك",
+              "كالسيوم 14 mg/dL أو أكثر حتى دون أعراض واضحة"
+            ]
+          }
+        }
+      ],
+      "tie": "بتطبيق صحتك تستطيع حفظ نتائج الكالسيوم والألبومين وPTH وفيتامين د في مكان واحد مع التاريخ، فترى النمط كاملا وتعرف هل تحسن PTH بعد تعويض فيتامين د، وتعرضه على طبيبك بسهولة.",
+      "faqs": [
+        {"q": "ما المعدل الطبيعي لتحليل الكالسيوم في الدم؟", "a": "الكالسيوم الكلي الطبيعي عند البالغين نحو 8.8 إلى 10.3 mg/dL، أي 2.20 إلى 2.58 mmol/L، بحسب MedlinePlus، وبعض المختبرات تكتب 8.5 إلى 10.5. قارن رقمك دائما بالمعدل المطبوع في تقرير مختبرك."},
+        {"q": "ما الفرق بين الكالسيوم الكلي والكالسيوم المتأين؟", "a": "الكالسيوم الكلي يشمل الجزء المحمول على الألبومين والجزء الحر معا، أما المتأين فهو الجزء الحر النشط فقط. عند انخفاض الألبومين أو ضعف الكلى يكون الكالسيوم المتأين أدق في معرفة الحالة الحقيقية."},
+        {"q": "ما المعدل الطبيعي لهرمون الغدة الجار درقية PTH؟", "a": "المعدل الطبيعي نحو 10 إلى 65 pg/mL بحسب MedlinePlus، ويختلف قليلا بين المختبرات. لكن رقم PTH لا يقرأ وحده، فالطبيعي منه قد يكون غير مناسب إذا كان الكالسيوم مرتفعا."},
+        {"q": "لماذا يرتفع PTH مع نقص فيتامين د؟", "a": "عند نقص فيتامين د تمتص الأمعاء كالسيوما أقل، فترفع الغدد الجار درقية هرمونها لتحافظ على كالسيوم الدم. هذا يسمى فرط النشاط الثانوي، وكثيرا ما يعود PTH إلى الطبيعي بعد تعويض فيتامين د."},
+        {"q": "هل يجب أن أتناول حبوب الكالسيوم إذا كان الكالسيوم منخفضا؟", "a": "ليس قبل معرفة السبب. قد يكون الانخفاض كاذبا بسبب الألبومين، أو سببه نقص فيتامين د أو المغنيسيوم، وفي بعض الحالات تضر أقراص الكالسيوم. اسأل طبيبك عن الكالسيوم المصحح وفيتامين د قبل أي مكمل."},
+        {"q": "ما أعراض ارتفاع الكالسيوم في الدم؟", "a": "قد تكون الأعراض خفيفة لسنوات: تعب وعطش وكثرة تبول وإمساك وآلام عظام وحصوات كلى وضعف في التركيز. الارتفاع الشديد قد يسبب تشوشا وقيئا واضطرابا في نبض القلب، ويحتاج إلى الطوارئ."},
+        {"q": "هل أحتاج إلى الصيام قبل تحليل الكالسيوم وPTH؟", "a": "لا يشترط الصيام عادة، لكن بعض المختبرات تفضل عينة صباحية بعد صيام خفيف، خاصة لـ PTH. اسأل مختبرك، وحاول إعادة التحليل في المختبر نفسه لتكون المقارنة دقيقة."}
+      ]
+    },
+    "en": {
+      "title": "Calcium Blood Test: Normal Range and PTH Pattern Table",
+      "desc": "Normal calcium levels, corrected versus ionised calcium, a table linking calcium with parathyroid hormone (PTH) and vitamin D, and which results need urgent care.",
+      "keywords": "calcium blood test, normal calcium level, low calcium in blood, high calcium, PTH blood test, parathyroid hormone test, corrected calcium, ionized calcium, hyperparathyroidism, vitamin D and PTH",
+      "h1": "Calcium and parathyroid hormone (PTH) blood tests: how to read the two numbers together with vitamin D",
+      "takeaways": [
+        "Normal total calcium in the blood is about 8.8 to 10.3 mg/dL, or 2.20 to 2.58 mmol/L, with small differences between labs.",
+        "Total calcium is affected by albumin, so it can look low when it is really normal, which is why corrected calcium is calculated or ionised calcium measured when in doubt.",
+        "Calcium on its own is not enough: reading it with PTH and vitamin D is what reveals the cause.",
+        "Vitamin D deficiency is very common in the Gulf despite the sunshine, and it is the commonest reason for a high PTH with normal or slightly low calcium.",
+        "Calcium tablets are not an automatic fix and can do harm when calcium is already high or with kidney stones, so find the cause first."
+      ],
+      "sections": [
+        {
+          "h2": "What is the normal range for a calcium blood test?",
+          "paras": [
+            "A serum calcium test measures how much calcium is in your blood, not in your bones. The direct answer: normal total calcium in adults is about 8.8 to 10.3 mg/dL according to MedlinePlus, which is 2.20 to 2.58 mmol/L, and many labs in the region print 8.5 to 10.5 mg/dL. If your report uses mmol/L, multiply by roughly 4 to get mg/dL.",
+            "More than 99 percent of the body's calcium is stored in bones and teeth. The small amount circulating in the blood is what makes muscles contract, carries nerve signals, keeps the heartbeat steady and helps blood clot. The body keeps it within a very tight range and will take calcium out of bone to do so. That means a normal blood calcium does not tell you your bones are strong. It can be perfectly normal in someone with osteoporosis.",
+            "Doctors order calcium as part of routine blood tests, or when someone has kidney stones, osteoporosis, tingling and muscle cramps, or has had thyroid surgery. A calcium result outside the range usually needs follow-up tests, mainly albumin, parathyroid hormone, vitamin D and kidney function."
+          ],
+          "visual": {
+            "type": "range-scale",
+            "title": "Where your total calcium result sits",
+            "label": "Calcium",
+            "unit": "mg/dL",
+            "min": 7,
+            "max": 14,
+            "zones": [
+              {"to": 8.8, "tone": "warn", "label": "Low"},
+              {"to": 10.3, "tone": "good", "label": "Normal"},
+              {"to": 12, "tone": "warn", "label": "High"},
+              {"to": 14, "tone": "bad", "label": "Very high"}
+            ],
+            "marker": {"value": 8.4, "label": "Example: needs albumin correction"},
+            "source": "MedlinePlus: Calcium blood test",
+            "source_url": "https://medlineplus.gov/ency/article/003477.htm"
+          }
+        },
+        {
+          "h2": "Corrected calcium and ionised calcium: why albumin matters",
+          "paras": [
+            "About half of the calcium in your blood is carried on a protein called albumin, and the other half is free and active, called ionised calcium. The usual test measures both together and is called total calcium. If your albumin is low because of poor nutrition, liver or kidney disease or a serious illness, total calcium on the report will be low, while the active part that matters to your body may be completely normal.",
+            "That is why many labs calculate corrected calcium using a simple formula: add 0.8 mg/dL to the measured calcium for every 1 g/dL that albumin falls below 4. For example, calcium of 8.2 mg/dL with albumin of 3.0 g/dL becomes 9.0 mg/dL after correction, which is normal. This formula prevents a lot of worry and unnecessary treatment.",
+            "But the formula is not perfect. In an Australian study published in Clinical Chemistry in 2018, which compared more than 13,000 measurements in 5,553 hospital patients, corrected calcium agreed with ionised calcium on how to classify the patient in only 56.9 percent of cases, and did worse with kidney failure and albumin below 3.0 g/dL. So if your situation is complicated, your albumin is very low or your kidneys are weak, the more accurate choice is to measure ionised calcium directly. Its normal range in adults is about 1.20 to 1.40 mmol/L according to MedlinePlus."
+          ],
+          "visual": {
+            "type": "steps",
+            "title": "How to work out corrected calcium yourself",
+            "items": [
+              "Note your total calcium in mg/dL from the report",
+              "Note your albumin in g/dL from the same report",
+              "Subtract albumin from 4 and multiply the result by 0.8",
+              "Add that to the measured calcium to get corrected calcium",
+              "If albumin is below 3 or your kidneys are weak, ask for ionised calcium"
+            ]
+          }
+        },
+        {
+          "h2": "How do vitamin D and PTH control calcium?",
+          "paras": [
+            "Behind the thyroid in your neck sit four tiny glands, each about the size of a lentil, called the parathyroid glands. They monitor blood calcium moment by moment. When it falls, they release parathyroid hormone, shown on your report as PTH. This hormone raises calcium in three ways: it draws calcium out of bone, reduces calcium lost in urine, and activates vitamin D in the kidneys.",
+            "Vitamin D is the key that lets your gut absorb calcium from food. If vitamin D is low, absorption drops, calcium tends to fall, and the parathyroid glands push out more hormone to compensate, at the expense of your bones. This is the chain to remember: vitamin D, then absorption, then calcium, then PTH.",
+            "Normal PTH is about 10 to 65 pg/mL according to MedlinePlus, and some labs use pmol/L instead. The point many people miss is that a normal PTH can be abnormal if calcium is high, because the glands should switch off when calcium rises. That is why PTH is always read alongside calcium from the same sample, never on its own."
+          ],
+          "visual": {
+            "type": "range-scale",
+            "title": "Where your PTH result sits",
+            "label": "PTH",
+            "unit": "pg/mL",
+            "min": 0,
+            "max": 150,
+            "zones": [
+              {"to": 10, "tone": "warn", "label": "Low"},
+              {"to": 65, "tone": "good", "label": "Normal"},
+              {"to": 150, "tone": "bad", "label": "High"}
+            ],
+            "marker": {"value": 92, "label": "Example: read with calcium and vitamin D"},
+            "source": "MedlinePlus: Parathyroid hormone (PTH) blood test",
+            "source_url": "https://medlineplus.gov/ency/article/003690.htm"
+          }
+        },
+        {
+          "h2": "Vitamin D deficiency in the Gulf despite the sun: the first link in the chain",
+          "paras": [
+            "It seems strange that one of the sunniest regions in the world has some of the highest rates of vitamin D deficiency, but the numbers are clear. A systematic review of Saudi studies from 2011 to 2016, published in 2018 by Professor Nasser Al-Daghri of King Saud University, found that 81 percent of people studied had vitamin D below 50 nmol/L, across adults, children, newborns and pregnant women. That is in line with neighbouring Gulf countries.",
+            "The reasons are well known. Intense heat means people avoid the sun during the hours when skin makes the vitamin. Covering clothing, most of the day spent in air-conditioned rooms and cars, darker skin that needs longer in the sun, and obesity, which locks vitamin D away in fat, all add up. The result is that many people have a slightly high PTH with normal calcium, known as secondary hyperparathyroidism.",
+            "This pattern is usually not a disease of the glands themselves but a normal response to low vitamin D. Treatment is to replace vitamin D according to your doctor's plan, then repeat vitamin D and PTH after a few months, and PTH often returns to normal. So before anyone tells you that you have a parathyroid problem, make sure a vitamin D test has been done and any deficiency treated."
+          ],
+          "visual": {
+            "type": "stats",
+            "title": "Vitamin D deficiency in Saudi Arabia",
+            "items": [
+              {"value": "81%", "label": "deficient across the groups studied", "tone": "bad"},
+              {"value": "50 nmol/L", "label": "cut-off used to define deficiency", "tone": "info"}
+            ],
+            "source": "Al-Daghri, Journal of Steroid Biochemistry and Molecular Biology, 2018",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/28027916/"
+          }
+        },
+        {
+          "h2": "Low calcium in the blood: causes and symptoms",
+          "paras": [
+            "Low calcium, or hypocalcaemia, means corrected or ionised calcium below the range. The first thing to rule out is a falsely low number caused by low albumin, as explained above. After that come the real causes: severe vitamin D deficiency, chronic kidney disease, because weak kidneys cannot activate vitamin D, and low magnesium, which stops the glands releasing PTH. Low magnesium is often missed, and it is sometimes linked to long-term use of stomach acid medicines such as omeprazole and its relatives.",
+            "Another important cause is an underactive parathyroid, called hypoparathyroidism. In the region its commonest cause is damage to these tiny glands during surgery to remove the thyroid. That is why doctors check calcium in the first days after the operation. Many cases are temporary and improve within weeks, but some need long-term treatment.",
+            "The first symptoms are usually tingling around the mouth and in the fingertips, then muscle cramps in the hands and feet, and the hand may clench on its own. Severe low calcium can cause seizures or heart rhythm problems. Mild long-standing low calcium may cause no obvious symptoms and is often found by chance on a blood test."
+          ]
+        },
+        {
+          "h2": "High calcium and primary hyperparathyroidism",
+          "paras": [
+            "High calcium, or hypercalcaemia, is less common than low calcium but should never be ignored. Its two commonest causes are primary hyperparathyroidism and cancer, which together account for the large majority of cases. Other causes include too much vitamin D, thiazide water pills, lithium, dehydration and long periods of bed rest.",
+            "In primary hyperparathyroidism, one of the four glands usually enlarges with a benign growth and releases too much PTH regardless of the calcium level. In the largest Gulf study of its kind, published in 2022 and covering 205 patients in Riyadh, Al Ahsa and Jeddah, women were affected three times as often as men, the average age was about 60, osteoporosis was the commonest bone finding at 32.7 percent, and kidney stones the commonest kidney finding at 15.6 percent. The researchers also noted that diagnosed cases are rising over time.",
+            "Symptoms can be mild and vague for years: tiredness, thirst and passing a lot of urine, constipation, bone aches, low mood and poor concentration, and repeated kidney stones. That is why many cases are found by chance on a routine test. If high calcium keeps coming back with a high or normal PTH, that is a reason to see an endocrinologist, who may ask for a 24-hour urine calcium, a bone density scan and imaging of the neck."
+          ],
+          "visual": {
+            "type": "stats",
+            "title": "Primary hyperparathyroidism in Saudi Arabia",
+            "items": [
+              {"value": "3 : 1", "label": "women to men", "tone": "info"},
+              {"value": "32.7%", "label": "had osteoporosis", "tone": "warn"},
+              {"value": "15.6%", "label": "had kidney stones", "tone": "warn"}
+            ],
+            "source": "Al-Saleh et al, BMC Endocrine Disorders, 2022",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/35676656/"
+          }
+        },
+        {
+          "h2": "Calcium, PTH and vitamin D pattern table",
+          "paras": [
+            "The way an endocrinologist thinks about this is simple. Look at corrected calcium, then ask whether PTH is behaving as it should. If calcium is high, PTH should be low. If it stays high, or even sits in the middle of the normal range, the glands are usually the problem. If calcium is low, PTH should be high, and if it is low instead, the glands are not responding.",
+            "The table below sums up the commonest patterns and what they usually suggest. It is a guide to understanding, not to self-diagnosis, because a doctor will add kidney function, phosphate, magnesium and urine calcium before settling on a cause. One pattern deserves a mention: high PTH with normal calcium and normal vitamin D, called normocalcaemic primary hyperparathyroidism. A 2022 review stresses that it can only be diagnosed after vitamin D deficiency, kidney disease and medicines that raise PTH have been ruled out."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Calcium, PTH and vitamin D patterns and what they usually suggest",
+            "head": ["Calcium", "PTH", "Vitamin D", "Usually suggests"],
+            "rows": [
+              ["High", "High or normal", "Any level", "Primary hyperparathyroidism"],
+              ["High", "Low", "Very high", "Too much vitamin D"],
+              ["High", "Low", "Normal or low", "A cause outside the glands, needs investigating"],
+              ["Normal or slightly low", "High", "Low", "Vitamin D deficiency with secondary hyperparathyroidism"],
+              ["Low", "High", "Any, with weak kidneys", "Secondary hyperparathyroidism from kidney disease"],
+              ["Low", "Low or normal", "Any level", "Hypoparathyroidism or low magnesium"],
+              ["Normal", "High", "Normal", "Possible normocalcaemic form, once others are excluded"]
+            ]
+          }
+        },
+        {
+          "h2": "Do I need calcium tablets? Why they are not always the answer",
+          "paras": [
+            "One of the commonest things that happens in clinics and pharmacies across the region is that someone sees a slightly low calcium on their report and starts calcium tablets straight away. But as you have seen, many of these numbers are falsely low because of albumin, and many are caused by low vitamin D, in which case calcium alone does little because the gut cannot absorb it well without vitamin D.",
+            "There are situations where calcium tablets do harm: when calcium is already high, in primary hyperparathyroidism, and with some types of repeated kidney stones. A meta-analysis published in the BMJ in 2010, pooling randomised trials in thousands of people over 40, also found that calcium supplements without vitamin D were linked to a relative increase in heart attacks of about 31 percent. The question is still debated, but it is reason enough to prefer calcium from food whenever possible.",
+            "Milk, yoghurt, labneh, cheese, sardines with their bones, sesame, tahini, almonds and leafy greens are all good sources of calcium in the regional kitchen. With vitamin D, high-dose injections and ampoules are widely used here, sometimes repeated without a blood test, and that can push calcium up to a dangerous level. So do not start or repeat any supplement without testing and follow-up from your doctor."
+          ]
+        },
+        {
+          "h2": "When is a calcium result an emergency?",
+          "paras": [
+            "Most calcium results slightly outside the range need a repeat test with albumin and a doctor's review within days or weeks. But very high calcium, above roughly 14 mg/dL or about 3.5 mmol/L, or very low calcium with symptoms, can affect the heart and brain and needs hospital treatment.",
+            "Be especially alert if you had thyroid surgery a few days ago and tingling starts around your mouth or in your fingers, or if you have a known cancer and develop severe thirst, confusion and constipation. In either case, do not wait for a clinic appointment."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "bad",
+            "title": "Go to the emergency department now if you have",
+            "items": [
+              "Cramping of the hands or feet that does not ease, or seizures",
+              "Tingling around the mouth and fingers after thyroid surgery",
+              "Strong palpitations, an irregular pulse or fainting",
+              "Confusion or severe drowsiness with thirst, vomiting and constipation",
+              "Calcium of 14 mg/dL or more, even without obvious symptoms"
+            ]
+          }
+        }
+      ],
+      "tie": "With Sihtak you can keep your calcium, albumin, PTH and vitamin D results in one place with their dates, see the whole pattern, check whether PTH improved after vitamin D treatment, and show it to your doctor easily.",
+      "faqs": [
+        {"q": "What is the normal range for a calcium blood test?", "a": "Normal total calcium in adults is about 8.8 to 10.3 mg/dL, or 2.20 to 2.58 mmol/L, according to MedlinePlus, and some labs print 8.5 to 10.5. Always compare your number with the range on your own lab report."},
+        {"q": "What is the difference between total and ionised calcium?", "a": "Total calcium includes both the calcium carried on albumin and the free calcium, while ionised calcium is only the free, active part. When albumin is low or the kidneys are weak, ionised calcium gives a more accurate picture."},
+        {"q": "What is a normal PTH level?", "a": "Normal PTH is about 10 to 65 pg/mL according to MedlinePlus, with small differences between labs. But PTH is never read alone, because a normal PTH can be inappropriate if calcium is high."},
+        {"q": "Why does PTH go up when vitamin D is low?", "a": "When vitamin D is low, the gut absorbs less calcium, so the parathyroid glands raise their hormone to keep blood calcium steady. This is called secondary hyperparathyroidism, and PTH often returns to normal once vitamin D is replaced."},
+        {"q": "Should I take calcium tablets if my calcium is low?", "a": "Not before the cause is known. The low result may be false because of albumin, or caused by low vitamin D or magnesium, and in some cases calcium tablets do harm. Ask your doctor about corrected calcium and vitamin D before any supplement."},
+        {"q": "What are the symptoms of high calcium?", "a": "Symptoms can be mild for years: tiredness, thirst, passing a lot of urine, constipation, bone aches, kidney stones and poor concentration. Very high calcium can cause confusion, vomiting and heart rhythm problems, and needs emergency care."},
+        {"q": "Do I need to fast before a calcium and PTH test?", "a": "Fasting is not usually required, although some labs prefer a morning sample after a light fast, particularly for PTH. Ask your lab, and try to repeat the test at the same lab so results can be compared fairly."}
+      ]
+    }
+  }
+}

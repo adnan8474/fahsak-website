@@ -11,7 +11,7 @@
   <script src="/analytics.js" defer></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Urea and BUN converter: mg/dL to mmol/L | Sihtak</title>
+  <title>Urea to BUN calculator: mg/dL and mmol/L converter | Sihtak</title>
   <meta name="description" content="Urea in mg/dL times 0.1665 gives mmol/L; BUN in mg/dL times 0.357. Calculator, two tables, and why urea and BUN must not be mixed up.">
   <meta name="keywords" content="urea converter, BUN to mmol/L, urea mg/dL to mmol/L, urea vs BUN">
   <meta name="author" content="Adnan Alrefai">
@@ -20,7 +20,7 @@
   <link rel="alternate" hreflang="ar" href="https://www.sihtak.com/tools/urea-bun-converter/">
   <link rel="alternate" hreflang="en" href="https://www.sihtak.com/en/tools/urea-bun-converter/">
   <link rel="alternate" hreflang="x-default" href="https://www.sihtak.com/tools/urea-bun-converter/">
-  <meta property="og:title" content="Urea and BUN converter: mg/dL to mmol/L | Sihtak">
+  <meta property="og:title" content="Urea to BUN calculator: mg/dL and mmol/L converter | Sihtak">
   <meta property="og:description" content="Urea in mg/dL times 0.1665 gives mmol/L; BUN in mg/dL times 0.357. Calculator, two tables, and why urea and BUN must not be mixed up.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.sihtak.com/en/tools/urea-bun-converter/">
@@ -35,10 +35,10 @@
   <meta name="theme-color" content="#ffffff" id="meta-theme-color">
   <link rel="icon" type="image/png" href="/icon.png">
   <link rel="apple-touch-icon" href="/icon.png">
-  <link rel="stylesheet" href="/style.css?v=2026112401">
-  <link rel="stylesheet" href="/articles/article.css?v=2026112401">
-  <link rel="stylesheet" href="/tools/tools.css?v=2026112401">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.sihtak.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.sihtak.com/en/tools/"}, {"@type": "ListItem", "position": 3, "name": "Urea and BUN converter: mg/dL to mmol/L", "item": "https://www.sihtak.com/en/tools/urea-bun-converter/"}]}</script>
+  <link rel="stylesheet" href="/style.css?v=2026121001">
+  <link rel="stylesheet" href="/articles/article.css?v=2026121001">
+  <link rel="stylesheet" href="/tools/tools.css?v=2026121001">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.sihtak.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.sihtak.com/en/tools/"}, {"@type": "ListItem", "position": 3, "name": "Urea to BUN calculator: mg/dL and mmol/L converter", "item": "https://www.sihtak.com/en/tools/urea-bun-converter/"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between urea and BUN?", "acceptedAnswer": {"@type": "Answer", "text": "Urea is the whole molecule; BUN counts only the nitrogen in it. Urea in mg/dL is about 2.14 times BUN, but both describe the same thing."}}, {"@type": "Question", "name": "What is 40 mg/dL of urea in mmol/L?", "acceptedAnswer": {"@type": "Answer", "text": "About 6.7 mmol/L."}}, {"@type": "Question", "name": "How do I convert BUN to urea?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply BUN in mg/dL by 2.14 to get urea in mg/dL."}}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Convert urea and blood urea nitrogen (BUN)", "url": "https://www.sihtak.com/en/tools/urea-bun-converter/", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "en", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Sihtak", "url": "https://www.sihtak.com/"}}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -76,7 +76,7 @@
       <div data-lu-preset="urea">
       <div class="tool-card">
         <div class="tool-fields">
-          <div class="tool-field"><label for="lu-analyte">Analyte</label><select class="tool-select" id="lu-analyte"><option value="glucose">Glucose</option><option value="cholesterol">Cholesterol (total/LDL/HDL)</option><option value="triglycerides">Triglycerides</option><option value="creatinine">Creatinine</option><option value="urea">Urea</option><option value="bun">Blood urea nitrogen (BUN)</option></select></div>
+          <div class="tool-field"><label for="lu-analyte">Analyte</label><select class="tool-select" id="lu-analyte"><option value="glucose">Glucose</option><option value="cholesterol">Cholesterol (total/LDL/HDL)</option><option value="triglycerides">Triglycerides</option><option value="creatinine">Creatinine</option><option value="urea">Urea</option><option value="bun">Blood urea nitrogen (BUN)</option><option value="vitd">Vitamin D (25-OH)</option><option value="uric">Uric acid</option><option value="hgb">Haemoglobin (HGB)</option><option value="calcium">Calcium</option><option value="bili">Bilirubin</option></select></div>
           <div class="tool-field"><label for="lu-value">Value</label><input class="tool-input" id="lu-value" type="number" inputmode="decimal" step="any" min="0" placeholder="e.g. 100"></div>
         </div>
         <div class="tool-field" style="margin-top:14px"><label>Direction</label>
@@ -154,25 +154,25 @@
         <a class="art-card reveal" href="/en/tools/lab-unit-converter/">
           <div class="art-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
           <span class="art-chip">Health Tool</span>
-          <h3>Lab unit converter: mg/dL, mmol/L and µmol/L</h3>
+          <h3>mg/dL to mmol/L converter for lab results (umol/L too)</h3>
           <p>Convert lab results between mg/dL and mmol/L instantly: glucose, cholesterol, triglycerides, creatinine (µmol/L), urea and BUN. Free, no sign-up.</p>
         </a>
         <a class="art-card reveal" href="/en/tools/glucose-mmol-to-mg/">
           <div class="art-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
           <span class="art-chip">Unit converter</span>
-          <h3>Blood sugar converter: mmol/L to mg/dL, with chart</h3>
+          <h3>Blood sugar mmol/L to mg/dL converter, with chart</h3>
           <p>Convert blood sugar from mmol/L to mg/dL and back: multiply or divide by 18. Instant calculator, a table of common values, and the standard fasting glucose cut-offs.</p>
         </a>
         <a class="art-card reveal" href="/en/tools/creatinine-umol-to-mg/">
           <div class="art-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
           <span class="art-chip">Unit converter</span>
-          <h3>Creatinine converter: µmol/L to mg/dL, with chart</h3>
+          <h3>Creatinine umol/L to mg/dL converter (µmol/L), with chart</h3>
           <p>Convert creatinine from µmol/L to mg/dL by dividing by 88.4, and from mmol/L by multiplying by 1000 first. Instant calculator and a table of common values.</p>
         </a>
         <a class="art-card reveal" href="/en/tools/cholesterol-mmol-to-mg/">
           <div class="art-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
           <span class="art-chip">Unit converter</span>
-          <h3>Cholesterol converter: mmol/L to mg/dL, with chart</h3>
+          <h3>Cholesterol mmol/L to mg/dL converter (LDL, HDL), chart</h3>
           <p>Convert total, LDL and HDL cholesterol from mmol/L to mg/dL: multiply by 38.67, or divide for the reverse. Calculator, a table of common values and the cut-offs.</p>
         </a>
         <a class="art-card reveal" href="/en/tools/triglycerides-mmol-to-mg/">
@@ -181,6 +181,36 @@
           <h3>Triglycerides converter: mmol/L to mg/dL, with chart</h3>
           <p>Convert triglycerides from mmol/L to mg/dL by multiplying by 88.57, and back. Instant calculator, a table of common values and the standard cut-offs.</p>
         </a>
+        <a class="art-card reveal" href="/en/tools/vitamin-d-nmol-to-ng/">
+          <div class="art-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
+          <span class="art-chip">Unit converter</span>
+          <h3>Vitamin D nmol/L to ng/mL converter, with chart</h3>
+          <p>Convert a vitamin D (25-OH) result from nmol/L to ng/mL by dividing by 2.5, and back. Instant calculator, a table of common values and the deficiency cut-offs.</p>
+        </a>
+        <a class="art-card reveal" href="/en/tools/uric-acid-umol-to-mg/">
+          <div class="art-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
+          <span class="art-chip">Unit converter</span>
+          <h3>Uric acid umol/L to mg/dL converter (µmol/L), with chart</h3>
+          <p>Convert uric acid from µmol/L (umol/L) to mg/dL by dividing by 59.5, and back. Instant calculator, a table of common values and the gout treatment target.</p>
+        </a>
+        <a class="art-card reveal" href="/en/tools/hemoglobin-g-l-to-g-dl/">
+          <div class="art-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
+          <span class="art-chip">Unit converter</span>
+          <h3>Hemoglobin g/L to g/dL converter, with chart</h3>
+          <p>Convert haemoglobin from g/L to g/dL by dividing by 10, and back, plus mmol/L. Instant calculator, a table of values and the WHO anaemia cut-offs.</p>
+        </a>
+        <a class="art-card reveal" href="/en/tools/calcium-mmol-to-mg/">
+          <div class="art-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
+          <span class="art-chip">Unit converter</span>
+          <h3>Calcium mmol/L to mg/dL converter, with chart</h3>
+          <p>Convert total calcium from mmol/L to mg/dL by multiplying by 4 (divide by 0.25), and back. Instant calculator and a table of common values.</p>
+        </a>
+        <a class="art-card reveal" href="/en/tools/bilirubin-umol-to-mg/">
+          <div class="art-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
+          <span class="art-chip">Unit converter</span>
+          <h3>Bilirubin umol/L to mg/dL converter (µmol/L), with chart</h3>
+          <p>Convert bilirubin from µmol/L (umol/L) to mg/dL by dividing by 17.1, and back. Instant calculator and a table of common values for adults and newborns.</p>
+        </a>
       </div>
     </section>
   </main>
@@ -188,13 +218,13 @@
         <div class="footer-brand-section"><div class="footer-logo-row"><img src="/images/app-icon-112.webp" alt="" width="40" height="40"><span>Sihtak</span></div>
           <p class="footer-tag">Your smart health companion, free with no ads.</p>
           <a href="https://play.google.com/store/apps/details?id=com.sihhati.app" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Download</a></div>
-        <div class="footer-col"><h4>Explore</h4><ul class="footer-links"><li><a href="/#features">Features</a></li><li><a href="/en/articles/">Articles</a></li><li><a href="/en/tools/">Tools</a></li></ul></div>
+        <div class="footer-col"><h4>Explore</h4><ul class="footer-links"><li><a href="/#features">Features</a></li><li><a href="/en/articles/">Articles</a></li><li><a href="/en/tools/">Tools</a></li><li><a href="/en/lab-test-reader/">Lab test reader</a></li><li><a href="/en/pill-reminder/">Pill reminder</a></li><li><a href="/en/family-health/">Family health</a></li><li><a href="/en/download/">Download the app</a></li></ul></div>
         <div class="footer-col"><h4>Legal</h4><ul class="footer-links"><li><a href="/privacy/">Privacy Policy</a></li><li><a href="/terms/">Terms of Service</a></li><li><a href="/contact/">Contact Us</a></li></ul></div></div>
       <div class="footer-bottom"><p class="footer-copy">&copy; 2026 Sihtak. All rights reserved.</p>
         <p class="footer-owner" style="font-size:13px;color:var(--text-d);margin-top:6px;"><span>A product of</span> <a href="https://poctify.com" target="_blank" rel="noopener" style="color:var(--text-m);font-weight:600;text-decoration:none;">POCTIFY LTD</a></p>
         <p style="font-size:13px;color:var(--text-d);margin-top:4px;">Follow us on <a href="https://instagram.com/sihtak_app" style="color:var(--teal);font-weight:600;" target="_blank" rel="noopener">@sihtak_app</a></p></div>
     </div></footer>
-  <script src="/tools/js/labunit.js?v=2026112401"></script>
+  <script src="/tools/js/labunit.js?v=2026121001"></script>
   <script>
     function applyTheme(theme) {
       var html = document.documentElement;

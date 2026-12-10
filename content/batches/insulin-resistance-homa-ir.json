@@ -1,0 +1,581 @@
+{
+  "slug": "insulin-resistance-homa-ir",
+  "category": "lab-tests",
+  "chip_ar": "فهم التحاليل",
+  "chip_en": "Understanding Lab Tests",
+  "date_iso": "2026-11-29",
+  "sources": [
+    {
+      "label": "Matthews DR, Hosker JP, Rudenski AS et al: Homeostasis model assessment: insulin resistance and beta-cell function from fasting plasma glucose and insulin concentrations in man, Diabetologia, 1985",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3899825/"
+    },
+    {
+      "label": "Ghasemi A, Tohidi M, Derakhshan A et al: Cut-off points of homeostasis model assessment of insulin resistance, beta-cell function, and fasting serum insulin to identify future type 2 diabetes: Tehran Lipid and Glucose Study, Acta diabetologica, 2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25794879/"
+    },
+    {
+      "label": "Tohidi M, Arbab P, Ghasemi A et al: Assay-dependent variability of serum insulin concentrations: a comparison of eight assays, Scandinavian journal of clinical and laboratory investigation, 2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28150502/"
+    },
+    {
+      "label": "Bahijri SM, Alissa EM, Akbar DH et al: Estimation of insulin resistance in non-diabetic normotensive Saudi adults by QUICKI, HOMA-IR and modified QUICKI: a comparative study, Annals of Saudi medicine, 2010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20622341/"
+    },
+    {
+      "label": "Al-Jefout M, Alnawaiseh N, Al-Qtaitat A et al: Insulin resistance and obesity among infertile women with different polycystic ovary syndrome phenotypes, Scientific reports, 2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28706269/"
+    },
+    {
+      "label": "Zuraikat FM, Laferrère B, Cheng B et al: Chronic Insufficient Sleep in Women Impairs Insulin Sensitivity Independent of Adiposity Changes: Results of a Randomized Trial, Diabetes care, 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37955852/"
+    },
+    {
+      "label": "Zarezadeh M, Musazadeh V, Foroumandi E et al: The effect of cinnamon supplementation on glycemic control in patients with type 2 diabetes or with polycystic ovary syndrome: an umbrella meta-analysis on interventional meta-analyses, Diabetology & metabolic syndrome, 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37316893/"
+    }
+  ],
+  "content": {
+    "ar": {
+      "title": "تحليل مقاومة الإنسولين HOMA-IR: المعدل الطبيعي وطريقة الحساب",
+      "desc": "كيف تحسب HOMA-IR من الإنسولين والسكر الصائم بمثال محلول، ولماذا لا يوجد رقم طبيعي واحد متفق عليه، وما الذي يحسن مقاومة الإنسولين فعلا وما الذي يُباع بلا دليل.",
+      "keywords": "تحليل مقاومة الإنسولين, تحليل مقاومة الانسولين, مقاومة الأنسولين, تحليل الأنسولين الصائم, تحليل الانسولين الصايم, HOMA-IR, هوما, HOMA-IR الطبيعي, علاج مقاومة الانسولين, مقاومة الانسولين وتكيس المبايض",
+      "h1": "تحليل مقاومة الإنسولين (HOMA-IR): كيف تحسبه، وماذا يعني رقمك، وما الذي يساعد فعلا",
+      "takeaways": [
+        "HOMA-IR يُحسب بضرب الإنسولين الصائم بالسكر الصائم بالـ mg/dL ثم القسمة على 405.",
+        "لا يوجد حد طبيعي واحد متفق عليه عالميا، والحدود المنشورة تتراوح تقريبا بين 1.8 و3 حسب المجتمع والمختبر.",
+        "تحليل الإنسولين نفسه يختلف بين الأجهزة، فلا تقارن رقمين من مختبرين مختلفين.",
+        "محيط الخصر والبقع الداكنة في الرقبة وتكيس المبايض علامات أهم من رقم واحد.",
+        "خسارة الوزن والرياضة والنوم الكافي هي ما يحسن مقاومة الإنسولين، أما المكملات فأثرها صغير في أحسن الأحوال."
+      ],
+      "sections": [
+        {
+          "h2": "ما هو تحليل مقاومة الإنسولين HOMA-IR وكم معدله الطبيعي؟",
+          "paras": [
+            "تحليل مقاومة الإنسولين ليس تحليلا واحدا، بل رقم يُحسب من تحليلين يؤخذان في عينة صائمة واحدة: الإنسولين الصائم (Fasting Insulin) والسكر الصائم (Fasting Glucose). الناتج يسمى HOMA-IR، وهو اختصار نموذج التقييم الاستتبابي لمقاومة الإنسولين. كلما ارتفع الرقم دل ذلك على أن جسمك يحتاج إلى كمية أكبر من الإنسولين ليبقي السكر في حدوده الطبيعية.",
+            "الجواب الصادق عن سؤال كم المعدل الطبيعي هو أنه لا يوجد رقم واحد متفق عليه. كثير من المختبرات والمواقع تكتب أن أقل من 2.5 طبيعي، لكن الدراسات التي حددت الحدود في مجتمعات مختلفة وصلت إلى أرقام بين 1.8 و3 تقريبا. لهذا فإن النتيجة الأقرب إلى الحقيقة أن رقما أقل من 2 مطمئن غالبا، وأن رقما فوق 3 يشير غالبا إلى مقاومة إنسولين، وأن ما بينهما منطقة رمادية تُقرأ مع بقية الصورة.",
+            "هذه النقطة تغيب عن أغلب الصفحات العربية التي تقدم رقما واحدا كأنه حقيقة طبية ثابتة. والنتيجة أن نساء كثيرات يقرأن 2.6 على ورقة التحليل فيظنن أنهن مريضات، أو يقرأن 2.3 فيطمئنن مع أن خصرهن وتاريخهن العائلي يقولان شيئا آخر."
+          ],
+          "visual": {
+            "type": "range-scale",
+            "title": "قراءة تقريبية لرقم HOMA-IR (ليست معيارا عالميا)",
+            "label": "HOMA-IR",
+            "unit": "",
+            "min": 0,
+            "max": 6,
+            "zones": [
+              {
+                "to": 2,
+                "tone": "good",
+                "label": "مطمئن غالبا"
+              },
+              {
+                "to": 3,
+                "tone": "warn",
+                "label": "منطقة رمادية"
+              },
+              {
+                "to": 6,
+                "tone": "bad",
+                "label": "مرتفع"
+              }
+            ],
+            "marker": {
+              "value": 3.7,
+              "label": "مثال محسوب: 3.7"
+            },
+            "source": "Ghasemi وزملاؤه، Acta Diabetologica، 2015، وMatthews وزملاؤه، Diabetologia، 1985",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/25794879/"
+          }
+        },
+        {
+          "h2": "كيف أحسب HOMA-IR بنفسي؟ مثال محلول",
+          "paras": [
+            "المعادلة وضعها باحثون في أكسفورد عام 1985، وهي بسيطة: اضرب الإنسولين الصائم بوحدة µIU/mL في السكر الصائم بوحدة mg/dL، ثم اقسم الناتج على 405. وإذا كان سكرك مكتوبا بالـ mmol/L كما في مختبرات الخليج، فاضرب الرقمين ثم اقسم على 22.5. النتيجة واحدة في الطريقتين.",
+            "مثال: سيدة في الثلاثين، سكرها الصائم 99 mg/dL، وهو رقم طبيعي، وإنسولينها الصائم 15 µIU/mL. الحساب: 15 ضرب 99 يساوي 1,485، وبالقسمة على 405 يكون الناتج 3.7 تقريبا. أي أن سكرها طبيعي على الورق، لكن جسمها يفرز كمية كبيرة من الإنسولين ليبقيه كذلك. هذا بالضبط ما يكشفه HOMA-IR ولا يكشفه السكر وحده.",
+            "انتبه إلى وحدة الإنسولين. بعض المختبرات تكتبه بالـ pmol/L فيظهر رقم كبير مثل 90. في هذه الحالة اقسمه على 6 تقريبا لتحوله إلى µIU/mL قبل استخدام المعادلة، وإلا ستحصل على رقم مضخم يخيفك بلا سبب.",
+            "ولنأخذ مثالا معاكسا للمقارنة: رجل سكره الصائم 90 mg/dL وإنسولينه 8 µIU/mL. الحساب 8 ضرب 90 يساوي 720، وبالقسمة على 405 يكون الناتج 1.8 تقريبا، وهو رقم مطمئن. لاحظ أن الفرق بين الشخصين لم يكن في السكر، فكلاهما طبيعي، بل في كمية الإنسولين التي يحتاجها الجسم. ولهذا لا يصح أن تكتفي بتحليل السكر إذا كان طبيبك يبحث عن مقاومة الإنسولين تحديدا."
+          ],
+          "visual": {
+            "type": "steps",
+            "title": "احسب رقمك في أربع خطوات",
+            "items": [
+              "تأكد أن العينة صائمة 8 إلى 12 ساعة",
+              "اكتب الإنسولين بوحدة µIU/mL، وإن كان بالـ pmol/L فاقسمه على 6",
+              "اضرب الإنسولين في السكر بالـ mg/dL ثم اقسم على 405، أو في السكر بالـ mmol/L ثم اقسم على 22.5",
+              "مثال: 15 × 99 ÷ 405 = 3.7 تقريبا"
+            ]
+          }
+        },
+        {
+          "h2": "لماذا تختلف حدود HOMA-IR بين المختبرات والدول؟",
+          "paras": [
+            "السبب الأول أن تحليل الإنسولين نفسه غير موحد. لا توجد طريقة مرجعية عالمية لقياسه، ودراسة إيرانية نشرت عام 2017 قارنت ثمانية أجهزة وطرق تجارية على 165 عينة دم، فوجدت فروقا واضحة بينها في العينات نفسها. أي أن إنسولينك قد يكون 12 في مختبر و16 في آخر، دون أي تغير في جسمك.",
+            "السبب الثاني أن الحد يعتمد على المجتمع وعلى الهدف من الدراسة. في دراسة طهران للدهون والسكر، التي تابعت 4,942 بالغا أكثر من تسع سنوات، كان الحد الأفضل للتنبؤ بالسكري 1.85 عند النساء و2.17 عند الرجال، وهي أرقام أقل من 2.5 الشائعة. ودراسات أخرى في مجتمعات مختلفة وصلت إلى حدود أعلى.",
+            "والسبب الثالث أن طريقة التقدير نفسها تغير الحكم. في دراسة من جدة نشرت عام 2010 على 209 بالغين أصحاء، صُنّف 25 شخصا فقط كمقاومين للإنسولين باستخدام HOMA-IR، بينما صُنّف 135 بمؤشر آخر هو QUICKI، و97 بنسخة معدلة منه، وكلها من العينات نفسها. القاسم المشترك عند من ثبتت مقاومتهم بكل الطرق كان زيادة الدهون في الجسم."
+          ],
+          "visual": {
+            "type": "bar",
+            "title": "الأشخاص أنفسهم، أحكام مختلفة: كم شخصا صُنّف مقاوما للإنسولين من 209 في جدة",
+            "unit": "",
+            "items": [
+              {
+                "label": "QUICKI",
+                "value": 135
+              },
+              {
+                "label": "M-QUICKI",
+                "value": 97
+              },
+              {
+                "label": "HOMA-IR",
+                "value": 25,
+                "highlight": true
+              }
+            ],
+            "source": "Bahijri وزملاؤه، Annals of Saudi Medicine، 2010",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/20622341/"
+          }
+        },
+        {
+          "h2": "كيف أستعد لتحليل الإنسولين الصائم؟",
+          "paras": [
+            "الإنسولين يتأثر بالطعام أكثر من السكر نفسه، فأي لقمة أو كوب شاي محلى قبل التحليل قد يضاعف الرقم. صم من 8 إلى 12 ساعة، واشرب الماء فقط، واذهب إلى المختبر صباحا بين السابعة والعاشرة. لا تمارس رياضة عنيفة في الصباح نفسه، ولا تجرِ التحليل وأنت مريض بالحمى أو بعد ليلة بلا نوم.",
+            "بعض الأدوية تغير النتيجة. الكورتيزون يرفع الإنسولين والسكر، وحبوب منع الحمل قد ترفع المقاومة قليلا عند بعض النساء، وأدوية السكري كالميتفورمين تخفضها. لا توقف أي دواء موصوف من أجل التحليل، بل أخبر الطبيب بما تتناوله ليقرأ النتيجة في سياقها.",
+            "وإذا كنت تتابع رقمك مع الوقت، فأجرِ التحليل في المختبر نفسه، وفي الظروف نفسها، وفي المرحلة نفسها من الدورة الشهرية إن أمكن للنساء. مقارنة رقمين من مختبرين مختلفين قد تعطيك انطباعا خاطئا بالتحسن أو التدهور."
+          ]
+        },
+        {
+          "h2": "علامات مقاومة الإنسولين التي تراها قبل التحليل",
+          "paras": [
+            "أوضح علامة هي محيط الخصر. الاتحاد الدولي للسكري يعتمد للعرب وشعوب الشرق الأوسط حد 94 سم للرجال و80 سم للنساء. قِس خصرك عند مستوى السرة بعد الزفير، فإذا تجاوز هذا الحد فاحتمال مقاومة الإنسولين مرتفع، حتى لو كان وزنك الكلي يبدو مقبولا.",
+            "العلامة الجلدية الأشهر هي الشواك الأسود (Acanthosis Nigricans)، أي بقع داكنة مخملية الملمس في خلف الرقبة أو تحت الإبط أو بين الفخذين. كثيرون يظنونها اتساخا أو أثرا للشمس، فيحاولون فركها بلا فائدة. ظهورها، خاصة عند المراهقين، سبب كاف لفحص السكر والإنسولين. ومثلها الزوائد الجلدية الصغيرة المتعددة في الرقبة.",
+            "وفي التحاليل الأخرى قد تظهر علامات غير مباشرة: ارتفاع الدهون الثلاثية وانخفاض الكوليسترول النافع، وارتفاع إنزيمات الكبد بسبب الكبد الدهني، وسكر صائم في أعلى الطبيعي أو سكر تراكمي بين 5.7% و6.4%. اجتماع عدة علامات من هذه أهم بكثير من رقم HOMA-IR وحده.",
+            "هناك أيضا بديل أرخص يستخدمه بعض الأطباء والباحثين، وهو مؤشر الدهون الثلاثية والسكر (TyG)، الذي يُحسب من تحليلين روتينيين لا يحتاجان إلى قياس الإنسولين. هذا مفيد في المختبرات الصغيرة التي لا يتوفر فيها تحليل الإنسولين، أو حين تكون كلفته عبئا. لكنه مثل HOMA-IR ليس تشخيصا قائما بذاته، بل مؤشر يُقرأ مع الخصر والضغط وبقية التحاليل."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "علامات تستحق الانتباه",
+            "head": [
+              "العلامة",
+              "كيف تعرفها",
+              "لماذا تهم"
+            ],
+            "rows": [
+              [
+                "محيط الخصر",
+                "94 سم فأكثر للرجال، 80 سم فأكثر للنساء",
+                "دهون البطن أقوى ارتباطا بالمقاومة من الوزن"
+              ],
+              [
+                "الشواك الأسود",
+                "بقع داكنة مخملية في الرقبة أو الإبط",
+                "علامة جلدية مباشرة لارتفاع الإنسولين"
+              ],
+              [
+                "الدهون الثلاثية",
+                "مرتفعة مع كوليسترول نافع منخفض",
+                "نمط دهون مرتبط بالمقاومة"
+              ],
+              [
+                "إنزيمات الكبد ALT",
+                "ارتفاع بسيط مستمر",
+                "قد يدل على كبد دهني"
+              ],
+              [
+                "الدورة الشهرية",
+                "غير منتظمة مع حب شباب أو شعر زائد",
+                "قد تدل على تكيس المبايض"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "مقاومة الإنسولين وتكيس المبايض",
+          "paras": [
+            "العلاقة بين تكيس المبايض ومقاومة الإنسولين قوية في الاتجاهين. ارتفاع الإنسولين يحفز المبيض على إنتاج هرمونات ذكورية أكثر، فتضطرب الدورة ويظهر حب الشباب والشعر الزائد، وفي المقابل تزيد هذه الحالة من صعوبة ضبط الوزن. في دراسة أردنية نشرت عام 2017 على نساء يراجعن عيادات العقم، ظهرت مقاومة الإنسولين عند 83.6% من المصابات بتكيس المبايض، مقابل 46.3% من غير المصابات.",
+            "الرقم الثاني لافت أيضا: قرابة نصف النساء غير المصابات بالتكيس في تلك الدراسة كانت لديهن مقاومة إنسولين. هذا يعكس واقعا في منطقتنا حيث تنتشر السمنة البطنية وقلة الحركة، ويؤكد أن المشكلة ليست حكرا على التكيس.",
+            "ومع ذلك فإن الإرشادات الدولية لتكيس المبايض لا تنصح بإجراء تحليل الإنسولين بشكل روتيني لكل مصابة، لأن نتيجته لا تغير الخطة غالبا: نمط الحياة هو الأساس لكل المصابات تقريبا، والطبيب يقرر الدواء بحسب الأعراض والهدف، كتنظيم الدورة أو الحمل. أما ما يُنصح به فعلا لكل مصابة فهو فحص السكر الصائم أو منحنى السكر أو السكر التراكمي بانتظام."
+          ]
+        },
+        {
+          "h2": "علاج مقاومة الإنسولين: ما الذي يساعد فعلا؟",
+          "paras": [
+            "خسارة الوزن هي الأقوى أثرا. خسارة 5 إلى 10% من وزنك، أي 4 إلى 8 كيلوغرامات لمن يزن 80، تحسن حساسية الإنسولين بوضوح، وخاصة إذا خرجت الدهون من منطقة البطن. لا تحتاج إلى حمية قاسية، فاستبدال الخبز الأبيض بالأسمر، وتقليل الأرز والمعجنات والحلويات والمشروبات المحلاة، وزيادة البقوليات والخضار، كل ذلك يصنع فرقا حقيقيا.",
+            "الرياضة تعمل حتى قبل أن ينزل الوزن. العضلة التي تعمل تسحب السكر من الدم دون حاجة إلى كمية كبيرة من الإنسولين، وأثر الجلسة الواحدة يستمر ساعات بعدها. أفضل مزيج هو المشي السريع أو أي نشاط هوائي معظم أيام الأسبوع، مع تمارين مقاومة كرفع الأوزان أو تمارين وزن الجسم مرتين أو ثلاثا أسبوعيا. وحتى عشر دقائق من المشي بعد الغداء والعشاء تخفض ارتفاع السكر بعد الأكل.",
+            "النوم عامل يستهين به كثيرون. في تجربة عشوائية نشرت عام 2024 في مجلة Diabetes Care، قُلّص نوم 38 امرأة بنحو ساعة وثلث كل ليلة لستة أسابيع، فارتفع الإنسولين الصائم وارتفع HOMA-IR، حتى دون أن يتغير وزنهن. السهر الطويل الشائع في مدننا، خاصة في رمضان والصيف، له ثمن أيضي حقيقي.",
+            "وفي بعض الحالات يصف الطبيب دواء مثل الميتفورمين، خاصة مع تكيس المبايض أو مرحلة ما قبل السكري عند من لديهم خطر مرتفع. هذا قرار طبي يعتمد على حالتك، ولا يُبدأ ذاتيا لمجرد رقم HOMA-IR مرتفع، حتى لو كان الدواء متاحا في الصيدلية بلا وصفة."
+          ]
+        },
+        {
+          "h2": "مكملات مقاومة الإنسولين: هل تستحق ثمنها؟",
+          "paras": [
+            "ستجد في الصيدليات والمتاجر الإلكترونية علبا كثيرة تحمل عبارة لمقاومة الإنسولين: إينوسيتول، كروم، قرفة، بربرين، خل التفاح، وخلطات أعشاب. بعضها له تجارب علمية فعلا، لكن الأثر في أحسن الأحوال صغير، ولا يقترب مما تفعله خسارة الوزن والحركة.",
+            "القرفة مثال جيد. مراجعة شاملة نشرت عام 2023 جمعت 11 تحليلا سابقا لتجارب على مرضى السكري وتكيس المبايض، فوجدت أن القرفة خفضت HOMA-IR بنحو 0.6 نقطة في المتوسط، وخفضت السكر التراكمي بنحو 0.1% فقط، وهو فرق لا يكاد يُلاحظ سريريا. كما أن قرفة الكاسيا الشائعة في أسواقنا تحتوي مادة الكومارين التي قد تضر الكبد إذا أُخذت بكميات كبيرة ولفترات طويلة على شكل كبسولات.",
+            "الإينوسيتول له تجارب عند المصابات بتكيس المبايض تشير إلى فائدة متواضعة في بعض المؤشرات الهرمونية والأيضية، وقد يناقشه الطبيب كخيار إضافي. أما الخلطات التي تعد بالشفاء من مقاومة الإنسولين في شهر، فلا دليل عليها، وجودتها غير مراقبة في كثير من الأحيان، وقد تحتوي مواد غير مذكورة على العلبة. قبل أن تشتري، اسأل نفسك: هل أنفق هذا المال على حذاء مشي أو اشتراك في نادٍ بدلا منه؟"
+          ],
+          "visuals": [
+            {
+              "type": "table",
+              "title": "ما الذي يحسن مقاومة الإنسولين ومدى قوة الدليل",
+              "head": [
+                "الوسيلة",
+                "قوة الدليل",
+                "ملاحظة"
+              ],
+              "rows": [
+                [
+                  "خسارة 5 إلى 10% من الوزن",
+                  "قوي",
+                  "الأثر الأكبر خاصة على دهون البطن"
+                ],
+                [
+                  "نشاط هوائي ومقاومة",
+                  "قوي",
+                  "يعمل حتى قبل نزول الوزن"
+                ],
+                [
+                  "نوم 7 ساعات أو أكثر",
+                  "متوسط إلى قوي",
+                  "قلة النوم ترفع HOMA-IR"
+                ],
+                [
+                  "ميتفورمين بوصفة طبية",
+                  "قوي في فئات محددة",
+                  "قرار الطبيب لا قرارك"
+                ],
+                [
+                  "إينوسيتول",
+                  "متوسط في تكيس المبايض",
+                  "فائدة متواضعة"
+                ],
+                [
+                  "قرفة وكروم وخل التفاح",
+                  "ضعيف",
+                  "أثر صغير أو غير ثابت"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "bad",
+              "title": "راجع الطبيب سريعا إذا ظهرت",
+              "items": [
+                "عطش شديد وكثرة تبول ونقص وزن دون سبب",
+                "سكر صائم 126 mg/dL أو أكثر أو سكر عشوائي 200 فأكثر",
+                "بقع داكنة تنتشر بسرعة في الجلد، خاصة عند شخص غير بدين",
+                "انقطاع الدورة لأكثر من ثلاثة أشهر دون حمل",
+                "ألم أو انتفاخ في الكبد مع اصفرار في العينين"
+              ]
+            }
+          ]
+        }
+      ],
+      "tie": "في تطبيق صحتك يمكنك تصوير ورقة تحليل الإنسولين والسكر الصائم بماسح المختبر، فيحسب لك HOMA-IR تلقائيا ويحفظه لتتابع تغيره بعد أشهر من تعديل الأكل والحركة. سجل محيط خصرك ووزنك وساعات نومك في المكان نفسه، واسأل المساعد الذكي عن معنى أرقامك. يبقى ذلك عونا لك، لا بديلا عن طبيبك.",
+      "faqs": [
+        {
+          "q": "كم معدل HOMA-IR الطبيعي؟",
+          "a": "لا يوجد رقم واحد متفق عليه. رقم أقل من 2 مطمئن غالبا، وفوق 3 يشير غالبا إلى مقاومة إنسولين، وما بينهما منطقة رمادية. الدراسات في مجتمعات مختلفة وضعت حدودا بين 1.8 و3 تقريبا."
+        },
+        {
+          "q": "كيف أحسب مقاومة الإنسولين من التحليل؟",
+          "a": "اضرب الإنسولين الصائم بوحدة µIU/mL في السكر الصائم بوحدة mg/dL، ثم اقسم على 405. إذا كان السكر بالـ mmol/L فاقسم على 22.5 بدلا من ذلك."
+        },
+        {
+          "q": "كم معدل الإنسولين الصائم الطبيعي؟",
+          "a": "النطاق المطبوع في معظم المختبرات يمتد من نحو 2 إلى 25 µIU/mL، لكنه يختلف بين الأجهزة. الرقم وحده قليل الفائدة، ويُقرأ مع السكر الصائم لحساب HOMA-IR."
+        },
+        {
+          "q": "هل تحليل مقاومة الإنسولين يحتاج صياما؟",
+          "a": "نعم، من 8 إلى 12 ساعة مع شرب الماء فقط. الإنسولين يرتفع بسرعة بعد أي طعام أو مشروب محلى، فتظهر النتيجة مرتفعة كذبا."
+        },
+        {
+          "q": "هل يمكن الشفاء من مقاومة الإنسولين؟",
+          "a": "نعم، تتحسن عند كثيرين بوضوح مع خسارة الوزن والرياضة والنوم الكافي. التحسن قد يظهر في التحاليل خلال ثلاثة إلى ستة أشهر، لكنه يحتاج إلى استمرار العادات حتى لا تعود."
+        },
+        {
+          "q": "هل مقاومة الإنسولين تعني أنني مصاب بالسكري؟",
+          "a": "لا. مقاومة الإنسولين تعني أن جسمك يحتاج إلى إنسولين أكثر للحفاظ على سكر طبيعي. لكنها تزيد خطر الإصابة بالسكري لاحقا، لذلك يستحق الأمر فحص السكر الصائم والتراكمي بانتظام."
+        },
+        {
+          "q": "هل الإينوسيتول يعالج مقاومة الإنسولين؟",
+          "a": "له تجارب تشير إلى فائدة متواضعة عند المصابات بتكيس المبايض، لكنه لا يغني عن خسارة الوزن والحركة. ناقشه مع طبيبك، واشترِ من مصدر موثوق إن قررت استخدامه."
+        },
+        {
+          "q": "هل يمكن أن يكون وزني طبيعيا ولدي مقاومة إنسولين؟",
+          "a": "نعم. دهون البطن أهم من الوزن الكلي، فقد يكون وزنك مقبولا وخصرك فوق 80 سم للنساء أو 94 سم للرجال. العوامل الوراثية وقلة الحركة وقلة النوم تلعب دورا أيضا."
+        }
+      ]
+    },
+    "en": {
+      "title": "Insulin Resistance Test (HOMA-IR): Normal Range and Formula",
+      "desc": "How to calculate HOMA-IR from fasting insulin and glucose with a worked example, why there is no single agreed normal value, and what genuinely improves insulin resistance.",
+      "keywords": "insulin resistance test, homa-ir, homa-ir normal range, homa ir calculator, fasting insulin test, fasting insulin normal range, insulin resistance pcos, insulin resistance treatment, how to calculate homa-ir",
+      "h1": "The insulin resistance test (HOMA-IR): how to calculate it, what your number means, and what actually helps",
+      "takeaways": [
+        "HOMA-IR is calculated by multiplying fasting insulin by fasting glucose in mg/dL, then dividing by 405.",
+        "There is no single agreed normal value, and published cut-offs range from roughly 1.8 to 3 depending on the population and the lab.",
+        "The insulin test itself varies between machines, so do not compare two numbers from two different labs.",
+        "Waist size, dark skin patches on the neck and polycystic ovary syndrome tell you more than one number.",
+        "Weight loss, exercise and enough sleep improve insulin resistance. Supplements have small effects at best."
+      ],
+      "sections": [
+        {
+          "h2": "What is the HOMA-IR insulin resistance test, and what is normal?",
+          "paras": [
+            "The insulin resistance test is not one test but a number calculated from two results taken from a single fasting blood sample: fasting insulin and fasting glucose. The result is called HOMA-IR, short for homeostatic model assessment of insulin resistance. The higher the number, the more insulin your body needs to keep glucose within its normal range.",
+            "The honest answer to what is normal is that there is no single agreed number. Many labs and websites state that below 2.5 is normal, but studies that set cut-offs in different populations have landed anywhere from about 1.8 to 3. The fairest reading is that a number below 2 is usually reassuring, a number above 3 usually points to insulin resistance, and the space in between is a grey zone that has to be read alongside the rest of the picture.",
+            "This point is missing from most Arabic pages, which present one cut-off as settled medical fact. The result is that many women read 2.6 on their report and assume they are ill, or read 2.3 and feel reassured even though their waist size and family history are telling a different story."
+          ],
+          "visual": {
+            "type": "range-scale",
+            "title": "A rough guide to HOMA-IR (not a universal standard)",
+            "label": "HOMA-IR",
+            "unit": "",
+            "min": 0,
+            "max": 6,
+            "zones": [
+              {
+                "to": 2,
+                "tone": "good",
+                "label": "Reassuring"
+              },
+              {
+                "to": 3,
+                "tone": "warn",
+                "label": "Grey zone"
+              },
+              {
+                "to": 6,
+                "tone": "bad",
+                "label": "High"
+              }
+            ],
+            "marker": {
+              "value": 3.7,
+              "label": "Worked example: 3.7"
+            },
+            "source": "Ghasemi et al, Acta Diabetologica, 2015, and Matthews et al, Diabetologia, 1985",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/25794879/"
+          }
+        },
+        {
+          "h2": "How do I calculate HOMA-IR myself? A worked example",
+          "paras": [
+            "The formula was published by researchers in Oxford in 1985, and it is simple: multiply fasting insulin in µIU/mL by fasting glucose in mg/dL, then divide by 405. If your glucose is reported in mmol/L, as it is in many Gulf labs, multiply the two numbers and divide by 22.5 instead. Both routes give the same answer.",
+            "An example: a woman of thirty has a fasting glucose of 99 mg/dL, which is normal, and a fasting insulin of 15 µIU/mL. The calculation is 15 times 99, which is 1,485, divided by 405, which gives about 3.7. Her glucose is normal on paper, but her body is producing a lot of insulin to keep it that way. That is exactly what HOMA-IR reveals and what glucose alone cannot.",
+            "Watch the insulin unit. Some labs report insulin in pmol/L, which produces a large number such as 90. In that case divide by about 6 to convert it to µIU/mL before using the formula, otherwise you will get an inflated result that frightens you for no reason.",
+            "Now a contrasting example: a man with a fasting glucose of 90 mg/dL and an insulin of 8 µIU/mL. The calculation is 8 times 90, which is 720, divided by 405, which gives about 1.8, a reassuring number. Notice that the difference between the two people was not in their glucose, which was normal in both, but in how much insulin their bodies needed. That is why a glucose test alone is not enough when your doctor is specifically looking for insulin resistance."
+          ],
+          "visual": {
+            "type": "steps",
+            "title": "Calculate your number in four steps",
+            "items": [
+              "Make sure the sample was taken after an 8 to 12 hour fast",
+              "Write insulin in µIU/mL. If it is in pmol/L, divide by 6",
+              "Multiply insulin by glucose in mg/dL and divide by 405, or by glucose in mmol/L and divide by 22.5",
+              "Example: 15 × 99 ÷ 405 = about 3.7"
+            ]
+          }
+        },
+        {
+          "h2": "Why do HOMA-IR cut-offs differ between labs and countries?",
+          "paras": [
+            "The first reason is that the insulin test itself is not standardised. There is no international reference method for measuring insulin, and an Iranian study published in 2017 compared eight commercial assays on 165 blood samples and found clear differences between them on the very same samples. Your insulin could read 12 in one lab and 16 in another without anything changing in your body.",
+            "The second reason is that the cut-off depends on the population and on what the study was trying to predict. In the Tehran Lipid and Glucose Study, which followed 4,942 adults for more than nine years, the best cut-off for predicting diabetes was 1.85 in women and 2.17 in men, both lower than the popular 2.5. Studies in other populations have arrived at higher figures.",
+            "The third reason is that the choice of index changes the verdict. In a 2010 study of 209 healthy adults in Jeddah, only 25 people were classed as insulin resistant using HOMA-IR, while 135 were classed that way by another index called QUICKI, and 97 by a modified version of it, all from the same blood samples. The one thing shared by those found resistant by every method was a higher level of body fat."
+          ],
+          "visual": {
+            "type": "bar",
+            "title": "Same people, different verdicts: how many of 209 adults in Jeddah were classed as insulin resistant",
+            "unit": "",
+            "items": [
+              {
+                "label": "QUICKI",
+                "value": 135
+              },
+              {
+                "label": "M-QUICKI",
+                "value": 97
+              },
+              {
+                "label": "HOMA-IR",
+                "value": 25,
+                "highlight": true
+              }
+            ],
+            "source": "Bahijri et al, Annals of Saudi Medicine, 2010",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/20622341/"
+          }
+        },
+        {
+          "h2": "How should I prepare for a fasting insulin test?",
+          "paras": [
+            "Insulin responds to food even more than glucose does, so a single bite or a cup of sweet tea before the test can double the result. Fast for 8 to 12 hours, drink only water, and go to the lab in the morning between seven and ten. Avoid hard exercise that same morning, and do not have the test while you have a fever or after a sleepless night.",
+            "Some medicines change the result. Steroids raise both insulin and glucose, the contraceptive pill can raise resistance slightly in some women, and diabetes medicines such as metformin lower it. Do not stop any prescribed medicine for the sake of the test. Tell your doctor what you take so the result can be read in context.",
+            "If you are tracking your number over time, use the same lab, under the same conditions, and for women at the same point in the menstrual cycle where possible. Comparing two results from two different labs can give you a false impression of improvement or decline."
+          ]
+        },
+        {
+          "h2": "Signs of insulin resistance you can see before any test",
+          "paras": [
+            "The clearest sign is your waist. The International Diabetes Federation uses 94 cm for men and 80 cm for women as the threshold for Arab and Middle Eastern populations. Measure at the level of your navel after breathing out. If you are over the line, insulin resistance is likely even if your overall weight looks acceptable.",
+            "The best known skin sign is acanthosis nigricans: dark, velvety patches on the back of the neck, in the armpits or between the thighs. Many people take it for dirt or sun damage and scrub at it with no effect. Its appearance, especially in a teenager, is reason enough to check glucose and insulin. Multiple small skin tags on the neck carry a similar message.",
+            "Other blood tests can show indirect signs: high triglycerides with low HDL cholesterol, raised liver enzymes from a fatty liver, a fasting glucose at the top of the normal range, or an HbA1c between 5.7% and 6.4%. Several of these together matter far more than a HOMA-IR number on its own.",
+            "There is also a cheaper alternative some doctors and researchers use, the triglyceride glucose index (TyG), calculated from two routine tests without measuring insulin at all. It is useful in small labs that do not offer an insulin test, or where the cost is a burden. Like HOMA-IR, though, it is not a diagnosis in itself but a marker to read alongside waist size, blood pressure and other results."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Signs worth paying attention to",
+            "head": [
+              "Sign",
+              "How to recognise it",
+              "Why it matters"
+            ],
+            "rows": [
+              [
+                "Waist size",
+                "94 cm or more in men, 80 cm or more in women",
+                "Belly fat tracks resistance better than weight"
+              ],
+              [
+                "Acanthosis nigricans",
+                "Dark velvety patches on the neck or armpits",
+                "A direct skin sign of high insulin"
+              ],
+              [
+                "Triglycerides",
+                "High, with low HDL cholesterol",
+                "A lipid pattern linked to resistance"
+              ],
+              [
+                "Liver enzyme ALT",
+                "Persistently mildly raised",
+                "May point to fatty liver"
+              ],
+              [
+                "Periods",
+                "Irregular, with acne or excess hair",
+                "May point to polycystic ovary syndrome"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Insulin resistance and polycystic ovary syndrome",
+          "paras": [
+            "The link between polycystic ovary syndrome (PCOS) and insulin resistance runs strongly in both directions. High insulin drives the ovary to produce more male-type hormones, which disrupts periods and causes acne and excess hair, while the condition in turn makes weight harder to manage. In a Jordanian study published in 2017 of women attending infertility clinics, insulin resistance was found in 83.6% of those with PCOS, against 46.3% of those without it.",
+            "The second figure deserves attention too: close to half of the women without PCOS in that study had insulin resistance. It reflects a reality in our region, where central obesity and inactivity are widespread, and it confirms that the problem is not confined to PCOS.",
+            "Even so, international PCOS guidelines do not recommend routine insulin testing for every woman with the condition, because the result rarely changes the plan. Lifestyle is the foundation for almost everyone, and the doctor chooses medicine according to symptoms and goals, such as regulating periods or conceiving. What is recommended for every woman with PCOS is regular checking of fasting glucose, a glucose tolerance test or HbA1c."
+          ]
+        },
+        {
+          "h2": "Treating insulin resistance: what actually works?",
+          "paras": [
+            "Weight loss has the strongest effect. Losing 5 to 10% of your body weight, which is 4 to 8 kilograms for someone who weighs 80, clearly improves insulin sensitivity, especially when the fat comes off the belly. You do not need a harsh diet. Swapping white bread for wholemeal, eating less rice, pastries, sweets and sugary drinks, and eating more pulses and vegetables all make a genuine difference.",
+            "Exercise works even before the weight comes down. Working muscle pulls glucose out of the blood without needing much insulin, and the effect of a single session lasts for hours afterwards. The best combination is brisk walking or other aerobic activity on most days, plus resistance work such as weights or bodyweight exercises two or three times a week. Even ten minutes of walking after lunch and dinner flattens the rise in glucose after meals.",
+            "Sleep is the factor most people underrate. In a randomised trial published in Diabetes Care in 2024, 38 women had their sleep cut by about an hour and a third each night for six weeks, and their fasting insulin and HOMA-IR both rose, even though their weight did not change. The long late nights common in our cities, especially in Ramadan and summer, carry a real metabolic cost.",
+            "In some cases a doctor prescribes a medicine such as metformin, particularly with PCOS or for prediabetes in people at high risk. That is a medical decision based on your situation, and it should not be started on your own because of a high HOMA-IR, even where the medicine is sold over the counter."
+          ]
+        },
+        {
+          "h2": "Insulin resistance supplements: are they worth the money?",
+          "paras": [
+            "Pharmacies and online shops are full of products labelled for insulin resistance: inositol, chromium, cinnamon, berberine, apple cider vinegar and herbal blends. Some have genuine trials behind them, but the effect is small at best, and nowhere near what weight loss and activity achieve.",
+            "Cinnamon is a good example. An umbrella review published in 2023 pooled 11 earlier analyses of trials in people with diabetes or PCOS and found that cinnamon lowered HOMA-IR by about 0.6 points on average and HbA1c by only about 0.1%, a difference you would barely notice clinically. Cassia cinnamon, the type most common in our markets, also contains coumarin, which can harm the liver when taken in large amounts over long periods in capsule form.",
+            "Inositol has trials in women with PCOS suggesting a modest benefit on some hormonal and metabolic measures, and your doctor may discuss it as an add-on. Blends that promise to cure insulin resistance in a month have no evidence behind them, their quality is often unregulated, and they may contain ingredients not listed on the box. Before you buy, ask yourself whether the money would do more as a pair of walking shoes or a gym membership."
+          ],
+          "visuals": [
+            {
+              "type": "table",
+              "title": "What improves insulin resistance, and how strong the evidence is",
+              "head": [
+                "Approach",
+                "Strength of evidence",
+                "Note"
+              ],
+              "rows": [
+                [
+                  "Losing 5 to 10% of body weight",
+                  "Strong",
+                  "Largest effect, especially on belly fat"
+                ],
+                [
+                  "Aerobic and resistance exercise",
+                  "Strong",
+                  "Works even before weight falls"
+                ],
+                [
+                  "Sleeping 7 hours or more",
+                  "Moderate to strong",
+                  "Short sleep raises HOMA-IR"
+                ],
+                [
+                  "Metformin on prescription",
+                  "Strong in specific groups",
+                  "Your doctor's decision, not yours"
+                ],
+                [
+                  "Inositol",
+                  "Moderate, in PCOS",
+                  "Modest benefit"
+                ],
+                [
+                  "Cinnamon, chromium, cider vinegar",
+                  "Weak",
+                  "Small or inconsistent effect"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "bad",
+              "title": "See a doctor promptly if you notice",
+              "items": [
+                "Intense thirst, frequent urination and unexplained weight loss",
+                "Fasting glucose of 126 mg/dL or more, or a random glucose of 200 or more",
+                "Dark skin patches spreading quickly, especially in someone who is not overweight",
+                "No period for more than three months without pregnancy",
+                "Pain or swelling over the liver with yellowing of the eyes"
+              ]
+            }
+          ]
+        }
+      ],
+      "tie": "In the Sihtak app you can photograph your insulin and fasting glucose report with the lab scanner, and it calculates HOMA-IR for you and saves it so you can follow the change after months of new eating and activity habits. Log your waist, weight and sleep in the same place, and ask the AI assistant what your numbers mean. It is there to help you, not to replace your doctor.",
+      "faqs": [
+        {
+          "q": "What is a normal HOMA-IR?",
+          "a": "There is no single agreed number. Below 2 is usually reassuring, above 3 usually points to insulin resistance, and the range between is a grey zone. Studies in different populations have set cut-offs from roughly 1.8 to 3."
+        },
+        {
+          "q": "How do I calculate insulin resistance from my results?",
+          "a": "Multiply fasting insulin in µIU/mL by fasting glucose in mg/dL, then divide by 405. If glucose is in mmol/L, divide by 22.5 instead."
+        },
+        {
+          "q": "What is a normal fasting insulin level?",
+          "a": "The range printed by most labs runs from about 2 to 25 µIU/mL, but it differs between machines. On its own the number is of limited use, and it is best read together with fasting glucose to calculate HOMA-IR."
+        },
+        {
+          "q": "Do I need to fast for an insulin resistance test?",
+          "a": "Yes, for 8 to 12 hours, with water only. Insulin rises quickly after any food or sweet drink, which would make the result falsely high."
+        },
+        {
+          "q": "Can insulin resistance be reversed?",
+          "a": "Yes, for many people it improves clearly with weight loss, exercise and enough sleep. Improvement can show in blood tests within three to six months, but the habits need to continue for it to last."
+        },
+        {
+          "q": "Does insulin resistance mean I have diabetes?",
+          "a": "No. Insulin resistance means your body needs more insulin to keep glucose normal. It does raise your risk of diabetes later, so regular fasting glucose and HbA1c checks are worthwhile."
+        },
+        {
+          "q": "Does inositol treat insulin resistance?",
+          "a": "Trials suggest a modest benefit in women with PCOS, but it does not replace weight loss and exercise. Discuss it with your doctor, and buy from a reliable source if you decide to use it."
+        },
+        {
+          "q": "Can I have insulin resistance at a normal weight?",
+          "a": "Yes. Belly fat matters more than total weight, so your weight can look fine while your waist is above 80 cm for women or 94 cm for men. Genetics, inactivity and short sleep also play a part."
+        }
+      ]
+    }
+  }
+}
