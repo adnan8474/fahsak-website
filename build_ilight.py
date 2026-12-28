@@ -29,15 +29,15 @@ T = {
   h1="ليزر منزلي لتخفيف نمو الشعر",
   sub="ومضات ضوئية على بشرة محلوقة وجافة، في بيتك وفي الوقت الذي يناسبك. يخفّ نموّ الشعر تدريجياً مع تكرار الجلسات.",
   ask="اسألي عن السعر على واتساب", check="هل يناسبني؟", press="المسي نافذة الضوء",
-  film_h="شاهدي iLight", film_p="عشرون ثانية من الشفرة إلى الضوء.", film_l="تشغيل الفيلم",
+  film_h="شاهدي iLight", film_p="دقيقة واحدة: من فتح العلبة إلى الومضة.", film_l="تشغيل الفيلم",
   how_h="كيف يعمل الضوء", how_p="تمتص صبغة الشعرة الداكنة ومضة الضوء فتتحول إلى حرارة عند الجذر، فيتباطأ نموها. اختاري لون الشعر ثم أطلقي ومضة لتري الفرق.",
   hair=["أسود", "بني", "أشقر فاتح", "أحمر", "أبيض"], fire="أطلقي ومضة", hair_l="لون الشعر",
   good="الصبغة الداكنة تمتص الضوء، فتصل الحرارة إلى الجذر.", bad="صبغة هذا الشعر قليلة، فلا يمتص ما يكفي من الضوء. لا ننصحك بالجهاز.",
   idle="اختاري لوناً ثم اضغطي الزر.", sess="مع تكرار الجلسات", s0="البداية", s1="بعد جلسات متكررة", sess_n="رسم توضيحي للفكرة، ولا يمثل نتيجة مقاسة. تختلف النتائج من شخص إلى آخر.",
   skin_alt="رسم لمقطع في الجلد يصل فيه الضوء من الجهاز إلى جذر الشعرة",
-  cmp_h="Classic أو Deluxe", cmp_p="كلاهما بالومضات نفسها ومستويات الطاقة نفسها. الفرق في الشاشة.",
+  cmp_h="Classic أو Deluxe", cmp_p="كلاهما بعدد الومضات نفسه وبخمسة مستويات. Deluxe أعلى طاقة بقليل، وله شاشة.",
   c_sub="مؤشرات ضوئية تبيّن مستوى الطاقة.", d_sub="شاشة تعرض عدد الومضات ومستوى الطاقة.",
-  spec=[("300,000", "ومضة"), ("5", "مستويات للطاقة")], pick="اسألي عن {}", screen_alt="شاشة iLight Deluxe تعرض عدد الومضات ومستوى الطاقة",
+  spec=[("300,000", "ومضة"), ("5", "مستويات للطاقة")], jl="جول بالومضة", pick="اسألي عن {}", screen_alt="شاشة iLight Deluxe تعرض عدد الومضات ومستوى الطاقة",
   chk_h="هل يناسبك الجهاز؟", chk_p="ثلاثة أسئلة قبل أن تطلبي. إجاباتك تبقى في هذه الصفحة، ونص الرسالة يذكر النتيجة فقط.",
   q1="ما لون بشرتك؟", skin=["بيضاء", "عاجية", "بيج", "حنطية فاتحة", "حنطية غامقة", "داكنة جداً"], q2="ما لون الشعر في المنطقة المطلوبة؟",
   q3="هل ينطبق عليك أي مما يلي؟", none="لا شيء مما سبق",
@@ -71,15 +71,15 @@ T = {
   h1="A home device that reduces hair growth with light",
   sub="Flashes of light on shaved, dry skin, at home and at a time that suits you. Hair growth slows gradually as you repeat the sessions.",
   ask="Ask for the price on WhatsApp", check="Does it suit me?", press="Touch the light window",
-  film_h="See iLight", film_p="Twenty seconds, from razor to light. In Arabic.", film_l="Play the film",
+  film_h="See iLight", film_p="One minute, from opening the box to the flash. In Arabic.", film_l="Play the film",
   how_h="How the light works", how_p="Pigment in dark hair absorbs the flash and turns it into heat at the root, which slows growth. Choose a hair colour, then fire a flash to see the difference.",
   hair=["Black", "Brown", "Light blonde", "Red", "White"], fire="Fire a flash", hair_l="Hair colour",
   good="Dark pigment absorbs the light, so the heat reaches the root.", bad="This hair has little pigment, so it does not absorb enough light. We do not recommend the device.",
   idle="Choose a colour, then press the button.", sess="As sessions repeat", s0="At the start", s1="After repeated sessions", sess_n="An illustration of the idea, not a measured result. Results differ from person to person.",
   skin_alt="Drawing of a section of skin with light from the device reaching the hair root",
-  cmp_h="Classic or Deluxe", cmp_p="Both have the same flashes and the same energy levels. The difference is the screen.",
+  cmp_h="Classic or Deluxe", cmp_p="Both have the same number of flashes and five levels. Deluxe gives slightly more energy and has a screen.",
   c_sub="Indicator lights show the energy level.", d_sub="A screen shows the flash count and the energy level.",
-  spec=[("300,000", "flashes"), ("5", "energy levels")], pick="Ask about {}", screen_alt="The iLight Deluxe screen showing the flash count and energy level",
+  spec=[("300,000", "flashes"), ("5", "energy levels")], jl="joules a flash", pick="Ask about {}", screen_alt="The iLight Deluxe screen showing the flash count and energy level",
   chk_h="Does the device suit you?", chk_p="Three questions before you order. Your answers stay on this page. The message only mentions the result.",
   q1="What is your skin tone?", skin=["White", "Ivory", "Beige", "Light brown", "Medium brown", "Very dark"], q2="What colour is the hair you want to treat?",
   q3="Do any of these apply to you?", none="None of these",
@@ -123,7 +123,7 @@ def head(lang, t):
     j = lambda d: json.dumps(d, ensure_ascii=False)
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faqs"]]}
     vid = {"@context": "https://schema.org", "@type": "VideoObject", "name": t["film_h"], "description": t["desc"], "thumbnailUrl": f"{SITE}{IMG}film-poster.jpg",
-           "contentUrl": f"{SITE}{IMG}film.mp4", "uploadDate": "2026-12-28T12:00:00+03:00", "duration": "PT20S", "inLanguage": "ar"}
+           "contentUrl": f"{SITE}{IMG}film.mp4", "uploadDate": "2026-12-28T12:00:00+03:00", "duration": "PT66S", "inLanguage": "ar"}
     crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": t["home"], "item": f"{SITE}/" if lang == "ar" else f"{SITE}/en/"}, {"@type": "ListItem", "position": 2, "name": "iLight", "item": url}]}
     return f"""<!DOCTYPE html>
@@ -213,7 +213,7 @@ def page(lang, articles):
 
     <section class="il-film il-wrap">
       <div><h2>{e(t['film_h'])}</h2><p>{e(t['film_p'])}</p></div>
-      <div class="il-player"><video src="{IMG}film.mp4" poster="{IMG}film-poster.jpg" width="864" height="1080" preload="none" playsinline controls></video></div>
+      <div class="il-player"><video src="{IMG}film.mp4" poster="{IMG}film-poster.jpg" width="720" height="1280" preload="none" playsinline controls></video></div>
     </section>
 
     <section class="il-how" id="how"><div class="il-wrap il-how-in">
@@ -235,8 +235,8 @@ def page(lang, articles):
       <h2>{e(t['cmp_h'])}</h2><p>{e(t['cmp_p'])}</p>
       <div class="il-tabs" role="group"><button type="button" data-m="classic" aria-pressed="false" dir="ltr">Classic</button><button type="button" data-m="deluxe" aria-pressed="true" dir="ltr">Deluxe</button></div>
       <div class="il-models">
-        <article data-m="classic"><div class="il-pic">{device('classic', 560, 1090, 'iLight Classic', ' loading="lazy"')}</div><h3 dir="ltr">iLight Classic</h3><p>{e(t['c_sub'])}</p><ul>{specs}</ul>{wa_btn(t, t['pick'].format('Classic'), 'classic', 'Classic')}</article>
-        <article data-m="deluxe"><div class="il-pic">{device('deluxe', 588, 981, 'iLight Deluxe', ' loading="lazy"')}</div><h3 dir="ltr">iLight Deluxe</h3><p>{e(t['d_sub'])}</p><ul>{specs}</ul>{wa_btn(t, t['pick'].format('Deluxe'), 'deluxe', 'Deluxe')}</article>
+        <article data-m="classic"><div class="il-pic">{device('classic', 560, 1090, 'iLight Classic', ' loading="lazy"')}</div><h3 dir="ltr">iLight Classic</h3><p>{e(t['c_sub'])}</p><ul>{specs}<li><b>19</b> {e(t['jl'])}</li></ul>{wa_btn(t, t['pick'].format('Classic'), 'classic', 'Classic')}</article>
+        <article data-m="deluxe"><div class="il-pic">{device('deluxe', 588, 981, 'iLight Deluxe', ' loading="lazy"')}</div><h3 dir="ltr">iLight Deluxe</h3><p>{e(t['d_sub'])}</p><ul>{specs}<li><b>21.7</b> {e(t['jl'])}</li></ul>{wa_btn(t, t['pick'].format('Deluxe'), 'deluxe', 'Deluxe')}</article>
       </div>
       <img class="il-screen" src="{IMG}deluxe-screen.webp" width="1200" height="698" loading="lazy" alt="{e(t['screen_alt'], True)}">
     </div></section>
