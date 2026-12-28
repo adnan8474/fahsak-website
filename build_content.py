@@ -41,6 +41,8 @@ APP_LINE = {
                            "Keep your medicines and your blood pressure and glucose readings in one place, and Sihtak tells you when a number drifts from your normal."),
     "child-health": ("أضف ملفاً صحياً لكل فرد في عائلتك، وتابع أدويته وتحاليله من هاتفك.",
                      "Add a health profile for each person in your family and follow their medicines and results from your phone."),
+    "skin-hair": ("اسألي المساعد الصحي في صحتك عن بشرتك وشعرك، كتابةً أو بصوتك.",
+                  "Ask Sihtak's health assistant about your skin and hair, by text or voice."),
     "womens-health": ("أضيفي ملفاً صحياً لكل فرد في عائلتك، وتابعي الأدوية والتحاليل من هاتفك.",
                       "Add a health profile for each person in your family and follow their medicines and results from your phone."),
 }
@@ -89,6 +91,24 @@ def _tool_map():
 
 
 TOOL_MAP, TOOL_TITLES = _tool_map()
+
+
+# iLight is a product we sell, so its card says so. Light and shaving articles only:
+# never on the pregnancy page (not to be used then) or a page about a medical cause.
+ILIGHT_IN = {"home-laser-hair-removal-guide", "ipl-vs-laser-difference", "laser-hair-removal-sessions",
+             "shaving-waxing-sugaring-compared"}
+
+
+def ilight_card(lang, a):
+    if a["slug"] not in ILIGHT_IN:
+        return ""
+    ar = lang == "ar"
+    return ('      <aside class="art-app reveal">\n'
+            '        <img src="/images/ilight/classic.webp" alt="" width="26" height="50" loading="lazy">\n'
+            + ('        <p><b>منتج نبيعه: iLight.</b> ليزر منزلي يعمل بالضوء النبضي. لا يناسب كل بشرة وكل شعر، فتحققي أولاً.</p>\n' if ar else
+               '        <p><b>A product we sell: iLight.</b> A home pulsed light device. It does not suit every skin and hair colour, so check first.</p>\n')
+            + f'        <div class="art-app-btns"><a href="{"/ilight/" if ar else "/en/ilight/"}#check">{"هل يناسبني؟" if ar else "Does it suit me?"}</a></div>\n'
+            '      </aside>\n')
 
 
 def tool_box(lang, a):
@@ -235,6 +255,8 @@ def body_html(lang, a, articles=()):
         out.append('      </section>\n')
         if i == 2:
             out.append(tool_box(lang, a))
+        if i == 4:
+            out.append(ilight_card(lang, a))
 
     out.append(f'      <section class="art-tie reveal">\n        <p>{e(c["tie"])}</p>\n      </section>\n')
 

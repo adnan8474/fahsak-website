@@ -285,9 +285,9 @@ def footer(lang):
         made, product, follow = "Built by", "A product of", "Follow us on"
         all_lbl = "All topics"
     pre = "/" if lang == "ar" else "/en/"
-    _lp = ([("lab-test-reader", "قراءة التحاليل"), ("pill-reminder", "تذكير الدواء"), ("family-health", "صحة العائلة"), ("download", "تحميل التطبيق")]
+    _lp = ([("lab-test-reader", "قراءة التحاليل"), ("pill-reminder", "تذكير الدواء"), ("family-health", "صحة العائلة"), ("download", "تحميل التطبيق"), ("ilight", "جهاز iLight")]
            if lang == "ar" else
-           [("lab-test-reader", "Lab test reader"), ("pill-reminder", "Pill reminder"), ("family-health", "Family health"), ("download", "Download the app")])
+           [("lab-test-reader", "Lab test reader"), ("pill-reminder", "Pill reminder"), ("family-health", "Family health"), ("download", "Download the app"), ("ilight", "iLight device")])
     landing_links = "".join(f'            <li><a href="{pre}{s}/">{t}</a></li>\n' for s, t in _lp)
     return f"""  <footer class="footer" role="contentinfo">
     <div class="footer-inner">

@@ -75,6 +75,7 @@ PAIRED_PAGES = [
     ("/pill-reminder/", "/en/pill-reminder/", "monthly", "0.8"),
     ("/family-health/", "/en/family-health/", "monthly", "0.8"),
     ("/download/", "/en/download/", "monthly", "0.8"),
+    ("/ilight/", "/en/ilight/", "monthly", "0.8"),
     ("/about/", "/en/about/", "monthly", "0.6"),
     ("/author/", "/en/author/", "monthly", "0.5"),
 ]

@@ -9,6 +9,7 @@ deploy is manual.
 ```
 python build_covers.py       # only when covers-src/ has new masters
 python build_content.py && python build_site.py && python build_tools.py && python build_about.py
+python build_ilight.py       # /ilight/ and /en/ilight/, the product page
 python seo_audit.py          # must exit 0
 git commit -am "..."         # the deploy ships committed code only
 ```

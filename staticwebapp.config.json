@@ -31,6 +31,16 @@
       "statusCode": 301
     },
     {
+      "route": "/ilight",
+      "redirect": "/ilight/",
+      "statusCode": 301
+    },
+    {
+      "route": "/en/ilight",
+      "redirect": "/en/ilight/",
+      "statusCode": 301
+    },
+    {
       "route": "/about",
       "redirect": "/about/",
       "statusCode": 301

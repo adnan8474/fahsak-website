@@ -1,0 +1,386 @@
+{
+  "slug": "blood-types-marriage-compatibility",
+  "category": "genetic-conditions",
+  "chip_ar": "أمراض وراثية",
+  "chip_en": "Genetic conditions",
+  "date_iso": "2026-12-28",
+  "sources": [
+    {"label": "NHS Blood and Transplant: Blood types", "url": "https://www.blood.co.uk/why-give-blood/blood-types/"},
+    {"label": "Hroob AMA, Saghir SAM, Almaiman AA et al: Prevalence and Association of Transfusion Transmitted Infections with ABO and Rh Blood Groups among Blood Donors at the National Blood Bank, Amman, Jordan, Medicina (Kaunas, Lithuania), 2020", "url": "https://pubmed.ncbi.nlm.nih.gov/33339085/"},
+    {"label": "Eissa SA, Abdel Meguid LM, Ebeid SM et al: National Cancer Institute Experience in Healthy Egyptian Blood Donors as Regards Blood Group Frequencies and Seroprevalence of Hepatitis B Virus, Hepatitis C Virus&HIV: 10 Year Evaluation, Journal of the Egyptian National Cancer Institute, 2007", "url": "https://pubmed.ncbi.nlm.nih.gov/18839037/"},
+    {"label": "Nazli S, Nomani L, Hasanato R et al: ABO and Rhesus (D, C, c, E, and e) Antigen Frequencies Among Blood Donors in Saudi Arabia, Clinical laboratory, 2026", "url": "https://pubmed.ncbi.nlm.nih.gov/42734007/"},
+    {"label": "Jaff MS: ABO and rhesus blood group distribution in Kurds, Journal of blood medicine, 2010", "url": "https://pubmed.ncbi.nlm.nih.gov/22282694/"},
+    {"label": "Wu Y, Guo G, Wu Y et al: Effects of mother-infant ABO incompatibility on neonates: a cohort study in the Chinese population, Archives of disease in childhood. Fetal and neonatal edition, 2026", "url": "https://pubmed.ncbi.nlm.nih.gov/41093439/"},
+    {"label": "Wang J, García-Bailo B, Nielsen DE et al: ABO genotype, 'blood-type' diet and cardiometabolic risk factors, PloS one, 2014", "url": "https://pubmed.ncbi.nlm.nih.gov/24454746/"},
+    {"label": "Nawata K: [No relationship between blood type and personality: evidence from large-scale surveys in Japan and the US], Shinrigaku kenkyu : The Japanese journal of psychology, 2014", "url": "https://pubmed.ncbi.nlm.nih.gov/25016835/"},
+    {"label": "Tsuchimine S, Saruwatari J, Kaneda A et al: ABO Blood Type and Personality Traits in Healthy Japanese Subjects, PloS one, 2015", "url": "https://pubmed.ncbi.nlm.nih.gov/25978647/"}
+  ],
+  "content": {
+    "ar": {
+      "title": "جدول فصائل الدم والزواج والأبناء ومن يعطي من",
+      "desc": "جدول فصائل الدم للتبرع، وجدول فصائل الأبناء حسب فصيلة الأب والأم، وهل يمنع اختلاف الفصائل الزواج، والفصائل النادرة بالترتيب بأرقام منشورة من بلادنا.",
+      "keywords": "جدول فصائل الدم والزواج, توافق فصائل الدم للزواج, فصائل الدم والأبناء, فصائل الدم ومن تعطي, فصائل الدم النادرة بالترتيب, فصيلة O سالب, فصيلة الأب والأم والابن, عدم توافق فصائل الدم بين الزوجين",
+      "h1": "فصائل الدم: من يعطي من، وفصائل الدم والزواج والأبناء",
+      "takeaways": [
+        "لا توجد فصيلتا دم يمنع اجتماعهما الزواج أو الإنجاب.",
+        "الحالة التي تحتاج إلى متابعة هي أم سالبة وأب موجب، ولها حقنة وقائية معروفة هي Anti D.",
+        "فحص الثلاسيميا وفقر الدم المنجلي قبل الزواج أهم بكثير من مقارنة الفصيلتين.",
+        "في نقل كريات الدم الحمراء، يعطي O سالب جميع الفصائل، ويأخذ AB موجب من جميع الفصائل.",
+        "لا يوجد دليل علمي مقنع على حمية فصيلة الدم ولا على ربط الفصيلة بالشخصية."
+      ],
+      "sections": [
+        {
+          "h2": "هل يمنع اختلاف فصائل الدم الزواج؟",
+          "paras": [
+            "لا. لا توجد فصيلتا دم يمنع اجتماعهما الزواج، سواء تشابهت الفصيلتان أو اختلفتا. ما يسمى توافق فصائل الدم مسألة تخص نقل الدم وزراعة الأعضاء، وليس مقياسا لنجاح الزواج أو للقدرة على الإنجاب. والجدول أدناه يبين ما يعنيه كل زوج من الفصائل فعلا.",
+            "الحالة الوحيدة التي تستحق الانتباه من ناحية الفصيلة هي زوجة سالبة وزوج موجب، لأن الجنين قد يكون موجبا. وهذه الحالة لا تمنع الزواج ولا الحمل، بل تعني أن تخبر الزوجة طبيبتها من بداية الحمل لتأخذ حقنة Anti D في وقتها. أما الزوجة الموجبة والزوج السالب فلا تحتاج إلى هذه الحقنة.",
+            "يتكرر في بلادنا أن يقلق الأهل عندما يرون فصيلتين مختلفتين في أوراق الخطوبة، أو أن يخافوا لأن الفصيلتين متشابهتان. كلا الأمرين لا يستدعي القلق. فالفصيلة المتشابهة لا تعني قرابة وراثية، ولا تزيد وحدها احتمال ولادة طفل مريض."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "جدول فصائل الدم والزواج",
+            "head": ["الزوجة", "الزوج", "هل يمنع الزواج؟", "ما المطلوب في الحمل"],
+            "rows": [
+              ["موجب", "موجب", "لا", "المتابعة المعتادة"],
+              ["موجب", "سالب", "لا", "المتابعة المعتادة"],
+              ["سالب", "سالب", "لا", "أخبري الطبيبة بالفصيلتين لتأكيدهما"],
+              ["سالب", "موجب", "لا", "تحليل الأجسام المضادة وحقنة Anti D في وقتها"],
+              ["O", "A أو B أو AB", "لا", "مراقبة اليرقان عند المولود"]
+            ]
+          }
+        },
+        {
+          "h2": "ما معنى فصيلة الدم A وB وAB وO وموجب وسالب؟",
+          "paras": [
+            "فصيلة الدم وصف لعلامات موجودة على سطح كريات الدم الحمراء. من يحمل العلامة A ففصيلته A، ومن يحمل B ففصيلته B، ومن يحمل الاثنتين ففصيلته AB، ومن لا يحمل أيا منهما ففصيلته O. أما كلمة موجب أو سالب فتشير إلى علامة أخرى اسمها D في نظام الريسوس (Rh).",
+            "يحمل الجسم في البلازما أجساما مضادة للعلامات التي لا يملكها من A وB. فصاحب الفصيلة O لديه مضادات لكل من A وB، وصاحب AB ليس لديه أي منهما. ولهذا يعد إعطاء دم من فصيلة ABO خاطئة خطرا على الحياة، كما توضح خدمة الدم البريطانية NHS Blood and Transplant.",
+            "علامة D تختلف في نقطة مهمة. فالشخص السالب لا يحمل عادة مضادات لها منذ البداية، بل قد يصنعها بعد أن يدخل جسمه دم موجب، بنقل دم أو بحمل. ومن هنا تأتي أهمية الفصيلة السالبة عند النساء خاصة."
+          ]
+        },
+        {
+          "h2": "فصائل الدم ومن تعطي: جدول التبرع",
+          "paras": [
+            "القاعدة أن يأخذ المريض كريات دم لا تحمل علامة غريبة عن جسمه. لذلك يمكن إعطاء كريات O سالب لجميع الفصائل، بينما لا يأخذ صاحب O سالب إلا من O سالب. وفي الطرف الآخر يستطيع صاحب AB موجب أن يأخذ من الجميع، لكن كرياته لا تعطى إلا لمن فصيلته AB موجب.",
+            "هذا الجدول يخص كريات الدم الحمراء، وهي أكثر ما ينقل للمرضى. أما البلازما فتسير فيها قاعدة ABO بالعكس، فبلازما AB تناسب جميع الفصائل لأنها لا تحتوي على مضادات A أو B، وبلازما O تعطى لأصحاب O. وللصفائح قواعد أكثر مرونة يقررها بنك الدم.",
+            "الجدول للفهم وليس بديلا عن بنك الدم. فقبل كل نقل يعيد المختبر تحديد الفصيلة ويبحث عن أجسام مضادة أخرى ويجري اختبار التوافق، لأن هناك أنظمة فصائل كثيرة غير ABO وRh. ولا تقبل نقل دم في مكان لا يجري هذه الخطوات، ولا تعتمد على فصيلة مكتوبة في الهوية أو محفوظة من الذاكرة."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "جدول توافق فصائل الدم للتبرع بكريات الدم الحمراء",
+            "head": ["الفصيلة", "تعطي", "تأخذ من"],
+            "rows": [
+              ["O-", "جميع الفصائل", "O-"],
+              ["O+", "O+ وA+ وB+ وAB+", "O+ وO-"],
+              ["A-", "A- وA+ وAB- وAB+", "A- وO-"],
+              ["A+", "A+ وAB+", "A+ وA- وO+ وO-"],
+              ["B-", "B- وB+ وAB- وAB+", "B- وO-"],
+              ["B+", "B+ وAB+", "B+ وB- وO+ وO-"],
+              ["AB-", "AB- وAB+", "AB- وA- وB- وO-"],
+              ["AB+", "AB+", "جميع الفصائل"]
+            ],
+            "source": "NHS Blood and Transplant: Blood types",
+            "source_url": "https://www.blood.co.uk/why-give-blood/blood-types/"
+          }
+        },
+        {
+          "h2": "فصائل الدم والأبناء: ما فصيلة الطفل المتوقعة؟",
+          "paras": [
+            "يأخذ الطفل من كل واحد من والديه نسخة واحدة من جين الفصيلة. النسختان A وB ظاهرتان، والنسخة O متنحية، أي أنها لا تظهر إلا إذا اجتمعت نسختان منها. لذلك قد يحمل صاحب الفصيلة A نسخة O مخفية ولا يعرف بها، ويورثها لأبنائه.",
+            "مثال من الحياة: أب فصيلته A وأم فصيلتها A ولهما طفل فصيلته O. هذا طبيعي تماما إذا كان كل منهما يحمل نسخة O مخفية، واحتماله الربع في كل حمل. ومثال آخر: أم O وأب AB، أبناؤهما A أو B، ولا يتوقع أن يكون أحدهم O أو AB. فاختلاف فصيلة الطفل عن والديه معا ليس غريبا.",
+            "ينطبق الأمر نفسه على الموجب والسالب. فالسالب متنح، ولذلك قد ينجب أبوان موجبان طفلا سالبا إذا حمل كل منهما نسخة سالبة. أما الأبوان السالبان فيتوقع أن يكون أبناؤهما سالبين، مع استثناءات نادرة جدا سببها أشكال ضعيفة من D."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "جدول فصائل الأبناء حسب فصيلة الوالدين",
+            "head": ["فصيلة الوالدين", "الأبناء المحتملون", "غير متوقع عادة"],
+            "rows": [
+              ["O + O", "O", "A وB وAB"],
+              ["O + A", "O أو A", "B وAB"],
+              ["O + B", "O أو B", "A وAB"],
+              ["O + AB", "A أو B", "O وAB"],
+              ["A + A", "A أو O", "B وAB"],
+              ["B + B", "B أو O", "A وAB"],
+              ["A + B", "جميع الفصائل", "لا شيء"],
+              ["A + AB", "A أو B أو AB", "O"],
+              ["B + AB", "A أو B أو AB", "O"],
+              ["AB + AB", "A أو B أو AB", "O"]
+            ]
+          }
+        },
+        {
+          "h2": "فصيلة الابن لا تطابق الجدول: ماذا يعني ذلك؟",
+          "paras": [
+            "لا تتعجل في الاستنتاج. أول سبب يجب استبعاده هو الخطأ: فصيلة سجلت خطأ قبل سنوات، أو ورقة تبدلت، أو فصيلة يتذكرها أحد الوالدين من الجيش أو من رخصة القيادة ولم تفحص من جديد. كما أن فصيلة المولود في أيامه الأولى قد يصعب تحديدها، وقد يحتاج الأمر إلى إعادة الفحص لاحقا.",
+            "وهناك أيضا أسباب وراثية نادرة. في النمط المعروف باسم cis AB تنتقل علامتا A وB معا من أحد الوالدين، فتظهر فصائل لا يتوقعها الجدول. وفي فصيلة بومباي النادرة يبدو الشخص من فصيلة O في الفحص العادي، مع أنه قد يحمل جين A أو B ويورثه لأبنائه.",
+            "لهذا لا تصلح فصيلة الدم دليلا لإثبات النسب، ولا يجوز أن يبنى عليها اتهام. الخطوة الأولى هي إعادة تحديد الفصيلة للوالدين والطفل في مختبر موثوق، ثم سؤال طبيب أمراض الدم أو الوراثة إذا بقيت النتيجة غير مفهومة."
+          ]
+        },
+        {
+          "h2": "الأم سالبة والأب موجب، والأم O: ما الذي يحتاج إلى متابعة؟",
+          "paras": [
+            "عندما تكون الأم سالبة والجنين موجبا، قد يصنع جسمها أجساما مضادة بعد أن تصل إليه كمية من دم الجنين، وغالبا ما يحدث ذلك عند الولادة. لا يتأثر الحمل الأول في العادة، لكن الحمل التالي بجنين موجب قد يصاب بفقر دم ويرقان شديد. حقنة Anti D تمنع تكون هذه الأجسام في معظم الحالات إذا أعطيت في وقتها، لكنها لا تزيلها بعد أن تتكون.",
+            "إذا كنت سالبة، فاطلبي تحليل الأجسام المضادة في أول زيارة للحمل. وأخبري الطبيبة سريعا، خلال 72 ساعة، بأي نزف أو إجهاض أو إصابة في البطن، واسألي قبل الخروج من المستشفى بعد الولادة عن فصيلة المولود وعن الحقنة. وتجدين التفاصيل والمواعيد في مقالنا عن فصيلة الدم السالبة والحمل.",
+            "أما الأم O والجنين A أو B، فقد يصاب المولود بيرقان. في دراسة صينية نشرت عام 2026 شملت أكثر من 47 ألف مولود، شخص مرض انحلال الدم بسبب ABO لدى 11 بالمئة من المواليد A لأمهات O، ولدى 15 بالمئة من المواليد B. وكانت الحالات الشديدة بين 1 و2 بالمئة تقريبا. لا توجد حقنة تمنعه، لكن علاجه معروف إذا اكتشف مبكرا، وقد تختلف النسب في بلادنا."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "bad",
+            "title": "اطلبوا الرعاية العاجلة في هذه الحالات",
+            "items": [
+              "اصفرار المولود في أول 24 ساعة من عمره، أو اصفرار يزداد أو يمتد إلى الساقين",
+              "مولود أصفر خامل أو لا يرضع أو يصعب إيقاظه",
+              "حامل سالبة الفصيلة لديها نزف أو ضربة على البطن أو نقص في حركة الجنين",
+              "حمى أو قشعريرة أو ألم في الظهر أو الصدر أو ضيق نفس أثناء نقل الدم أو بعده: أبلغوا الممرض فورا",
+              "بول داكن أو اصفرار في الأيام التالية لنقل الدم"
+            ]
+          }
+        },
+        {
+          "h2": "ما الفحص المهم قبل الزواج إذا لم تكن الفصيلة هي المشكلة؟",
+          "paras": [
+            "الفحص الذي قد يغير حياة الأسرة فعلا هو فحص الثلاسيميا وفقر الدم المنجلي. هذه أمراض دم وراثية لا علاقة لها بكون الفصيلة A أو B، ولا يكشفها تحديد الفصيلة. وقد يكون الشخص حاملا للصفة وهو سليم تماما ولا يعرف، ولا يظهر ذلك إلا بصورة الدم وفصل خضاب الدم (Hb electrophoresis).",
+            "إذا كان الخاطبان كلاهما حاملين للصفة نفسها، فاحتمال إصابة الطفل هو الربع في كل حمل، مهما كانت فصيلة دم كل منهما. وإذا كان أحدهما فقط حاملا، فلا يتوقع أن يصاب الأبناء بالمرض، وقد يحمل بعضهم الصفة. النتيجة هنا تستحق جلسة استشارة وراثية هادئة قبل اتخاذ القرار.",
+            "يهم هذا الأمر أكثر عند زواج الأقارب، لأن احتمال أن يحمل الاثنان الجين نفسه أعلى. وتطلب دول عربية عديدة الفحص قبل الزواج رسميا، لكن التحاليل المشمولة تختلف من بلد إلى آخر. فاسأل المختبر تحديدا: هل يشمل الفحص الثلاسيميا والمنجلي، أم يقتصر على فصيلة الدم والأمراض المعدية؟"
+          ],
+          "visual": {
+            "type": "table",
+            "title": "تحديد الفصيلة أم فحص أمراض الدم الوراثية؟",
+            "head": ["السؤال", "فصيلة الدم", "فحص الثلاسيميا والمنجلي"],
+            "rows": [
+              ["ماذا يكشف؟", "A وB وO والريسوس", "حمل صفة مرض وراثي"],
+              ["هل يؤثر في صحة الأبناء؟", "نادرا، والوقاية متوفرة", "نعم، إذا حمل الاثنان الصفة"],
+              ["ما الخطوة التالية؟", "متابعة الأم السالبة في الحمل", "استشارة وراثية قبل القرار"]
+            ]
+          }
+        },
+        {
+          "h2": "فصائل الدم النادرة بالترتيب في بلادنا",
+          "paras": [
+            "أندر الفصائل الثماني المعروفة في الدراسات المنشورة من منطقتنا هي AB سالب، تليها عادة B سالب. في دراسة مصرية نشرت عام 2007 شملت 102,244 متبرعا، بلغت نسبة AB سالب 0.7 بالمئة، وB سالب 1.8 بالمئة، وO سالب 2.3 بالمئة، وA سالب 2.7 بالمئة. وكانت A موجب الأكثر انتشارا بنسبة 33.6 بالمئة.",
+            "يختلف الترتيب بين البلدان. في الأردن شملت دراسة نشرت عام 2020 أكثر من 365 ألف متبرع، وكانت O بنسبة 37.4 بالمئة وA بنسبة 36.8 بالمئة، والسالب 11.3 بالمئة. وفي السعودية، في دراسة عام 2026 على 6,188 متبرعا، كانت O الأكثر انتشارا بنسبة 48.2 بالمئة. وفي دراسة من إقليم كردستان العراق على أكثر من 53 ألف شخص كانت O بنسبة 37.2 بالمئة، والسالب 8.3 بالمئة.",
+            "معظم هذه الأرقام من متبرعين في مدينة أو مركز واحد، فهي تقريبية ولا تمثل كل سكان البلد. ولم نجد دراسة منشورة كافية عن سوريا لنذكر لها رقما. وهناك فصائل أندر بكثير من AB سالب، مثل فصيلة بومباي. إذا كانت فصيلتك سالبة أو نادرة، فاحتفظ ببطاقة تثبتها، وسجل نفسك لدى بنك الدم القريب."
+          ],
+          "visual": {
+            "type": "bar",
+            "title": "فصائل الدم لدى المتبرعين في مصر، من الأندر إلى الأكثر",
+            "unit": "%",
+            "items": [
+              {"label": "AB-", "value": 0.7, "tone": "bad"},
+              {"label": "B-", "value": 1.8, "tone": "bad"},
+              {"label": "O-", "value": 2.3, "tone": "warn"},
+              {"label": "A-", "value": 2.7, "tone": "warn"},
+              {"label": "AB+", "value": 9.3, "tone": "info"},
+              {"label": "B+", "value": 22, "tone": "good"},
+              {"label": "O+", "value": 27.5, "tone": "good"},
+              {"label": "A+", "value": 33.6, "tone": "good"}
+            ],
+            "source": "Eissa SA et al, Journal of the Egyptian National Cancer Institute, 2007",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/18839037/"
+          }
+        },
+        {
+          "h2": "حمية فصيلة الدم والشخصية: هل لهما أساس علمي؟",
+          "paras": [
+            "تقول حمية فصيلة الدم إن لكل فصيلة طعاما يناسبها. اختبر باحثون في تورنتو هذه الفكرة على 1,455 شخصا في دراسة نشرت عام 2014 في مجلة PLOS ONE. ارتبطت بعض هذه الحميات بمؤشرات صحية أفضل، لكن الارتباط كان نفسه مهما كانت فصيلة الشخص. أي أن الفائدة المحتملة تأتي من نوع الطعام نفسه، ولا علاقة لها بالفصيلة.",
+            "وتنتشر أيضا جداول تربط الفصيلة بالطباع وبنجاح الزواج. حلل باحث ياباني استطلاعات شملت أكثر من 10 آلاف شخص في اليابان والولايات المتحدة ونشر النتائج عام 2014. لم تختلف الإجابات بين الفصائل اختلافا يذكر في 65 سؤالا من 68، وفسرت الفصيلة أقل من 0.3 بالمئة من الفروق في الشخصية. ووجدت دراسة يابانية أخرى ارتباطا ضعيفا بسمة واحدة، ووصف مؤلفوها النتيجة بأنها أولية.",
+            "الخلاصة أن فصيلة الدم معلومة طبية مفيدة عند نقل الدم وفي الحمل، ولا تصلح لاختيار شريك الحياة أو نظام الطعام. احتفظ بنتيجة مؤكدة لفصيلتك، واعمل الفحص قبل الزواج كاملا، واسأل الطبيب عن أي نتيجة لا تفهمها. هذا المقال للتوعية ولا يغني عن الطبيب أو المختبر."
+          ]
+        }
+      ],
+      "tie": "احفظ فصيلة دمك ونتيجة الفحص قبل الزواج في تطبيق صحتك لتجدها عند الحاجة في المستشفى أو عند التخطيط للحمل. ويبقى على المستشفى أن يعيد فحص الفصيلة قبل أي نقل دم.",
+      "faqs": [
+        {"q": "ما فصائل الدم التي لا تتوافق للزواج؟", "a": "لا توجد فصائل دم تمنع الزواج أو الإنجاب. الحالة التي تحتاج إلى متابعة هي زوجة سالبة وزوج موجب، وتعطى فيها حقنة Anti D أثناء الحمل وبعد الولادة بحسب رأي الطبيبة. وفحص الثلاسيميا وفقر الدم المنجلي أهم من مقارنة الفصيلتين."},
+        {"q": "هل تشابه فصيلة الدم بين الزوجين يضر الأبناء؟", "a": "لا. تشابه الفصيلة لا يعني قرابة وراثية ولا يزيد وحده احتمال الأمراض. ما يزيد الاحتمال هو أن يحمل الزوجان جين المرض نفسه، وهذا أكثر احتمالا عند الأقارب ويكشف بفحوص أخرى."},
+        {"q": "ما فصيلة الدم التي تعطي جميع الفصائل؟", "a": "في كريات الدم الحمراء هي O سالب، ولذلك تستعمل في الطوارئ عندما لا تكون فصيلة المريض معروفة. أما في البلازما ففصيلة AB هي التي تناسب جميع الفصائل. وفي كل الأحوال يجري بنك الدم اختبار التوافق متى سمح الوقت."},
+        {"q": "هل يمكن أن يكون الابن O والأب والأم A؟", "a": "نعم، إذا كان كل من الوالدين يحمل نسخة O مخفية. احتمال ذلك الربع في كل حمل. وينطبق الأمر نفسه على والدين فصيلتهما B، أو أحدهما A والآخر B."},
+        {"q": "هل يمكن أن ينجب أبوان موجبان طفلا سالبا؟", "a": "نعم. الصفة السالبة متنحية، وقد يحملها الأب والأم دون أن تظهر عليهما. إذا حملها الاثنان فاحتمال أن يكون الطفل سالبا هو الربع في كل حمل."},
+        {"q": "ما أندر فصيلة دم؟", "a": "بين الفصائل الثماني الشائعة تعد AB سالب الأندر في الدراسات المنشورة من منطقتنا، وبلغت 0.7 بالمئة لدى متبرعين في مصر. وهناك فصائل أندر منها بكثير، مثل فصيلة بومباي، ويحتاج أصحابها إلى دم خاص من بنك الدم."},
+        {"q": "هل تثبت فصيلة الدم النسب؟", "a": "لا. قد لا تطابق الفصيلة الجدول بسبب خطأ في الفحص أو التسجيل، أو بسبب أنماط وراثية نادرة. الخطوة الأولى هي إعادة الفحص في مختبر موثوق، ثم سؤال طبيب مختص إذا بقيت النتيجة غير مفهومة."},
+        {"q": "هل حمية فصيلة الدم صحيحة؟", "a": "لا يوجد دليل مقنع عليها. في دراسة على 1,455 شخصا لم تتغير نتائج هذه الحميات عندما طابقت فصيلة الشخص. اختر طعاما متوازنا يناسب صحتك، واستشر الطبيب إذا كان لديك مرض مزمن."}
+      ]
+    },
+    "en": {
+      "title": "Blood Types Chart: Donation, Marriage and Children",
+      "desc": "Blood type charts for donation, marriage and children: who can give to whom, a child's possible groups, whether couples need to match, and the rarest types.",
+      "keywords": "blood type compatibility chart, blood types and marriage, blood group compatibility for marriage, child blood type from parents, who can donate blood to whom, rarest blood types in order, O negative universal donor, blood type diet",
+      "h1": "Blood types: who can give to whom, and what they mean for marriage and children",
+      "takeaways": [
+        "No combination of two blood types is a reason not to marry or have children.",
+        "The one pairing that needs follow-up is an Rh negative mother and an Rh positive father, and a preventive injection, anti-D, exists for it.",
+        "Screening for thalassaemia and sickle cell before marriage matters far more than comparing blood types.",
+        "For red cells, O negative can be given to every type and AB positive can receive from every type.",
+        "There is no convincing evidence for the blood type diet or for linking blood type to personality."
+      ],
+      "sections": [
+        {
+          "h2": "Do blood types need to match for marriage?",
+          "paras": [
+            "No. There are no two blood types that should not marry, whether they are the same or different. Blood type compatibility is a matter for transfusion and organ transplants. It does not measure how a marriage will go or whether a couple can have children. The table below shows what each pairing really means.",
+            "The one pairing that deserves attention is a wife who is negative and a husband who is positive, because the baby may be positive. This does not rule out marriage or pregnancy. It means the wife should tell her doctor from the start of pregnancy so that she can have the anti-D injection at the right time. A positive wife with a negative husband does not need that injection.",
+            "Families in the region often worry when they see two different blood types on the engagement papers, or worry because the two are the same. Neither is a reason for concern. Sharing a blood type does not mean you are genetically related, and on its own it does not raise the chance of having an ill child."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Blood types and marriage",
+            "head": ["Wife", "Husband", "Reason not to marry?", "What pregnancy needs"],
+            "rows": [
+              ["Positive", "Positive", "No", "Routine care"],
+              ["Positive", "Negative", "No", "Routine care"],
+              ["Negative", "Negative", "No", "Tell the doctor both types so they can be confirmed"],
+              ["Negative", "Positive", "No", "Antibody test and anti-D at the right times"],
+              ["O", "A, B or AB", "No", "Watch the newborn for jaundice"]
+            ]
+          }
+        },
+        {
+          "h2": "What do A, B, AB, O, positive and negative mean?",
+          "paras": [
+            "Your blood group describes markers on the surface of your red blood cells. If you have marker A you are type A, if you have B you are type B, if you have both you are AB, and if you have neither you are O. The words positive and negative refer to another marker, called D, in the Rh (rhesus) system.",
+            "Your plasma carries antibodies against whichever of A and B you do not have. A person with type O has antibodies to both, and a person with AB has neither. This is why receiving blood from the wrong ABO group can be life-threatening, as NHS Blood and Transplant in the UK explains.",
+            "The D marker differs in one important way. A person who is negative does not usually have antibodies to it from the start. They may make them after positive blood enters the body, through a transfusion or a pregnancy. That is why being negative matters most for women."
+          ]
+        },
+        {
+          "h2": "Who can give blood to whom?",
+          "paras": [
+            "The rule is that a patient should receive red cells that carry no marker foreign to them. So O negative red cells can be given to everyone, while a person who is O negative can receive only O negative. At the other end, a person who is AB positive can receive from everyone, but their red cells can be given only to people who are AB positive.",
+            "This table is about red cells, which are what patients are most often given. For plasma the ABO rule runs the other way: AB plasma suits everyone because it contains no antibodies to A or B, while O plasma is given to people with type O. Platelets have more flexible rules that the blood bank decides.",
+            "Use the table to understand the principle, not to replace the blood bank. Before each transfusion the laboratory checks the patient's type again, looks for other antibodies and runs a crossmatch, because there are many blood group systems besides ABO and Rh. Do not accept a transfusion somewhere that skips these steps, and do not rely on a type written on an identity card or remembered from years ago."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Red cell donation compatibility",
+            "head": ["Type", "Can give to", "Can receive from"],
+            "rows": [
+              ["O-", "All types", "O-"],
+              ["O+", "O+, A+, B+, AB+", "O+, O-"],
+              ["A-", "A-, A+, AB-, AB+", "A-, O-"],
+              ["A+", "A+, AB+", "A+, A-, O+, O-"],
+              ["B-", "B-, B+, AB-, AB+", "B-, O-"],
+              ["B+", "B+, AB+", "B+, B-, O+, O-"],
+              ["AB-", "AB-, AB+", "AB-, A-, B-, O-"],
+              ["AB+", "AB+", "All types"]
+            ],
+            "source": "NHS Blood and Transplant: Blood types",
+            "source_url": "https://www.blood.co.uk/why-give-blood/blood-types/"
+          }
+        },
+        {
+          "h2": "What blood type will the children have?",
+          "paras": [
+            "A child receives one copy of the blood type gene from each parent. The A and B copies both show, while the O copy is recessive, meaning it shows only when there are two of them. A person with type A may therefore carry a hidden O copy without knowing it, and pass it on.",
+            "Here is an example. A father and mother are both type A and their child is type O. This is completely normal if each parent carries a hidden O copy, and the chance is one in four in each pregnancy. In another family the mother is O and the father is AB. Their children will be A or B, and none is expected to be O or AB. A child whose type differs from both parents is not unusual.",
+            "The same applies to positive and negative. Negative is recessive, so two positive parents can have a negative child if each carries a negative copy. Two negative parents are expected to have negative children, with very rare exceptions caused by weak forms of D."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Children's blood types by parents",
+            "head": ["Parents", "Possible children", "Not normally expected"],
+            "rows": [
+              ["O + O", "O", "A, B, AB"],
+              ["O + A", "O or A", "B, AB"],
+              ["O + B", "O or B", "A, AB"],
+              ["O + AB", "A or B", "O, AB"],
+              ["A + A", "A or O", "B, AB"],
+              ["B + B", "B or O", "A, AB"],
+              ["A + B", "Any type", "None"],
+              ["A + AB", "A, B or AB", "O"],
+              ["B + AB", "A, B or AB", "O"],
+              ["AB + AB", "A, B or AB", "O"]
+            ]
+          }
+        },
+        {
+          "h2": "What if a child's blood type does not fit the chart?",
+          "paras": [
+            "Do not jump to conclusions. The first thing to rule out is a mistake: a type recorded wrongly years ago, a mixed-up report, or a type a parent remembers from military service or a driving licence and never had checked again. A baby's type can also be hard to read in the first days of life and may need repeating later.",
+            "There are rare genetic reasons too. In a pattern called cis-AB, the A and B markers are passed on together by one parent, which produces types the chart does not predict. In the rare Bombay type, a person looks like type O on an ordinary test but may carry an A or B gene and pass it to their children.",
+            "For these reasons blood type cannot be used to prove who a child's parents are, and no accusation should ever be based on it. The first step is to repeat the blood type for both parents and the child at a reliable laboratory. If the result still makes no sense, ask a blood or genetics specialist."
+          ]
+        },
+        {
+          "h2": "Negative mother and positive father, or a type O mother: what needs follow-up?",
+          "paras": [
+            "When the mother is negative and the baby is positive, her body may make antibodies after some of the baby's blood reaches it, most often at birth. The first pregnancy is not usually affected, but a later positive baby can develop anaemia and severe jaundice. The anti-D injection prevents these antibodies in most cases when it is given on time. It cannot remove them once they have formed.",
+            "If you are negative, ask for an antibody test at your first pregnancy visit. Tell your doctor quickly, within 72 hours, about any bleeding, miscarriage or injury to your tummy, and before you leave hospital after the birth ask about the baby's type and the injection. Our article on Rh negative blood in pregnancy covers the details and the timing.",
+            "When the mother is O and the baby is A or B, the newborn may develop jaundice. In a Chinese study published in 2026 covering more than 47,000 newborns, haemolytic disease caused by ABO was diagnosed in 11 percent of type A babies born to type O mothers and in 15 percent of type B babies. Severe cases were roughly 1 to 2 percent. No injection prevents it, but it is treatable when found early, and the figures may differ in our region."
+          ],
+          "visual": {
+            "type": "callout",
+            "tone": "bad",
+            "title": "Get urgent care if",
+            "items": [
+              "A newborn turns yellow in the first 24 hours, or the yellow colour deepens or reaches the legs",
+              "A yellow baby is limp, will not feed or is hard to wake",
+              "An Rh negative pregnant woman has bleeding, a blow to the tummy or feels the baby moving less",
+              "There is fever, shivering, back or chest pain or breathlessness during or after a transfusion: tell the nurse at once",
+              "Urine turns dark or the skin turns yellow in the days after a transfusion"
+            ]
+          }
+        },
+        {
+          "h2": "Which test before marriage really matters?",
+          "paras": [
+            "The test that can truly change a family's life is screening for thalassaemia and sickle cell disease. These are inherited blood disorders that have nothing to do with being type A or B, and a blood type test does not find them. A person can carry the trait, feel perfectly well and not know it. It shows only on a blood count and a haemoglobin test (Hb electrophoresis).",
+            "If both partners carry the same trait, the chance of an affected child is one in four in each pregnancy, whatever their blood types. If only one of them carries it, the children are not expected to have the disease, though some may carry the trait. A result like this deserves an unhurried genetic counselling session before any decision.",
+            "It matters even more in cousin marriage, because the chance that both partners carry the same gene is higher. Many Arab countries require premarital screening by law, but the tests included differ from country to country. Ask the laboratory directly whether the package covers thalassaemia and sickle cell, or only blood type and infections."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Blood type test or inherited blood disorder screening?",
+            "head": ["Question", "Blood type", "Thalassaemia and sickle cell screening"],
+            "rows": [
+              ["What does it find?", "A, B, O and Rh", "Whether you carry an inherited disease"],
+              ["Does it affect the children's health?", "Rarely, and prevention exists", "Yes, if both partners are carriers"],
+              ["What comes next?", "Follow-up for a negative mother in pregnancy", "Genetic counselling before deciding"]
+            ]
+          }
+        },
+        {
+          "h2": "What are the rarest blood types in our region?",
+          "paras": [
+            "Of the eight familiar types, AB negative is the rarest in published studies from the region, usually followed by B negative. In an Egyptian study published in 2007 covering 102,244 donors, AB negative made up 0.7 percent, B negative 1.8 percent, O negative 2.3 percent and A negative 2.7 percent. A positive was the most common at 33.6 percent.",
+            "The order varies between countries. In Jordan, a study published in 2020 covered more than 365,000 donors and found type O in 37.4 percent and type A in 36.8 percent, with 11.3 percent negative. In Saudi Arabia, a 2026 study of 6,188 donors found O to be the most common at 48.2 percent. A study of more than 53,000 people in the Kurdistan Region of Iraq found O in 37.2 percent, with 8.3 percent negative.",
+            "Most of these figures come from donors in one city or centre, so they are approximate and do not represent a whole country. We did not find a published study of Syria good enough to quote a number. Some types are far rarer than AB negative, such as the Bombay type. If you are negative or have a rare type, keep a card that proves it and register with your nearest blood bank."
+          ],
+          "visual": {
+            "type": "bar",
+            "title": "Blood types among donors in Egypt, rarest first",
+            "unit": "%",
+            "items": [
+              {"label": "AB-", "value": 0.7, "tone": "bad"},
+              {"label": "B-", "value": 1.8, "tone": "bad"},
+              {"label": "O-", "value": 2.3, "tone": "warn"},
+              {"label": "A-", "value": 2.7, "tone": "warn"},
+              {"label": "AB+", "value": 9.3, "tone": "info"},
+              {"label": "B+", "value": 22, "tone": "good"},
+              {"label": "O+", "value": 27.5, "tone": "good"},
+              {"label": "A+", "value": 33.6, "tone": "good"}
+            ],
+            "source": "Eissa SA et al, Journal of the Egyptian National Cancer Institute, 2007",
+            "source_url": "https://pubmed.ncbi.nlm.nih.gov/18839037/"
+          }
+        },
+        {
+          "h2": "Is there any science behind the blood type diet or personality?",
+          "paras": [
+            "The blood type diet claims that each type has foods that suit it. Researchers in Toronto tested the idea in 1,455 people, in a study published in PLOS ONE in 2014. Some of these diets were linked to better health markers, but the link was the same whatever the person's blood type. Any benefit seems to come from the food itself and has nothing to do with the type.",
+            "Charts linking blood type to character and to a happy marriage are also popular. A Japanese researcher analysed surveys of more than 10,000 people in Japan and the United States and published the results in 2014. In 65 of 68 questions the answers did not differ meaningfully between types, and blood type explained less than 0.3 percent of the differences in personality. Another Japanese study found a weak link with a single trait, and its authors called the result preliminary.",
+            "Your blood type is useful medical information for transfusion and pregnancy. It is no guide to choosing a partner or a diet. Keep a confirmed result, have the full premarital screening, and ask a doctor about any result you do not understand. This article is for education and does not replace a doctor or a laboratory."
+          ]
+        }
+      ],
+      "tie": "Save your blood type and your premarital test results in the Sihtak app so they are to hand in hospital or when you plan a pregnancy. The hospital must still check your type again before any transfusion.",
+      "faqs": [
+        {"q": "Which blood types are not compatible for marriage?", "a": "None. No combination of blood types prevents marriage or having children. The pairing that needs follow-up is a negative wife and a positive husband, where anti-D injections are given during pregnancy and after birth as the doctor advises. Screening for thalassaemia and sickle cell matters more than comparing blood types."},
+        {"q": "Is it harmful for the children if both parents have the same blood type?", "a": "No. Sharing a blood type does not mean you are related and does not by itself raise the risk of disease. What raises the risk is both parents carrying the same disease gene, which is more likely between relatives and is found by other tests."},
+        {"q": "Which blood type can give to everyone?", "a": "For red cells it is O negative, which is why it is used in emergencies when a patient's type is not known. For plasma, type AB suits everyone. The blood bank still runs a crossmatch whenever there is time."},
+        {"q": "Can two type A parents have a type O child?", "a": "Yes, if each parent carries a hidden O copy. The chance is then one in four in each pregnancy. The same can happen with two type B parents, or with one type A and one type B parent."},
+        {"q": "Can two positive parents have a negative child?", "a": "Yes. The negative trait is recessive, so both parents can carry it without showing it. If both carry it, the chance of a negative child is one in four in each pregnancy."},
+        {"q": "What is the rarest blood type?", "a": "Of the eight common types, AB negative is the rarest in published studies from the region, at 0.7 percent of donors in Egypt. Some types are far rarer, such as the Bombay type, and people who have them need specially matched blood from a blood bank."},
+        {"q": "Can blood type prove who a child's parents are?", "a": "No. A type may not fit the chart because of a testing or recording mistake, or because of rare inherited patterns. The first step is to repeat the test at a reliable laboratory, then ask a specialist if the result still makes no sense."},
+        {"q": "Does the blood type diet work?", "a": "There is no convincing evidence for it. In a study of 1,455 people, the effects of these diets did not change when they matched the person's blood type. Choose a balanced diet that suits your health, and ask your doctor if you have a long-term condition."}
+      ]
+    }
+  }
+}
