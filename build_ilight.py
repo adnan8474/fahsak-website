@@ -33,7 +33,8 @@ T = {
   how_h="كيف يعمل الضوء", how_p="تمتص صبغة الشعرة الداكنة ومضة الضوء فتتحول إلى حرارة عند الجذر، فيتباطأ نموها. اختاري لون الشعر ثم أطلقي ومضة لتري الفرق.",
   hair=["أسود", "بني", "أشقر فاتح", "أحمر", "أبيض"], fire="أطلقي ومضة", hair_l="لون الشعر",
   good="الصبغة الداكنة تمتص الضوء، فتصل الحرارة إلى الجذر.", bad="صبغة هذا الشعر قليلة، فلا يمتص ما يكفي من الضوء. لا ننصحك بالجهاز.",
-  idle="اختاري لوناً ثم اضغطي الزر.", sess="مع تكرار الجلسات", s0="البداية", s1="بعد جلسات متكررة", sess_n="رسم توضيحي للفكرة، ولا يمثل نتيجة مقاسة. تختلف النتائج من شخص إلى آخر.",
+  done="مع تكرار الجلسات يخفّ الشعر وتبدو المسام أضيق.",
+  idle="اختاري لوناً ثم اضغطي الزر، وكرّري الومضة.", sess="مع تكرار الجلسات", s0="البداية", s1="بعد جلسات متكررة", sess_n="رسم توضيحي للفكرة، ولا يمثل نتيجة مقاسة. تختلف النتائج من شخص إلى آخر.",
   skin_alt="رسم لمقطع في الجلد يصل فيه الضوء من الجهاز إلى جذر الشعرة",
   cmp_h="Classic أو Deluxe", cmp_p="كلاهما بعدد الومضات نفسه وبخمسة مستويات. Deluxe أعلى طاقة بقليل، وله شاشة.",
   c_sub="مؤشرات ضوئية تبيّن مستوى الطاقة.", d_sub="شاشة تعرض عدد الومضات ومستوى الطاقة.",
@@ -75,7 +76,8 @@ T = {
   how_h="How the light works", how_p="Pigment in dark hair absorbs the flash and turns it into heat at the root, which slows growth. Choose a hair colour, then fire a flash to see the difference.",
   hair=["Black", "Brown", "Light blonde", "Red", "White"], fire="Fire a flash", hair_l="Hair colour",
   good="Dark pigment absorbs the light, so the heat reaches the root.", bad="This hair has little pigment, so it does not absorb enough light. We do not recommend the device.",
-  idle="Choose a colour, then press the button.", sess="As sessions repeat", s0="At the start", s1="After repeated sessions", sess_n="An illustration of the idea, not a measured result. Results differ from person to person.",
+  done="As sessions repeat, there is less hair and pores look smaller.",
+  idle="Choose a colour, press the button, then flash again.", sess="As sessions repeat", s0="At the start", s1="After repeated sessions", sess_n="An illustration of the idea, not a measured result. Results differ from person to person.",
   skin_alt="Drawing of a section of skin with light from the device reaching the hair root",
   cmp_h="Classic or Deluxe", cmp_p="Both have the same number of flashes and five levels. Deluxe gives slightly more energy and has a screen.",
   c_sub="Indicator lights show the energy level.", d_sub="A screen shows the flash count and the energy level.",
@@ -113,7 +115,7 @@ HAIR = ["#1E1714", "#5A3A24", "#E3CC8E", "#C4591F", "#D9DBDD"]
 SKIN = ["#FBE9DD", "#F5D9BF", "#EABF9C", "#CF9468", "#9C6242", "#583425"]
 WA_SVG = '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.900 2.900 0 0 0-.9 2.200 5 5 0 0 0 1.100 2.700 11.500 11.500 0 0 0 4.400 3.900c1.600.7 2.300.8 3.100.6a2.600 2.600 0 0 0 1.700-1.200 2.100 2.100 0 0 0 .2-1.200c-.1-.1-.3-.2-.5-.3z"/></svg>'
 
-PAGE_V = "2026122802"
+PAGE_V = "2026122803"
 
 
 def head(lang, t):
@@ -186,7 +188,7 @@ def page(lang, articles):
     specs = "".join(f"<li><b>{n}</b> {e(l)}</li>" for n, l in t["spec"])
     by = {a["slug"]: a for a in articles}
     more = "".join(f'<li><a href="{pre}/articles/{s}/">{e(headline(by[s], lang))}</a></li>' for s in MORE if s in by)
-    data = dict(good=t["good"], bad=t["bad"], idle=t["idle"], wait=t["wait"], yes=t["v_yes"], care=t["v_care"], hair=t["v_hair"], skin=t["v_skin"], cond=t["v_cond"],
+    data = dict(done=t["done"], good=t["good"], bad=t["bad"], idle=t["idle"], wait=t["wait"], yes=t["v_yes"], care=t["v_care"], hair=t["v_hair"], skin=t["v_skin"], cond=t["v_cond"],
                 msg=t["msg"], mModel=t["m_model"], mCity=t["m_city"], fit=t["m_fit"], wa=WA)
     device = lambda k, w, h, alt, extra="": f'<img src="{IMG}{k}.webp" width="{w}" height="{h}" alt="{e(alt, True)}"{extra}>'
     H = [head(lang, t), f"""<body class="il">
