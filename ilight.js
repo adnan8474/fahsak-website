@@ -82,7 +82,7 @@
   if (window.IntersectionObserver) {
     if (!calm) { var v = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { var p = x.target.play(); if (p) p.catch(function () {}); } else x.target.pause(); }); }, { threshold: .4 }); $$('.il-steps video').forEach(function (x) { v.observe(x); }); }
     var bar = $('.il-bar'), seen = {}, o = new IntersectionObserver(function (es) { es.forEach(function (x) { seen[x.target.className] = x.isIntersecting; }); bar.classList.toggle('on', !Object.keys(seen).some(function (k) { return seen[k]; })); });
-    [$('.il-hero'), $('.il-buy'), $('.il-check')].forEach(function (x) { o.observe(x); });
+    [$('.il-hero'), $('.il-lab'), $('#fire'), $('.il-buy'), $('.il-check')].forEach(function (x) { o.observe(x); });
   }
 
   // count contact taps by button, never by answer

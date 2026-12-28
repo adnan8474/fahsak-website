@@ -113,7 +113,7 @@ HAIR = ["#1E1714", "#5A3A24", "#E3CC8E", "#C4591F", "#D9DBDD"]
 SKIN = ["#FBE9DD", "#F5D9BF", "#EABF9C", "#CF9468", "#9C6242", "#583425"]
 WA_SVG = '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.900 2.900 0 0 0-.9 2.200 5 5 0 0 0 1.100 2.700 11.500 11.500 0 0 0 4.400 3.900c1.600.7 2.300.8 3.100.6a2.600 2.600 0 0 0 1.700-1.200 2.100 2.100 0 0 0 .2-1.200c-.1-.1-.3-.2-.5-.3z"/></svg>'
 
-PAGE_V = "2026122801b"
+PAGE_V = "2026122802"
 
 
 def head(lang, t):
@@ -218,7 +218,7 @@ def page(lang, articles):
 
     <section class="il-how" id="how"><div class="il-wrap il-how-in">
       <div class="il-lab">
-        <svg id="skin" viewBox="0 0 640 520" role="img" aria-label="{e(t['skin_alt'], True)}"></svg>
+        <svg id="skin" preserveAspectRatio="xMidYMid slice" viewBox="0 0 640 520" role="img" aria-label="{e(t['skin_alt'], True)}"></svg>
       </div>
       <div class="il-how-copy">
         <h2>{e(t['how_h'])}</h2><p>{e(t['how_p'])}</p>
