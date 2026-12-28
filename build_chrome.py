@@ -255,7 +255,17 @@ SCRIPT_BLOCK = """  <script>
 """
 
 
-def footer(lang):
+# Pages whose footer leaves out the maker and company lines (Adnan, 28 Dec 2026):
+# the iLight page, the Skin and hair section, and the articles published with them.
+NO_CREDIT = {
+    "blood-types-marriage-compatibility", "dark-underarms-inner-thighs", "excess-facial-hair-women",
+    "home-laser-hair-removal-guide", "home-pregnancy-test-when", "ingrown-hairs-guide",
+    "ipl-vs-laser-difference", "keratosis-pilaris-guide", "laser-hair-removal-pregnancy",
+    "laser-hair-removal-sessions", "shaving-waxing-sugaring-compared", "skin-hair",
+}
+
+
+def footer(lang, credit=True):
     """Footer carries a topic column: it is the site-wide internal link mesh
     that pushes authority from the homepage down into every category."""
     o = L[lang]
@@ -289,6 +299,9 @@ def footer(lang):
            if lang == "ar" else
            [("lab-test-reader", "Lab test reader"), ("pill-reminder", "Pill reminder"), ("family-health", "Family health"), ("download", "Download the app"), ("ilight", "iLight device")])
     landing_links = "".join(f'            <li><a href="{pre}{s}/">{t}</a></li>\n' for s, t in _lp)
+    owner = f"""        <p class="footer-creator" style="font-size:13px;color:var(--text-d);margin-top:6px;"><span>{made}</span> <strong style="color:var(--text-m);">{AUTHOR}</strong></p>
+        <p class="footer-owner" style="font-size:13px;color:var(--text-d);margin-top:4px;"><span>{product}</span> <a href="https://poctify.com" target="_blank" rel="noopener" style="color:var(--text-m);font-weight:600;text-decoration:none;">POCTIFY LTD</a></p>
+""" if credit else ""
     return f"""  <footer class="footer" role="contentinfo">
     <div class="footer-inner">
       <div class="footer-top">
@@ -327,9 +340,7 @@ def footer(lang):
       </div>
       <div class="footer-bottom">
         <p class="footer-copy">{copy}</p>
-        <p class="footer-creator" style="font-size:13px;color:var(--text-d);margin-top:6px;"><span>{made}</span> <strong style="color:var(--text-m);">{AUTHOR}</strong></p>
-        <p class="footer-owner" style="font-size:13px;color:var(--text-d);margin-top:4px;"><span>{product}</span> <a href="https://poctify.com" target="_blank" rel="noopener" style="color:var(--text-m);font-weight:600;text-decoration:none;">POCTIFY LTD</a></p>
-        <p style="font-size:13px;color:var(--text-d);margin-top:4px;">{follow} <a href="https://instagram.com/sihtak_app" style="color:var(--teal);font-weight:600;" target="_blank" rel="noopener">@sihtak_app</a></p>
+{owner}        <p style="font-size:13px;color:var(--text-d);margin-top:4px;">{follow} <a href="https://instagram.com/sihtak_app" style="color:var(--teal);font-weight:600;" target="_blank" rel="noopener">@sihtak_app</a></p>
       </div>
     </div>
   </footer>

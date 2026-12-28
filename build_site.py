@@ -31,7 +31,7 @@ import os, json, datetime
 
 from build_chrome import (
     BASE, SITE, AUTHOR, AUTHOR_URL, OG_IMAGE, PLAY, APPSTORE, L, CATEGORIES,
-    CAT_BY_ID, cat_url, cat_name, fmt_date, e, nav, footer, head, card, jd,
+    CAT_BY_ID, cat_url, cat_name, fmt_date, e, nav, footer, NO_CREDIT, head, card, jd,
     ORG_LD, PERSON_LD, SCRIPT_BLOCK, load_articles,
     load_covers, COVER_HERO, headline,
 )
@@ -393,7 +393,7 @@ def category_page(lang, c, items, counts):
         + '        </div>\n      </section>\n'
         + topic_tiles(lang, counts, active=cid)
         + '    </div>\n  </main>\n'
-        + footer(lang)
+        + footer(lang, cid not in NO_CREDIT)
         + SCRIPT_BLOCK
     )
 

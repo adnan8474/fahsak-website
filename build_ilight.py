@@ -276,7 +276,7 @@ def page(lang, articles):
 """, (f'    <section class="il-more il-wrap"><h2>{e(t["more_h"])}</h2><ul>{more}</ul><p class="il-small">{e(t["more_n"])}</p></section>\n' if more else ""),
     f"""  </main>
   <div class="il-bar">{wa_btn(t, t['ask'], 'bar')}</div>
-{chrome_footer(lang)}
+{chrome_footer(lang, credit=False)}
   <script>window.IL={json.dumps(data, ensure_ascii=False)};</script>
   <script src="/ilight.js?v={PAGE_V}"></script>
 </body>

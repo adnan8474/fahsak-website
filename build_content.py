@@ -16,7 +16,7 @@ import os, json, datetime
 
 from build_chrome import (
     BASE, SITE, AUTHOR, AUTHOR_URL, OG_IMAGE, PLAY, APPSTORE, L, CAT_BY_ID,
-    cat_url, cat_name, fmt_date, e, nav, footer, head, card, jd,
+    cat_url, cat_name, fmt_date, e, nav, footer, NO_CREDIT, head, card, jd,
     ORG_LD, PERSON_LD, SCRIPT_BLOCK, load_articles,
     load_covers, COVER_HERO, COVER_SHARE,
 )
@@ -452,7 +452,7 @@ def page(lang, a, articles):
         + body_html(lang, a, articles)
         + "    </article>\n"
         + related(lang, a, articles)
-        + footer(lang)
+        + footer(lang, a["slug"] not in NO_CREDIT)
         + SCRIPT_BLOCK
     )
 
