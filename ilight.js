@@ -3,11 +3,13 @@
   var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // hero: touching the window fires one flash. A single soft pulse, at most once a second.
-  var win = $('.il-window'), hero = $('.il-hero'), last = 0;
-  win.addEventListener('click', function () {
+  var hero = $('.il-hero'), last = 0;
+  function flash() {
     var n = Date.now(); if (n - last < 1200) return; last = n;
     hero.classList.remove('lit'); void hero.offsetWidth; hero.classList.add('lit');
-  });
+  }
+  $('.il-stage').addEventListener('click', flash);
+  if (!calm) setTimeout(flash, 1100); // one flash on arrival, so the page shows what it does
 
   // skin section
   var svg = $('#skin'), HC = ['#1E1714', '#5A3A24', '#E3CC8E', '#C4591F', '#D9DBDD'], X = [110, 180, 250, 320, 390, 460, 530], thin = [1, .45, .8, 0, .6, .3, .9];
@@ -89,5 +91,21 @@
     try { gtag('event', 'ilight_contact', { button: w }); } catch (e) {}
     try { window.sihtakAI.trackEvent({ name: 'ilight_contact' }, { button: w }); } catch (e) {}
   }); });
-  $('.il-player video').addEventListener('play', function () { try { gtag('event', 'ilight_film'); } catch (e) {} }, { once: true });
+  // film: plays silently while visible; a tap anywhere on it starts it again with sound
+  var film = $('.il-player video'), snd = $('.il-sound'), quiet = true;
+  function counted() { try { gtag('event', 'ilight_film'); } catch (e) {} }
+  film.controls = false; snd.hidden = false;
+  if (!calm && window.IntersectionObserver) {
+    film.muted = true; film.loop = true;
+    new IntersectionObserver(function (es) { es.forEach(function (x) {
+      if (!quiet) return;
+      if (x.isIntersecting) { var p = film.play(); if (p) p.catch(function () {}); } else film.pause();
+    }); }, { threshold: .35 }).observe(film);
+  }
+  snd.addEventListener('click', function () {
+    quiet = false; snd.hidden = true; film.loop = false; film.muted = false; film.controls = true; film.currentTime = 0;
+    var p = film.play(); if (p) p.catch(function () {}); film.focus(); counted();
+  });
+  // short clips: a tap plays or pauses, which is the only way to see them when the device has animation switched off
+  $$('.il-steps video').forEach(function (x) { x.style.cursor = 'pointer'; x.addEventListener('click', function () { if (x.paused) { var p = x.play(); if (p) p.catch(function () {}); } else x.pause(); }); });
 })();

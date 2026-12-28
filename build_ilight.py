@@ -29,7 +29,7 @@ T = {
   h1="ليزر منزلي لتخفيف نمو الشعر",
   sub="ومضات ضوئية على بشرة محلوقة وجافة، في بيتك وفي الوقت الذي يناسبك. يخفّ نموّ الشعر تدريجياً مع تكرار الجلسات.",
   ask="اسألي عن السعر على واتساب", check="هل يناسبني؟", press="المسي نافذة الضوء",
-  film_h="شاهدي iLight", film_p="دقيقة واحدة: من فتح العلبة إلى الومضة.", film_l="تشغيل الفيلم",
+  film_h="شاهدي iLight", film_p="دقيقة واحدة: من فتح العلبة إلى الومضة.", film_l="شغّلي الصوت",
   how_h="كيف يعمل الضوء", how_p="تمتص صبغة الشعرة الداكنة ومضة الضوء فتتحول إلى حرارة عند الجذر، فيتباطأ نموها. اختاري لون الشعر ثم أطلقي ومضة لتري الفرق.",
   hair=["أسود", "بني", "أشقر فاتح", "أحمر", "أبيض"], fire="أطلقي ومضة", hair_l="لون الشعر",
   good="الصبغة الداكنة تمتص الضوء، فتصل الحرارة إلى الجذر.", bad="صبغة هذا الشعر قليلة، فلا يمتص ما يكفي من الضوء. لا ننصحك بالجهاز.",
@@ -71,7 +71,7 @@ T = {
   h1="A home device that reduces hair growth with light",
   sub="Flashes of light on shaved, dry skin, at home and at a time that suits you. Hair growth slows gradually as you repeat the sessions.",
   ask="Ask for the price on WhatsApp", check="Does it suit me?", press="Touch the light window",
-  film_h="See iLight", film_p="One minute, from opening the box to the flash. In Arabic.", film_l="Play the film",
+  film_h="See iLight", film_p="One minute, from opening the box to the flash. In Arabic.", film_l="Play with sound",
   how_h="How the light works", how_p="Pigment in dark hair absorbs the flash and turns it into heat at the root, which slows growth. Choose a hair colour, then fire a flash to see the difference.",
   hair=["Black", "Brown", "Light blonde", "Red", "White"], fire="Fire a flash", hair_l="Hair colour",
   good="Dark pigment absorbs the light, so the heat reaches the root.", bad="This hair has little pigment, so it does not absorb enough light. We do not recommend the device.",
@@ -113,7 +113,7 @@ HAIR = ["#1E1714", "#5A3A24", "#E3CC8E", "#C4591F", "#D9DBDD"]
 SKIN = ["#FBE9DD", "#F5D9BF", "#EABF9C", "#CF9468", "#9C6242", "#583425"]
 WA_SVG = '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.900 2.900 0 0 0-.9 2.200 5 5 0 0 0 1.100 2.700 11.500 11.500 0 0 0 4.400 3.900c1.600.7 2.300.8 3.100.6a2.600 2.600 0 0 0 1.700-1.200 2.100 2.100 0 0 0 .2-1.200c-.1-.1-.3-.2-.5-.3z"/></svg>'
 
-PAGE_V = "2026122801"
+PAGE_V = "2026122801b"
 
 
 def head(lang, t):
@@ -213,7 +213,7 @@ def page(lang, articles):
 
     <section class="il-film il-wrap">
       <div><h2>{e(t['film_h'])}</h2><p>{e(t['film_p'])}</p></div>
-      <div class="il-player"><video src="{IMG}film.mp4" poster="{IMG}film-poster.jpg" width="720" height="1280" preload="none" playsinline controls></video></div>
+      <div class="il-player"><video src="{IMG}film.mp4" poster="{IMG}film-poster.jpg" width="720" height="1280" preload="none" playsinline controls></video><button type="button" class="il-sound" hidden><span>{e(t['film_l'])}</span></button></div>
     </section>
 
     <section class="il-how" id="how"><div class="il-wrap il-how-in">
